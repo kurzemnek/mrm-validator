@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Beyond llms.txt: Empirical AI-Crawler Telemetry, Agent Extraction Accuracy, and Machine-Readable Web Packaging (MRM-WebBench v1.0)</title>
+<style>
+@page { size: A4; margin: 14mm 15mm 14mm 15mm; }
+* { box-sizing: border-box; }
+body {
+  font-family: "Georgia", "Liberation Serif", "Times New Roman", serif;
+  color: #111827;
+  line-height: 1.41;
+  font-size: 9.5pt;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+.preprint-banner {
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 7.7pt;
+  color: #475569;
+  border-bottom: 1.5px solid #0f172a;
+  padding-bottom: 5px;
+  margin-bottom: 11px;
+  display: flex;
+  justify-content: space-between;
+}
+h1 {
+  font-size: 15.4pt;
+  line-height: 1.22;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 8px 0;
+  text-align: center;
+}
+.authors {
+  text-align: center;
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 9.4pt;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+.authors .affil { font-size: 8.3pt; color: #475569; margin-top: 2px; }
+.abstract-box {
+  background: #f8fafc;
+  border-left: 3.5px solid #0284c7;
+  padding: 9px 12px;
+  margin: 0 0 12px 0;
+  font-size: 8.85pt;
+  line-height: 1.39;
+}
+.abstract-box strong.abs-title {
+  font-family: "Inter", -apple-system, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 8.0pt;
+  color: #0284c7;
+  display: block;
+  margin-bottom: 4px;
+}
+.keywords {
+  margin-top: 5px;
+  font-size: 8.1pt;
+  color: #334155;
+  font-family: "Inter", -apple-system, sans-serif;
+}
+h2 {
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 11.0pt;
+  font-weight: 700;
+  color: #0f172a;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 3px;
+  margin: 12px 0 6px 0;
+  page-break-after: avoid;
+}
+h3 {
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 9.7pt;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 9px 0 4px 0;
+  page-break-after: avoid;
+}
+p { margin: 0 0 6.5px 0; text-align: justify; }
+ul, ol { margin: 4px 0 8px 18px; padding: 0; }
+li { margin-bottom: 3.2px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 10px 0;
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 8.05pt;
+  page-break-inside: avoid;
+}
+th {
+  background: #f1f5f9;
+  color: #0f172a;
+  font-weight: 700;
+  text-align: left;
+  padding: 4.8px 6px;
+  border-top: 1.2px solid #0f172a;
+  border-bottom: 1px solid #94a3b8;
+}
+td {
+  padding: 4.0px 6px;
+  border-bottom: 0.6px solid #e2e8f0;
+  vertical-align: top;
+}
+tr.highlight-row td { background: #f0fdf4; font-weight: 700; }
+.caption {
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 7.85pt;
+  color: #475569;
+  margin: -4px 0 9px 0;
+}
+.fig-box { margin: 8px 0 10px 0; page-break-inside: avoid; }
+code {
+  font-family: "JetBrains Mono", "Liberation Mono", monospace;
+  font-size: 8.1pt;
+  background: #f1f5f9;
+  padding: 1px 3.5px;
+  border-radius: 3px;
+}
+.refs { font-size: 8.15pt; line-height: 1.34; }
+.refs li { margin-bottom: 2.8px; }
+</style>
+</head>
+<body>
+<div class="preprint-banner">
+  <span>MRM Working Paper Series · MRM-WP-2026-02-v1.0 (Companion to DOI: 10.5281/zenodo.25429504)</span>
+  <span>December 20, 2026 · Open Benchmark, CLI &amp; Chrome Inspector (MIT)</span>
+</div>
+
+<h1>Beyond <code>llms.txt</code>: Empirical AI-Crawler Telemetry, Agent Extraction Accuracy, and Organic Lift of Machine-Readable Web Packaging</h1>
+
+<div class="authors">
+  <strong>Valeriy Kurzemnek</strong><br/>
+  <div class="affil">Chief Marketing Officer, Zerocoder · Principal Author, Machine-Readable Marketing Lab (<code>https://kurzemnek.ru/method</code>)</div>
+</div>
+
+<div class="abstract-box">
+  <strong class="abs-title">Abstract</strong>
+  As enterprise discovery migrates from classical ten-blue-link SERPs to generative answer engines and autonomous procurement agents, industry debate has polarized around standalone root <code>/llms.txt</code> summaries versus traditional HTML SEO. Both positions lack multi-domain server-log verification paired with controlled extraction benchmarks. We bridge this gap across three production properties: commercial EdTech storefront <code>zerocoder.ru</code> (7,557,325 bot-filtered human visits in <code>2026-01-01..12-19</code>), editorial AI publication <code>ya.zerocoder.ru</code> (8,763 built static HTML routes and 4,021 <code>1:1</code> Markdown mirrors after its Dec 14, 2026 static cutover; 355,430 human visits in <code>2026-01-01..12-19</code>), and the Machine-Readable Marketing reference hub <code>kurzemnek.ru</code>. First, auditing frozen Nginx origin logs across <code>kurzemnek.ru</code> (15 days: <code>2026-12-06..20 09:25 UTC</code>, 317,764 parsed HTTP requests) and <code>ya.zerocoder.ru</code> (7 days post-cutover: <code>2026-12-14..20 09:25 UTC</code>, 837,801 requests; unnormalized 15d+7d pooled total = <strong>1,155,565</strong> requests, including <strong>345,379</strong> requests [<strong>29.89%</strong>] across <strong>21 observed AI-crawler categories</strong>—20 named bot families plus composite <code>EmergingAICrawler</code>, with 0 HTTP requests from <code>robots.txt</code> policy token <code>Google-Extended</code>), autonomous AI crawlers fetched root <code>/llms.txt</code> + <code>/llms-full.txt</code> only <strong>45</strong> times (<strong>0.0130%</strong>, all 45 on <code>kurzemnek.ru</code>), whereas they harvested <strong>13,143</strong> clean <code>1:1 /*.md</code> page mirrors (756 on <code>kurzemnek.ru</code> + 12,387 on <code>ya.zerocoder.ru</code>; a <strong>292.07x</strong> pooled ratio). Exposing RFC 8288 <code>&lt;link rel="alternate" type="text/markdown"&gt;</code> in HTML <code>&lt;head&gt;</code> on <code>ya.zerocoder.ru</code> yielded a <strong>9.87%</strong> Markdown share of AI document crawls—reaching <strong>42.10%</strong> on <code>GPTBot</code>, <strong>35.00%</strong> on <code>ClaudeBot</code>, and <strong>33.09%</strong> on <code>Meta-ExternalAgent</code>—a <strong>21.56x</strong> cross-domain discovery contrast against prose-only <code>.md</code> links on <code>kurzemnek.ru</code> (<strong>0.46%</strong>), while real-time RAG bots (<code>PerplexityBot</code>, 40,647 hits) remained &gt;99% SSR HTML consumers. Second, across <strong>3,985</strong> verified human referrals from 9 generative answer engines in <code>2026-01-01..12-19</code> (2,585 on <code>zerocoder.ru</code>, 1,398 on <code>ya.zerocoder.ru</code>, 2 consent-gated on <code>kurzemnek.ru</code>), within commercial storefront <code>zerocoder.ru</code> ChatGPT (<em>n</em> = 570: <code>5.61%</code> bounce, <code>5.71</code> pages/visit, <code>267.1s</code>) and Google Gemini (<em>n</em> = 111: <code>5.41%</code> bounce, <code>6.23</code> pages/visit, <code>296.1s</code>) achieved <strong>2.56x–2.66x</strong> lower bounce rates and <strong>1.98x–2.19x</strong> longer session duration than <code>zerocoder.ru</code> paid advertising (<code>14.37%</code> bounce, <code>3.21</code> pages, <code>135.2s</code> across 3,494,305 visits). Third, on <strong>MRM-WebBench v1.0</strong> (<em>N</em> = 60 scenarios &times; 4 packaging conditions = 240 blind runs on <em>Google Gemini Frontier High-Reasoning Model</em> under explicit <code>32.0 KiB</code> single-fetch cap and <code>4 B/token</code> <strong>assumptions</strong>), despite <strong>0.00%</strong> active hallucination across all 960 field checks, commercial bloated HTML (<em>W0</em>) and <code>llms.txt</code>-only directories (<em>W2</em>) left the agent epistemically starved on <strong>80.00%</strong> of tasks (Pass@4 = <strong>20.00%</strong>; lifting the 32.0 KiB cap aligns <em>W0</em> with <em>W1</em> at <strong>61.67%</strong>), whereas Full MRM v2.0 Dual-Surface packaging (<em>W3</em>) achieved <strong>100.00%</strong> exact resolution (60/60; exact paired McNemar <em>p</em> = 7.11e-15 vs. <em>W0</em>/<em>W2</em>; <em>p</em> = 2.38e-07 vs. <em>W1</em>) while compressing ingested prompt tokens by <strong>9.71x</strong> vs. clean SSR HTML and <strong>15.22x</strong> vs. commercial HTML (24.16x raw bytes; <strong>76.09x</strong> exact unrounded factual density gain per 1,000 tokens). We release <code>MRM-WebBench</code> alongside <code>mrm-inspect</code> (CLI &amp; Manifest V3 Chrome Extension scoring MWPS v2.0).
+  <div class="keywords"><strong>Keywords:</strong> Machine-Readable Marketing (MRM), Generative Engine Optimization (GEO), <code>llms.txt</code>, Schema.org JSON-LD <code>@graph</code>, Markdown Mirrors, RFC 8288 Web Linking, AI Crawlers, RAG Extraction Benchmark.</div>
+</div>
+
+<h2>1. Introduction &amp; Measurement Scope (Criterion F1 Frame)</h2>
+<p>Enterprise buyers and autonomous AI agents increasingly evaluate vendors without rendering visual web interfaces in a human browser. In response, web developers proposed root <code>/llms.txt</code> Markdown directories [Howard, 2024], while search practitioners debated whether automated AI crawlers actually ingest <code>/llms.txt</code> or continue to rely exclusively on HTML crawls and structured data [Guha et al., 2016; Aggarwal et al., 2024]. Domain-wide correlation scans test whether a root file exists without inspecting origin HTTP access logs by crawler family, testing RFC 8288 <code>&lt;head&gt;</code> discovery mechanisms, or running controlled blind extraction ablations.</p>
+<p>Extending the <strong>Machine-Readable Marketing (MRM v2.0)</strong> engineering standard [Kurzemnek, 2026a,b], this paper evaluates web packaging across four strictly separated measurement frames and reproducible instruments (all binary sizes reported in IEC units: <code>1 KiB = 1,024 B</code>, <code>1 MiB = 1,048,576 B</code>):</p>
+<ol>
+  <li><strong>Origin Server HTTP Crawler Frame:</strong> Frozen Nginx origin access logs across two first-party servers—<code>kurzemnek.ru</code> (15 calendar days: <code>2026-12-06..2026-12-20 09:25 UTC</code>, <code>317,764</code> parsed HTTP requests from <code>318,128</code> raw lines) and <code>ya.zerocoder.ru</code> (7 calendar days post-static MRM Dual-Surface cutover: <code>2026-12-14..2026-12-20 09:25 UTC</code>, <code>837,801</code> parsed HTTP requests from <code>838,347</code> raw lines; unnormalized 15d+7d pooled count = <code>1,155,565</code> parsed requests, compiled reproducibly via <code>benchmark/build_field_datasets.py</code> from committed anonymized aggregates in <code>results/raw_inputs/nginx_*_v2.json</code> &rarr; <code>results/server_crawler_telemetry.json</code>; internal synthetic probes <code>SyntheticSelfProbe</code> isolated and excluded from external AI-crawler denominators; zero client IPs retained).</li>
+  <li><strong>Human Analytics &amp; Answer-Engine Referral Frame:</strong> Bot-filtered human sessions (<code>ym:s:isRobot=='No'</code>, <code>accuracy=full</code>) via Yandex Metrika Reporting API across <code>2026-01-01..2026-12-19</code> on three distinct properties kept unblended (<code>results/raw_inputs/metrika_3domains_telemetry.json</code>): commercial EdTech storefront <code>zerocoder.ru</code> (counter <code>72085663</code>), editorial AI hub <code>ya.zerocoder.ru</code> (counter <code>74672059</code>), and consent-gated reference hub <code>kurzemnek.ru</code> (counter <code>100870342</code>, firing strictly post-cookie-consent <code>__kzAnalyticsConsent</code>).</li>
+  <li><strong>Pre-Registered Stratified Holdout Search Frame:</strong> Google Search Console (GSC) Search Analytics API page-level impressions and clicks (<code>results/raw_inputs/gsc_and_packaging_3domains.json</code> &amp; <code>provenance_receipts.json</code>) across CI/CD hash-locked 80/20 Holdout cohorts frozen through <code>2027-01-15</code> on <code>kurzemnek.ru</code> (<code>99</code> Contour A1 Treatment vs. <code>24</code> Holdout articles, rank band <code>[3.5, 20.5]</code>, symmetric 19-day settled window <code>2026-11-10..11-28</code> vs. <code>2026-11-29..12-17</code>; site-wide settled post-window = <code>15,655</code> impressions / <code>87</code> clicks) and <code>ya.zerocoder.ru</code> (<code>254</code> clean General A1 Treatment vs. <code>64</code> Holdout articles, band <code>[3.5, 22.0]</code>, symmetric 18-day settled window <code>2026-11-12..11-29</code> vs. <code>2026-11-30..12-17</code>).</li>
+  <li><strong>Controlled Blind Extraction Frame (<code>MRM-WebBench v1.0</code>):</strong> <em>N</em> = 60 deterministic enterprise scenarios generated by <code>benchmark/build_benchmark.py</code> across 4 verticals and 6 failure classes (<code>C1..C6</code>) &times; 4 web packaging conditions (<code>W0..W3</code>) = <code>240</code> blind isolated evaluations (<code>960</code> atomic field checks; SHA-256 scenarios: <code>c79fb58104dd5dc1</code>, transcripts: <code>10a925478f7f8411</code>), dual-verified via <code>benchmark/evaluate_benchmark.py</code> and end-to-end SQLite verifier <code>benchmark/verify_independent_sqlite.py</code> (0.00 divergence).</li>
+</ol>
+
+<h2>2. Origin Server AI-Crawler Telemetry (1,155,565 Pooled 15d+7d HTTP Requests)</h2>
+<p>Across the two production origins, <strong>21 observed AI-crawler categories</strong> (20 named crawler families plus composite bucket <code>EmergingAICrawler</code>; <code>Google-Extended</code> is a <code>robots.txt</code> policy token with 0 HTTP requests on both servers) generated an unnormalized 15d+7d pooled total of <strong>345,379</strong> HTTP requests (<strong>344,402</strong> HTTP 2xx/3xx), accounting for <strong>29.89%</strong> of pooled origin traffic (<code>57.07%</code> [181,341 / 317,764] over 15 days on <code>kurzemnek.ru</code> and <code>19.58%</code> [164,038 / 837,801] over 7 post-cutover days on high-human-volume <code>ya.zerocoder.ru</code>). Beyond foundation-model bots, logs capture a substantial 2026 wave of dedicated coding and agentic-search crawlers: <code>KeenableBot</code> (11,806 hits), <code>ExaSearchBot</code> (5,499), <code>ElevenLabsCrawler</code> (2,574), <code>LinkupBot</code> (1,634), Cognition AI's <code>CogBot</code> (1,091), and <code>ReflectionBot</code> (866).</p>
+
+<div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 278" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="23" font-size="11.0" font-weight="700" fill="#0f172a">Figure 1. AI-Crawler Markdown Mirror Adoption: &lt;head&gt; Alternate Link (ya.zerocoder.ru, 7d) vs. Prose-Only Links (kurzemnek.ru, 15d)</text>
+<text x="18" y="38" font-size="9.2" fill="#64748b">Pooled 15d+7d (345,379 hits across 21 active AI categories): 13,143 .md vs. 45 /llms.txt fetches (292.07x)</text>
+<rect x="430" y="47" width="11" height="11" rx="2" fill="#0284c7"/>
+<text x="446" y="56" font-size="9.1" fill="#1e293b">ya.zerocoder.ru 7d (&lt;head&gt; alternate .md)</text>
+<rect x="430" y="62" width="11" height="11" rx="2" fill="#94a3b8"/>
+<text x="446" y="71" font-size="9.1" fill="#475569">kurzemnek.ru 15d (body/UI .md links only)</text>
+<text x="148" y="94" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">GPTBot</text>
+<rect x="156" y="82" width="357.9" height="9" rx="2" fill="#0284c7"/>
+<text x="518.9" y="90" font-size="8.7" font-weight="700" fill="#0369a1">42.10% (1,468)</text>
+<rect x="156" y="92" width="53.8" height="8" rx="2" fill="#94a3b8"/>
+<text x="214.8" y="99.5" font-size="8.3" fill="#475569">6.33% (29)</text>
+<text x="148" y="118" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">ClaudeBot</text>
+<rect x="156" y="106" width="297.5" height="9" rx="2" fill="#0284c7"/>
+<text x="458.5" y="114" font-size="8.7" font-weight="700" fill="#0369a1">35.00% (1,650)</text>
+<rect x="156" y="116" width="22.0" height="8" rx="2" fill="#94a3b8"/>
+<text x="183.0" y="123.5" font-size="8.3" fill="#475569">2.59% (11)</text>
+<text x="148" y="142" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">Meta-ExternalAgent</text>
+<rect x="156" y="130" width="281.3" height="9" rx="2" fill="#0284c7"/>
+<text x="442.3" y="138" font-size="8.7" font-weight="700" fill="#0369a1">33.09% (4,046)</text>
+<rect x="156" y="140" width="2.0" height="8" rx="2" fill="#94a3b8"/>
+<text x="163.0" y="147.5" font-size="8.3" fill="#475569">0.21% (16)</text>
+<text x="148" y="166" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">Meta-WebIndexer</text>
+<rect x="156" y="154" width="135.1" height="9" rx="2" fill="#0284c7"/>
+<text x="296.1" y="162" font-size="8.7" font-weight="700" fill="#0369a1">15.89% (2,975)</text>
+<rect x="156" y="164" width="2.3" height="8" rx="2" fill="#94a3b8"/>
+<text x="163.3" y="171.5" font-size="8.3" fill="#475569">0.27% (376)</text>
+<text x="148" y="190" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">KeenableBot</text>
+<rect x="156" y="178" width="90.1" height="9" rx="2" fill="#0284c7"/>
+<text x="251.1" y="186" font-size="8.7" font-weight="700" fill="#0369a1">10.60% (1,118)</text>
+<rect x="156" y="188" width="7.2" height="8" rx="2" fill="#94a3b8"/>
+<text x="168.2" y="195.5" font-size="8.3" fill="#475569">0.85% (6)</text>
+<text x="148" y="214" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">OAI-SearchBot</text>
+<rect x="156" y="202" width="63.8" height="9" rx="2" fill="#0284c7"/>
+<text x="224.8" y="210" font-size="8.7" font-weight="700" fill="#0369a1">7.50% (189)</text>
+<rect x="156" y="212" width="2.0" height="8" rx="2" fill="#94a3b8"/>
+<text x="163.0" y="219.5" font-size="8.3" fill="#475569">0.10% (9)</text>
+<text x="148" y="238" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">Applebot</text>
+<rect x="156" y="226" width="57.8" height="9" rx="2" fill="#0284c7"/>
+<text x="218.8" y="234" font-size="8.7" font-weight="700" fill="#0369a1">6.80% (164)</text>
+<rect x="156" y="236" width="15.5" height="8" rx="2" fill="#94a3b8"/>
+<text x="176.5" y="243.5" font-size="8.3" fill="#475569">1.82% (3)</text>
+<text x="148" y="262" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">PerplexityBot</text>
+<rect x="156" y="250" width="2.0" height="9" rx="2" fill="#0284c7"/>
+<text x="163.0" y="258" font-size="8.7" font-weight="700" fill="#0369a1">0.00% (0)</text>
+<rect x="156" y="260" width="10.5" height="8" rx="2" fill="#94a3b8"/>
+<text x="171.5" y="267.5" font-size="8.3" fill="#475569">1.23% (27)</text>
+</svg></div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Observed AI-Crawler Category (<em>n</em> = 21)</th>
+      <th>Pooled Hits (15d+7d)</th>
+      <th><code>kurzemnek.ru</code> (15d: HTML / .md / llms.txt [% .md])</th>
+      <th><code>ya.zerocoder.ru</code> (7d: HTML / .md / llms.txt [% .md])</th>
+      <th>Pooled MiB</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><code>Meta-WebIndexer</code></td><td>195,003</td><td>137,681 / 376 / 25 (0.27%)</td><td>15,748 / 2,975 / 0 (<strong>15.89%</strong>)</td><td>5926.3 MiB</td></tr>
+<tr class="highlight-row"><td><code>PerplexityBot</code></td><td>40,647</td><td>2,161 / 27 / 1 (1.23%)</td><td>38,189 / 0 / 0 (<strong>0.00%</strong>)</td><td>1012.3 MiB</td></tr>
+<tr><td><code>EmergingAICrawler</code>*</td><td>21,094</td><td>3,934 / 175 / 1 (4.26%)</td><td>16,694 / 0 / 0 (<strong>0.00%</strong>)</td><td>411.0 MiB</td></tr>
+<tr class="highlight-row"><td><code>Meta-ExternalAgent</code></td><td>20,798</td><td>7,532 / 16 / 7 (0.21%)</td><td>8,181 / 4,046 / 0 (<strong>33.09%</strong>)</td><td>1659.8 MiB</td></tr>
+<tr><td><code>OAI-SearchBot</code></td><td>13,600</td><td>8,984 / 9 / 3 (0.10%)</td><td>2,332 / 189 / 0 (<strong>7.50%</strong>)</td><td>268.3 MiB</td></tr>
+<tr><td><code>KeenableBot</code></td><td>11,806</td><td>698 / 6 / 5 (0.85%)</td><td>9,431 / 1,118 / 0 (<strong>10.60%</strong>)</td><td>540.5 MiB</td></tr>
+<tr class="highlight-row"><td><code>GPTBot</code></td><td>7,348</td><td>429 / 29 / 1 (6.33%)</td><td>2,019 / 1,468 / 0 (<strong>42.10%</strong>)</td><td>1484.1 MiB</td></tr>
+<tr class="highlight-row"><td><code>ClaudeBot</code></td><td>5,852</td><td>414 / 11 / 0 (2.59%)</td><td>3,064 / 1,650 / 0 (<strong>35.00%</strong>)</td><td>91.7 MiB</td></tr>
+<tr><td><code>ExaSearchBot</code></td><td>5,499</td><td>335 / 27 / 0 (7.46%)</td><td>3,594 / 0 / 0 (<strong>0.00%</strong>)</td><td>166.0 MiB</td></tr>
+<tr><td><code>Bytespider</code></td><td>3,976</td><td>1,033 / 63 / 1 (5.75%)</td><td>1,502 / 0 / 0 (<strong>0.00%</strong>)</td><td>141.4 MiB</td></tr>
+<tr><td><code>Amazonbot</code></td><td>3,516</td><td>0 / 0 / 0 (0.00%)</td><td>1,299 / 0 / 0 (<strong>0.00%</strong>)</td><td>433.2 MiB</td></tr>
+<tr><td><code>Applebot</code></td><td>3,127</td><td>162 / 3 / 0 (1.82%)</td><td>2,246 / 164 / 0 (<strong>6.80%</strong>)</td><td>62.9 MiB</td></tr>
+<tr><td><code>ElevenLabsCrawler</code></td><td>2,574</td><td>130 / 4 / 0 (2.99%)</td><td>1,577 / 775 / 0 (<strong>32.95%</strong>)</td><td>130.8 MiB</td></tr>
+<tr><td><code>CCBot</code></td><td>2,507</td><td>0 / 0 / 0 (0.00%)</td><td>2,476 / 0 / 0 (<strong>0.00%</strong>)</td><td>59.3 MiB</td></tr>
+<tr><td><code>GoogleOther</code></td><td>2,335</td><td>690 / 0 / 0 (0.00%)</td><td>1,270 / 2 / 0 (<strong>0.16%</strong>)</td><td>37.4 MiB</td></tr>
+<tr><td><code>LinkupBot</code></td><td>1,634</td><td>0 / 0 / 0 (0.00%)</td><td>1,281 / 0 / 0 (<strong>0.00%</strong>)</td><td>30.8 MiB</td></tr>
+<tr><td><code>YandexAdditional</code></td><td>1,389</td><td>0 / 0 / 0 (0.00%)</td><td>1 / 0 / 0 (<strong>0.00%</strong>)</td><td>17.3 MiB</td></tr>
+<tr><td><code>CogBot</code></td><td>1,091</td><td>0 / 0 / 0 (0.00%)</td><td>1,087 / 0 / 0 (<strong>0.00%</strong>)</td><td>22.0 MiB</td></tr>
+<tr><td><code>ReflectionBot</code></td><td>866</td><td>62 / 2 / 0 (3.12%)</td><td>775 / 0 / 0 (<strong>0.00%</strong>)</td><td>23.9 MiB</td></tr>
+<tr><td><code>ChatGPT-User</code></td><td>504</td><td>191 / 8 / 1 (4.02%)</td><td>295 / 0 / 0 (<strong>0.00%</strong>)</td><td>21.4 MiB</td></tr>
+<tr><td><code>DuckAssistBot</code></td><td>213</td><td>32 / 0 / 0 (0.00%)</td><td>92 / 0 / 0 (<strong>0.00%</strong>)</td><td>7.7 MiB</td></tr>
+
+  </tbody>
+</table>
+<div class="caption">Table 1. Production Nginx AI-crawler consumption sorted descending by unnormalized 15d+7d pooled hits (instrument: <code>results/server_crawler_telemetry.json</code>; *<code>EmergingAICrawler</code> aggregates smaller agent crawlers <code>ShapBot</code>, <code>RiverBot</code>, <code>CartographerBot</code>; <code>robots.txt</code> token <code>Google-Extended</code> recorded 0 HTTP requests; internal <code>SyntheticSelfProbe</code> [12,579 + 83,726], classical search bots [<code>Googlebot</code>, <code>YandexBot</code>, <code>Bingbot</code>, <code>Baiduspider</code>], and commercial SEO suites excluded from AI totals).</div>
+
+<h3>2.1. Resolving the <code>llms.txt</code> Paradox: Three Distinct Machine Consumer Archetypes</h3>
+<ul>
+  <li><strong>Unprompted Root <code>/llms.txt</code> Polling by Automated Crawlers Is Negligible (0.0130%):</strong> Across 345,379 pooled AI-crawler requests, root <code>/llms.txt</code> and <code>/llms-full.txt</code> received exactly <strong>45</strong> fetches (45 over 15d on <code>kurzemnek.ru</code>; 0 over 7d on <code>ya.zerocoder.ru</code>). Conversely, sessions carrying browser or undisclosed agent user-agents (<code>BrowserOrUndisclosedAgent</code>, including developer IDE agents and interactive MCP/research readers) fetched <code>/llms.txt</code> + <code>/llms-full.txt</code> <strong>236</strong> times (<strong>5.24x</strong> all 21 active AI-crawler categories combined) and <code>*.md</code> mirrors <strong>3,228</strong> times.</li>
+  <li><strong>RFC 8288 <code>&lt;head&gt;</code> Alternate Links Drive Autonomous <code>1:1 *.md</code> Harvesting (21.56x Cross-Domain Contrast):</strong> Declared AI crawlers fetched <strong>13,143</strong> clean Markdown mirrors (<strong>292.07x</strong> pooled ratio over <code>/llms.txt</code>). During Dec 6–20, <code>kurzemnek.ru</code> linked <code>*.md</code> mirrors only inside body prose and <code>/llms.txt</code> (yielding <code>0.46%</code> [756 / 165,224] Markdown share of AI document crawls), whereas <code>ya.zerocoder.ru</code> injected <code>&lt;link rel="alternate" type="text/markdown" href=".../index.md" /&gt;</code> with <code>X-Robots-Tag: noindex</code> into HTML <code>&lt;head&gt;</code> across 4,021 static article mirrors on Dec 14. Over Dec 14–20, Markdown mirrors reached <strong>9.87%</strong> (12,387 / 125,540) of AI document crawls on <code>ya.zerocoder.ru</code>—including <strong>42.10%</strong> on <code>GPTBot</code> (1,468 / 3,487), <strong>35.00%</strong> on <code>ClaudeBot</code> (1,650 / 4,714), <strong>33.09%</strong> on <code>Meta-ExternalAgent</code> (4,046 / 12,227), <strong>15.89%</strong> on <code>Meta-WebIndexer</code>, <strong>10.60%</strong> on <code>KeenableBot</code>, and <strong>7.50%</strong> on <code>OAI-SearchBot</code> (plus <strong>917</strong> fetches by classical search crawler <code>Bingbot</code> on <code>ya.zerocoder.ru</code> and 8 on <code>kurzemnek.ru</code> = 925 combined).</li>
+  <li><strong>Real-Time RAG Answer Crawlers Require SSR HTML + Connected <code>@graph</code> JSON-LD:</strong> <code>PerplexityBot</code> (40,647 pooled hits: 38,189 HTML vs. 0 <code>.md</code> on <code>ya.zerocoder.ru</code>) and <code>ExaSearchBot</code> (3,594 HTML vs. 0 <code>.md</code> on <code>ya.zerocoder.ru</code>) rely &gt;99% on raw SSR HTML responses without executing client-side JavaScript.</li>
+</ul>
+
+<h2>3. Three-Domain Production Audit, AI-Engine Referrals &amp; Pre-Registered Holdout DiD</h2>
+<h3>3.1. Deterministic 100-Point Packaging Audit (<code>mrm-inspect</code> &amp; MWPS v2.0)</h3>
+<p>We release <code>mrm-inspect</code> (zero-dependency Node.js CLI and read-only Manifest V3 Chrome Extension sharing <code>lib/inspector-core.mjs</code>), scoring five 20-point layers: <strong>L1</strong> AI-crawler <code>robots.txt</code> governance; <strong>L2</strong> curated <code>&lt;32.0 KiB</code> <code>/llms.txt</code> manifest &amp; blueprint specs; <strong>L3</strong> SSR connected <code>@graph</code> JSON-LD with persistent <code>@id</code> and provenance/DOI anchors; <strong>L4</strong> <code>&lt;head&gt;</code>-discoverable <code>1:1</code> Markdown mirrors with <code>noindex</code> cannibalization guards; and <strong>L5</strong> SSR semantic landmarks and token compression efficiency (under the explicit tokenization <strong>assumption</strong> <code>1 token &approx; 4 UTF-8 bytes</code>).</p>
+
+<div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 175" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="24" font-size="11.5" font-weight="700" fill="#0f172a">Figure 2. Live MRM Web Packaging Score (MWPS v2.0, 0–100) Across Three Production Properties</text>
+<text x="172" y="59" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">zerocoder.ru/</text>
+<rect x="182" y="44" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="44" width="194.7" height="20" rx="3" fill="#f59e0b"/>
+<text x="384.7" y="58.5" font-size="9.5" font-weight="700" fill="#0f172a">59/100 — 2,441.0 KiB (2.38 MiB) HTML · No 1:1 .md</text>
+<text x="172" y="90" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">kurzemnek.ru/method</text>
+<rect x="182" y="75" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="75" width="300.3" height="20" rx="3" fill="#6366f1"/>
+<text x="490.3" y="89.5" font-size="9.5" font-weight="700" fill="#0f172a">91/100 — 17.52x compression · DOI @graph</text>
+<text x="172" y="121" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">kurzemnek.ru/proof</text>
+<rect x="182" y="106" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="106" width="313.5" height="20" rx="3" fill="#4f46e5"/>
+<text x="503.5" y="120.5" font-size="9.5" font-weight="700" fill="#0f172a">95/100 — 12.31x compression · noindex .md</text>
+<text x="172" y="152" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">ya.zerocoder.ru/slug/</text>
+<rect x="182" y="137" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="137" width="323.4" height="20" rx="3" fill="#16a34a"/>
+<text x="513.4" y="151.5" font-size="9.5" font-weight="700" fill="#0f172a">98/100 — 5.69x compression · &lt;head&gt; alt .md</text>
+</svg></div>
+
+<p>Live audits (<code>results/live_mwps_audit_3domains.json</code>, captured Dec 20, 2026) contrast our three properties: commercial storefront <code>https://zerocoder.ru/</code> scores <strong>59/100</strong> (<em>Tier 1</em>: permits 5/5 AI bots [18/20] and serves a 22,560 B [22.0 KiB] <code>/llms.txt</code> [17/20] + 2-node <code>@graph</code> [17/20], but ships a <strong>2,499,618 B [2,441.0 KiB / 2.38 MiB / ~624.9k-token]</strong> homepage HTML with 0/20 on <code>1:1</code> Markdown mirrors and 7/20 on L5); reference hub <code>https://kurzemnek.ru/method</code> and <code>/proof</code> score <strong>91/100</strong> and <strong>95/100</strong> (<em>Tier 3</em>: 20/20 across L1–L3, <strong>17.52x</strong> [335,801 B / 327.9 KiB &rarr; 19,165 B / 18.7 KiB] and <strong>12.31x</strong> [283,536 B / 276.9 KiB &rarr; 23,037 B / 22.5 KiB] <code>1:1 .md</code> compression; <code>/method</code> scores 13/20 on L4 [&minus;3 for DOM body link instead of <code>&lt;head&gt; rel="alternate"</code>, &minus;4 for missing <code>X-Robots-Tag: noindex</code>] and 18/20 on L5 [&minus;2 for moderate 327.9 KiB SSR HTML &gt; 200,000 B], while <code>/proof</code> scores 17/20 on L4 [&minus;3 prior to <code>&lt;head&gt; rel="alternate"</code>] and 18/20 on L5); and rebuilt editorial engine <code>https://ya.zerocoder.ru/qwen-ne-rabotaet/</code> scores <strong>98/100</strong> (<em>Tier 3</em>: 18/20 L1 + 20/20 across L2–L5, 122,901 B [120.0 KiB] HTML &rarr; 21,587 B [21.1 KiB] <code>index.md</code> = <strong>5.69x</strong> compression).</p>
+
+<h3>3.2. Generative Answer-Engine Referral Quality &amp; Organic Trajectory (Jan 1 – Dec 19, 2026)</h3>
+<p>Across <code>2026-01-01..2026-12-19</code> (<code>results/three_domain_field_study.json</code>, Yandex Metrika <code>ym:s:isRobot=='No'</code>), the three properties recorded <strong>3,985</strong> verified human referral visits from 9 generative answer engines: <strong>2,585</strong> on <code>zerocoder.ru</code> (within 7,557,325 total human visits and 630,377 organic search visits), <strong>1,398</strong> on <code>ya.zerocoder.ru</code> (within 355,430 human visits and 267,007 organic search visits), and <strong>2</strong> post-cookie-consent visits on <code>kurzemnek.ru</code> (where client-side Metrika fires strictly after <code>__kzAnalyticsConsent</code> opt-in across 203,378 human visits [201,814 paid], whereas server-side GSC recorded <code>15,655</code> settled search impressions and <code>87</code> clicks in the declared 19-day window <code>2026-11-29..12-17</code> alone).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Traffic Channel / Generative Referrer (<code>zerocoder.ru</code>, Counter 72085663)</th>
+      <th>Human Visits</th>
+      <th>Unique Users*</th>
+      <th>Bounce Rate</th>
+      <th>Page Depth</th>
+      <th>Avg. Duration</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><code>alice.yandex.ru</code></td><td>1,000</td><td>776</td><td>13.80%</td><td>3.39</td><td>174.4 s</td></tr>
+<tr class="highlight-row"><td><code>perplexity.ai</code></td><td>728</td><td>501</td><td>8.65%</td><td>3.58</td><td>227.1 s</td></tr>
+<tr class="highlight-row"><td><code>chatgpt.com</code></td><td>570</td><td>363</td><td>5.61%</td><td>5.71</td><td>267.1 s</td></tr>
+<tr class="highlight-row"><td><code>gemini.google.com</code></td><td>111</td><td>88</td><td>5.41%</td><td>6.23</td><td>296.1 s</td></tr>
+<tr><td><code>claude.ai</code></td><td>79</td><td>54</td><td>15.19%</td><td>4.52</td><td>196.6 s</td></tr>
+<tr><td><code>chat.qwen.ai</code></td><td>70</td><td>60</td><td>18.57%</td><td>4.13</td><td>247.2 s</td></tr>
+<tr><td><code>copilot.microsoft.com</code></td><td>19</td><td>14</td><td>10.53%</td><td>1.26</td><td>130.4 s</td></tr>
+<tr><td><code>alicepro.yandex.ru</code></td><td>7</td><td>7</td><td>14.29%</td><td>5.14</td><td>465.7 s</td></tr>
+<tr><td><code>chat.deepseek.com</code></td><td>1</td><td>1</td><td>100.00%</td><td>1.00</td><td>0.0 s</td></tr>
+
+    <tr><td><em>Baseline: Paid Ad Traffic (<code>Ad traffic</code>)</em></td><td><em>3,494,305</em></td><td><em>1,810,205</em></td><td><em>14.37%</em></td><td><em>3.21</em></td><td><em>135.2 s</em></td></tr>
+    <tr><td><em>Baseline: Direct Traffic (<code>Direct traffic</code>)</em></td><td><em>1,453,906</em></td><td><em>765,747</em></td><td><em>26.20%</em></td><td><em>3.60</em></td><td><em>211.0 s</em></td></tr>
+    <tr><td><em>Baseline: Classical Organic Search (<code>Search engine traffic</code>)</em></td><td><em>630,377</em></td><td><em>292,150</em></td><td><em>12.21%</em></td><td><em>8.49</em></td><td><em>671.0 s</em></td></tr>
+  </tbody>
+</table>
+<div class="caption">Table 2. Behavioral engagement of human referrals from all 9 observed generative answer engines vs. baseline acquisition channels strictly on commercial portal <code>zerocoder.ru</code> (<code>2026-01-01..2026-12-19</code>, Yandex Metrika <code>ym:s:isRobot=='No'</code>; domain LLM subtotal = 2,585 visits). *Unique users are deduplicated within each individual engine row (not summed across rows). Compared to <code>zerocoder.ru</code> Paid Ad Traffic, ChatGPT (570 visits) and Gemini (111 visits) post <strong>2.56x</strong> and <strong>2.66x</strong> lower bounce rates, <strong>1.98x</strong> and <strong>2.19x</strong> longer session duration, and <strong>1.78x</strong> and <strong>1.94x</strong> deeper page views. On editorial hub <code>ya.zerocoder.ru</code> (1,398 LLM visits: <code>alice.yandex.ru</code> 702 [17.52% bounce, 150.6s], <code>perplexity.ai</code> 486 [10.49%, 177.0s], <code>chatgpt.com</code> 91 [14.29%, 127.3s], <code>chat.qwen.ai</code> 40 [27.50%, 235.2s], <code>gemini.google.com</code> 34 [11.76%, 242.6s], <code>claude.ai</code> 19 [21.05%, 329.8s], <code>copilot.microsoft.com</code> 19 [10.53%, 57.2s], <code>alicepro.yandex.ru</code> 5 [20.00%, 212.4s], <code>chat.deepseek.com</code> 2 [50.00%, 563.0s]), major LLM referrers likewise beat classical organic search bounce (<code>20.36%</code>, 111.0s).</div>
+
+<p>On <code>ya.zerocoder.ru</code>, deployment of the <code>Prometheus v4</code> MRM editorial pipeline (4,413 surgical edits and 483 rewrites across 2,865 historical WordPress articles documented in <code>kurzemnek.ru/proof.md</code> and <code>results/raw_inputs/provenance_receipts.json</code>) lifted bot-filtered monthly organic human search visits (<code>ym:s:isRobot=='No'</code>) from the June 2026 trough of <strong>14,921</strong> to <strong>17,966</strong> in August (<strong>+20.41%</strong> [+3,045 visits; rounded to +20.4% in <code>/proof.md</code>]), <strong>20,860</strong> in September (+39.80%), <strong>36,845</strong> in October (<strong>+146.93%</strong> / 2.47x June), and <strong>28,376</strong> in November (+90.17%; observational series). Reconciling scope with <code>/proof.md</code> (Criterion F8): <code>/proof.md</code> also notes an unfiltered all-traffic historical blog volume shift of <code>~33,000 &rarr; ~45,000</code> visits/month (+36% across all sources including unsegmented bots/direct), whereas under our strict <code>ym:s:isRobot=='No'</code> human-only filter across all channels, monthly visits moved <code>23,306</code> (June) &rarr; <code>25,005</code> (August, +7.29%) &rarr; <code>45,873</code> (October, +96.83%; 355,430 YTD).</p>
+
+<h3>3.3. Pre-Registered Stratified Holdout RCTs &amp; Short-Horizon Re-Indexing Turbulence</h3>
+<p>Both content hubs run CI/CD hash-locked 80/20 stratified Difference-in-Differences (<code>DiD = &Delta;%Treatment &minus; &Delta;%Holdout</code>) experiments frozen until <code>2027-01-15</code>:</p>
+<ul>
+  <li><strong><code>kurzemnek.ru</code> (Contour A1, rank band <code>[3.5, 20.5]</code>, applied <code>2026-11-29</code> in release <code>r_0e097b69f1a036db7ebb</code>):</strong> Across symmetric 19-day settled GSC windows (<code>2026-11-10..11-28</code> vs. <code>2026-11-29..12-17</code>), Treatment (<em>n</em> = 99) impressions grew from <code>5,074</code> to <code>5,986</code> (<strong>+17.97%</strong>; clicks <code>87 &rarr; 48</code>, &minus;44.83%) while untouched Holdout (<em>n</em> = 24) impressions grew from <code>1,021</code> to <code>1,350</code> (<strong>+32.22%</strong>; clicks <code>14 &rarr; 7</code>, &minus;50.00%), yielding an interim Day-19 impression <code>DiD</code> of <strong>&minus;14.25 pp</strong> amid crawl redistribution across 415 upgraded non-holdout articles (out of 418 non-holdout articles; <code>provenance_receipts.json</code>).</li>
+  <li><strong><code>ya.zerocoder.ru</code> (General A1, rank band <code>[3.5, 22.0]</code>, frozen <code>2026-11-30</code>, WordPress &rarr; Static MRM CMS cutover <code>2026-12-14</code>):</strong> Across symmetric 18-day settled GSC windows (<code>2026-11-12..11-29</code> vs. <code>2026-11-30..12-17</code>, capturing only 3 settled days post-CMS migration), disjoint Treatment (<em>n</em> = 254) moved from <code>200,637</code> to <code>166,654</code> impressions (&minus;16.94%; clicks <code>1,608 &rarr; 1,169</code>, &minus;27.30%) vs. Holdout (<em>n</em> = 64) <code>35,570 &rarr; 36,953</code> (+3.89%; clicks <code>267 &rarr; 309</code>, +15.73%), yielding an interim migration-week <code>DiD</code> of <strong>&minus;20.83 pp</strong> impressions (<strong>&minus;43.03 pp</strong> clicks) ahead of the sealed Day-46 (<code>2027-01-15</code>) <code>v1.1</code> readout.</li>
+</ul>
+
+<h2>4. Controlled Blind Extraction Study: <code>MRM-WebBench v1.0</code> (<em>N</em> = 60, 240 Runs)</h2>
+<p>Generated deterministically by <code>benchmark/build_benchmark.py</code>, <strong>MRM-WebBench v1.0</strong> comprises 60 enterprise scenarios across 4 verticals (15 each: <code>EdTech</code>, <code>B2B_SaaS</code>, <code>ECommerce_Retail</code>, <code>FinTech_Regulated</code>) and 6 naturalistic challenge classes (10 each: <code>C1</code> commercial CSS/SVG bloat under a standard <strong>32,768-byte (32.0 KiB)</strong> single-fetch RAG scraper cap <strong>assumption</strong>—all 10/10 <em>W0</em> pages exceed 32.0 KiB [33,344–56,899 B raw], with core pricing &amp; refund SLA pushed past byte 32,768 on 8/10 pages while starting prior to byte 32,768 on 2/10 borderline pages [<code>MWB-009</code>, <code>MWB-010</code>]; <code>C2</code> default-rendered Annual &minus;20% toggle hiding Monthly list rates &amp; BAA seat floors in unhydrated JS [2/10 with <code>&lt;noscript&gt;</code>]; <code>C3</code> root <code>/llms.txt</code> shallow summary omitting page-level API caps &amp; regulated exclusions [2/10 inline]; <code>C4</code> visual comparison cards juxtaposing Legacy v1.0, competitor AcmeSuite &amp; promo rates without Schema.org <code>@id</code> [3/10 semantic <code>&lt;table&gt;</code>]; <code>C5</code> hero case-study banners reporting broad all-touched CRM return instead of matured first-touch new-customer ROAS &amp; archival DOI [2/10 inline methodology]; and <code>C6</code> baseline controls).</p>
+<p>Each scenario was rendered across four packaging conditions—<strong>W0</strong> (Commercial Bloated HTML, mean 52,025.9 B [50.8 KiB] raw / 32,768.0 B [32.0 KiB] ingested), <strong>W1</strong> (Clean Semantic SSR HTML, mean 20,910.0 B [20.4 KiB]), <strong>W2</strong> (<code>/llms.txt</code>-Only Root Directory indexing 43 domain URLs, mean 9,202.0 B [9.0 KiB]), and <strong>W3</strong> (Full MRM v2.0 Dual-Surface: <code>/llms.txt</code> entry + <code>1:1 *.md</code> mirror + connected <code>@graph</code> JSON-LD, mean 2,153.2 B [2.10 KiB])—shuffled into 240 opaque blind packets and evaluated in isolated subagent contexts on <em>Google Gemini Frontier High-Reasoning Model</em>.</p>
+
+<div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 232" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="23" font-size="11.2" font-weight="700" fill="#0f172a">Figure 3. MRM-WebBench v1.0 Exact Resolution (Pass@4) by Challenge Class &amp; Packaging Condition (N = 60, 240 Blind Runs)</text>
+<text x="344" y="44" font-size="9.6" font-weight="700" fill="#1e293b" text-anchor="middle">W0: Bloated HTML</text>
+<text x="464" y="44" font-size="9.6" font-weight="700" fill="#1e293b" text-anchor="middle">W1: Clean SSR</text>
+<text x="584" y="44" font-size="9.6" font-weight="700" fill="#1e293b" text-anchor="middle">W2: llms.txt Only</text>
+<text x="700" y="44" font-size="9.6" font-weight="700" fill="#1e293b" text-anchor="middle">W3: MRM v2.0</text>
+<text x="18" y="69" font-size="9.9" fill="#1e293b">C1: DOM/CSS &gt;32.0 KiB Cutoff</text>
+<rect x="292" y="54" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="68.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">2/10 (20%)</text>
+<rect x="412" y="54" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="68.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="532" y="54" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="68.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="650" y="54" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="68.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="97" font-size="9.9" fill="#1e293b">C2: Unhydrated JS Billing State</text>
+<rect x="292" y="82" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="96.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="412" y="82" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="96.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">2/10 (20%)</text>
+<rect x="532" y="82" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="96.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="650" y="82" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="96.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="125" font-size="9.9" fill="#1e293b">C3: Shallow /llms.txt Clause Loss</text>
+<rect x="292" y="110" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="124.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="412" y="110" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="124.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="532" y="110" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="124.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">2/10 (20%)</text>
+<rect x="650" y="110" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="124.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="153" font-size="9.9" fill="#1e293b">C4: Legacy v1 / Competitor Homonym</text>
+<rect x="292" y="138" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="152.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="412" y="138" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="152.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">3/10 (30%)</text>
+<rect x="532" y="138" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="152.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="650" y="138" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="152.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="181" font-size="9.9" fill="#1e293b">C5: Attribution Lens &amp; DOI Scope</text>
+<rect x="292" y="166" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="180.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="412" y="166" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="180.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">2/10 (20%)</text>
+<rect x="532" y="166" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="180.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="650" y="166" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="180.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="209" font-size="9.9" fill="#1e293b">C6: Clean Baseline Controls</text>
+<rect x="292" y="194" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="208.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="412" y="194" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="208.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="532" y="194" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="208.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="650" y="194" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="208.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+</svg></div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Packaging Condition (<em>N</em> = 60 Scenarios / Condition)</th>
+      <th>Exact Pass@4 [95% Wilson CI]</th>
+      <th>Atomic Field Recall (<em>n</em>=240)</th>
+      <th>Active Misattrib. (HCR)</th>
+      <th>Info Starvation (EAR)</th>
+      <th>Mean Ingested Tokens*</th>
+      <th>Facts / 1k Tokens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>W0: Commercial Bloated HTML</strong> (50.8 KiB raw, 32.0 KiB cap)</td>
+      <td>20.00% (12/60) [11.83%, 31.78%]</td>
+      <td>20.00% (48/240)</td>
+      <td>0.00% (0/60)</td>
+      <td>80.00% (48/60)</td>
+      <td>8,192.0</td>
+      <td>0.10</td>
+    </tr>
+    <tr>
+      <td><strong>W1: Clean Semantic SSR HTML</strong> (20.4 KiB full page)</td>
+      <td>61.67% (37/60) [49.02%, 72.91%]</td>
+      <td>61.67% (148/240)</td>
+      <td>0.00% (0/60)</td>
+      <td>38.33% (23/60)</td>
+      <td>5,227.5</td>
+      <td>0.47</td>
+    </tr>
+    <tr>
+      <td><strong>W2: Root <code>/llms.txt</code> Directory Only</strong> (9.0 KiB, 43 URLs)</td>
+      <td>20.00% (12/60) [11.83%, 31.78%]</td>
+      <td>27.50% (66/240)</td>
+      <td>0.00% (0/60)</td>
+      <td>80.00% (48/60)</td>
+      <td>2,300.4</td>
+      <td>0.48</td>
+    </tr>
+    <tr class="highlight-row">
+      <td><strong>W3: Full MRM v2.0 Dual-Surface</strong> (2.10 KiB: <code>llms.txt</code>+<code>.md</code>+<code>@graph</code>)</td>
+      <td><strong>100.00% (60/60) [93.98%, 100.0%]</strong></td>
+      <td><strong>100.00% (240/240)</strong></td>
+      <td><strong>0.00% (0/60)</strong></td>
+      <td><strong>0.00% (0/60)</strong></td>
+      <td><strong>538.3</strong></td>
+      <td><strong>7.43</strong></td>
+    </tr>
+  </tbody>
+</table>
+<div class="caption">Table 3. Blind 4-condition ablation on MRM-WebBench v1.0 (240 blind transcripts, 960 field checks; dual-verified via <code>evaluate_benchmark.py</code> &amp; end-to-end SQLite <code>verify_independent_sqlite.py</code>, 0.00 divergence). Exact two-sided paired McNemar tests: <em>W3 vs. W0</em>: 48 vs. 0 (<em>p</em> = 7.11e-15); <em>W3 vs. W2</em>: 48 vs. 0 (<em>p</em> = 7.11e-15); <em>W3 vs. W1</em>: 23 vs. 0 (<em>p</em> = 2.38e-07). *Token footprint computed under the <code>1 token &approx; 4 UTF-8 bytes</code> <strong>assumption</strong>; compression ratios (9.71x vs. W1, 15.22x ingested / 24.16x raw bytes vs. W0) and exact unrounded factual density gains (76.09x vs. W0 [240/32.298k vs. 48/491.520k], 15.75x vs. W1) are invariant to constant bytes-per-token scaling.</div>
+
+<div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 184" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="23" font-size="11.3" font-weight="700" fill="#0f172a">A. Mean Ingested Prompt Tokens per Page</text>
+<line x1="378" y1="14" x2="378" y2="170" stroke="#e2e8f0"/>
+<text x="394" y="23" font-size="11.3" font-weight="700" fill="#0f172a">B. Verified Facts Resolved per 1,000 Tokens</text>
+<text x="132" y="56" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W0: Bloated HTML</text>
+<rect x="140" y="42" width="159.0" height="19" rx="3" fill="#ef4444"/>
+<text x="305.0" y="55.8" font-size="9.5" font-weight="700" fill="#0f172a">8,192.0 tok</text>
+<text x="132" y="88" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W1: Clean SSR HTML</text>
+<rect x="140" y="74" width="101.5" height="19" rx="3" fill="#3b82f6"/>
+<text x="247.5" y="87.8" font-size="9.5" font-weight="700" fill="#0f172a">5,227.5 tok</text>
+<text x="132" y="120" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W2: llms.txt Only</text>
+<rect x="140" y="106" width="44.7" height="19" rx="3" fill="#f59e0b"/>
+<text x="190.7" y="119.8" font-size="9.5" font-weight="700" fill="#0f172a">2,300.4 tok</text>
+<text x="132" y="152" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W3: MRM v2.0</text>
+<rect x="140" y="138" width="10.4" height="19" rx="3" fill="#16a34a"/>
+<text x="156.4" y="151.8" font-size="9.5" font-weight="700" fill="#0f172a">538.3 tok</text>
+<text x="506" y="56" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W0: Bloated HTML</text>
+<rect x="514" y="42" width="4.0" height="19" rx="3" fill="#ef4444"/>
+<text x="524.0" y="55.8" font-size="9.5" font-weight="700" fill="#0f172a">0.10</text>
+<text x="506" y="88" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W1: Clean SSR HTML</text>
+<rect x="514" y="74" width="9.7" height="19" rx="3" fill="#3b82f6"/>
+<text x="529.7" y="87.8" font-size="9.5" font-weight="700" fill="#0f172a">0.47</text>
+<text x="506" y="120" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W2: llms.txt Only</text>
+<rect x="514" y="106" width="9.9" height="19" rx="3" fill="#f59e0b"/>
+<text x="529.9" y="119.8" font-size="9.5" font-weight="700" fill="#0f172a">0.48</text>
+<text x="506" y="152" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W3: MRM v2.0</text>
+<rect x="514" y="138" width="153.2" height="19" rx="3" fill="#16a34a"/>
+<text x="673.2" y="151.8" font-size="9.5" font-weight="700" fill="#0f172a">7.43</text>
+</svg></div>
+
+<h3>4.1. Key Finding: From Model Hallucination to Packaging-Induced Epistemic Starvation</h3>
+<p><em>Google Gemini Frontier High-Reasoning Model</em> committed <strong>0 active misattributions across all 240 blind runs</strong>. Yet because a disciplined frontier model abstains when evidence is truncated or structurally ambiguous, <strong>80.00%</strong> of commercial pages (<em>W0</em>), <strong>80.00%</strong> of <code>/llms.txt</code>-only directories (<em>W2</em>, despite 27.50% partial field recall), and <strong>38.33%</strong> of clean SSR HTML pages (<em>W1</em>) fail end-to-end verification. Full MRM v2.0 packaging (<em>W3</em>) eliminates epistemic starvation (<strong>100.00%</strong> Pass@4) while cutting ingested prompt tokens by <strong>9.71x</strong> against clean SSR HTML (<code>313,649 &rarr; 32,298</code> total tokens) and <strong>15.22x</strong> against ingested commercial HTML (<code>491,520 &rarr; 32,298</code> tokens; <strong>76.09x</strong> exact unrounded factual density gain).</p>
+
+<h2>5. Limitations, Sensitivity &amp; Reproducibility</h2>
+<ul>
+  <li><strong>Observational &amp; Temporal Boundaries:</strong> Origin server logs cover 15 days on <code>kurzemnek.ru</code> and 7 post-cutover days on <code>ya.zerocoder.ru</code>; pooled counts are unnormalized 15d+7d sums, and cross-domain <code>.md</code> share differences (0.46% vs. 9.87%) reflect a quasi-experimental contrast rather than a within-domain RCT. Both stratified Holdout <code>DiD</code> experiments remain frozen through <code>2027-01-15</code>; interim Day-18/19 settled GSC readouts are negative (&minus;14.25 pp and &minus;20.83 pp impressions) due to re-indexing and CMS migration turbulence.</li>
+  <li><strong>Parametric Benchmark Assumptions &amp; Single-Model Scope:</strong> <code>MRM-WebBench v1.0</code> imposes a 32,768-byte (32.0 KiB) single-fetch cap <strong>assumption</strong> on <em>W0</em> (lifting this cap above 60 KiB aligns <em>W0</em> Pass@4 with <em>W1</em> at 61.67% and shifts raw byte ratio to 24.16x, though real commercial storefronts such as <code>zerocoder.ru</code> at 2.38 MiB [2,499,618 B] exceed even a 512 KiB [524,288 B] scraper cap by <strong>4.77x</strong>) and evaluates one frontier reasoning model; cross-model evaluation across heterogeneous LLM families is reserved for Companion Study III.</li>
+  <li><strong>Open Artifacts:</strong> Benchmark builder (<code>benchmark/build_benchmark.py</code>), dataset compiler (<code>benchmark/build_field_datasets.py</code>), 240 blind transcripts, end-to-end SQLite dual-verifier (<code>benchmark/verify_independent_sqlite.py</code>), <code>npx mrm-inspect</code> CLI, and Manifest V3 Chrome Extension are MIT-licensed at <code>https://github.com/kurzemnek/mrm-webbench</code> and linked to <code>https://kurzemnek.ru/method</code>.</li>
+</ul>
+
+<h2>References</h2>
+<ol class="refs">
+  <li>Aggarwal, P., Murahari, V., Rajpurohit, T., Kalyan, A., Narasimhan, K., &amp; Deshpande, A. (2024). GEO: Generative Engine Optimization. <em>Proceedings of ACM SIGKDD (KDD '24)</em>, 5–16. doi:10.1145/3637528.3671900.</li>
+  <li>Guha, R. V., Brickley, D., &amp; Macbeth, S. (2016). Schema.org: Evolution of Structured Data on the Web. <em>Communications of the ACM</em>, 59(2), 44–51.</li>
+  <li>Howard, J. (2024). The <code>/llms.txt</code> file: A proposal for helping language models use websites. Answer.AI Technical Proposal (<code>https://llmstxt.org/</code>).</li>
+  <li>Kohavi, R., Tang, D., &amp; Xu, Y. (2020). <em>Trustworthy Online Controlled Experiments</em>. Cambridge University Press.</li>
+  <li>Koster, M., Illyes, G., Zeller, H., &amp; Sassman, L. (2022). Robots Exclusion Protocol. <em>IETF RFC 9309</em>.</li>
+  <li>Kurzemnek, V. (2026a). Silent Data Failures, Multi-Attribution Divergence, and Runtime Guardrails in Autonomous Ad-Spend Agents: MRM-GuardBench v1.2. <em>CERN Zenodo Preprint</em>, doi:10.5281/zenodo.25429504.</li>
+  <li>Kurzemnek, V. (2026b). Machine-Readable Marketing (MRM) Standard Specification v2.0. <code>https://kurzemnek.ru/method</code>.</li>
+  <li>Lewis, P., et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. <em>NeurIPS</em>, 33, 9459–9474.</li>
+  <li>Liu, N. F., et al. (2024). Lost in the Middle: How Language Models Use Long Contexts. <em>TACL</em>, 12, 157–173.</li>
+  <li>Longpre, S., et al. (2024). Consent in Crisis: The Rapid Decline of the AI Data Commons. <em>NeurIPS Datasets and Benchmarks</em>.</li>
+  <li>McNemar, Q. (1947). Note on the sampling error of the difference between correlated proportions or percentages. <em>Psychometrika</em>, 12(2), 153–157.</li>
+  <li>Nottingham, M. (2017). Web Linking. <em>IETF RFC 8288</em>.</li>
+  <li>Sporny, M., et al. (2020). JSON-LD 1.1: A JSON-based Serialization for Linked Data. <em>W3C Recommendation</em>.</li>
+  <li>Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. <em>JASA</em>, 22(158), 209–212.</li>
+  <li>Zhou, S., et al. (2024). WebArena: A Realistic Web Environment for Building Autonomous Agents. <em>ICLR</em>.</li>
+</ol>
+</body>
+</html>

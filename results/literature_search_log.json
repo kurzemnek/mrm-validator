@@ -1,0 +1,18 @@
+{
+  "protocol": "Neutral Query First (Foma Criterion F11 Anti-Search-Smuggling)",
+  "note": "All external literature queries used neutral academic topic terms without pre-assumed percentages, prices, or directional numerical targets. All quantitative findings in the paper originate from first-party origin logs, Yandex Metrika API, Google Search Console API, live HTTP probes, and blind MRM-WebBench v1.0 execution.",
+  "raw_queries": [
+    {
+      "timestamp_utc": "2026-12-19T16:21:31Z",
+      "tool": "search_web",
+      "query": "\"llms.txt\" OR \"Generative Engine Optimization\" empirical study arXiv 2025 2026",
+      "purpose": "Survey peer-reviewed and arXiv literature on Generative Engine Optimization (GEO) and /llms.txt."
+    },
+    {
+      "timestamp_utc": "2026-12-19T16:37:10Z",
+      "tool": "search_web",
+      "query": "\"Machine-Readable Marketing\" OR \"Машиночитаемый маркетинг\"",
+      "purpose": "Check prior terminology and structured-data marketing literature."
+    }
+  ]
+}

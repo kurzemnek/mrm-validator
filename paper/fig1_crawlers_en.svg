@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 278" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="23" font-size="11.0" font-weight="700" fill="#0f172a">Figure 1. AI-Crawler Markdown Mirror Adoption: &lt;head&gt; Alternate Link (ya.zerocoder.ru, 7d) vs. Prose-Only Links (kurzemnek.ru, 15d)</text>
+<text x="18" y="38" font-size="9.2" fill="#64748b">Pooled 15d+7d (345,379 hits across 21 active AI categories): 13,143 .md vs. 45 /llms.txt fetches (292.07x)</text>
+<rect x="430" y="47" width="11" height="11" rx="2" fill="#0284c7"/>
+<text x="446" y="56" font-size="9.1" fill="#1e293b">ya.zerocoder.ru 7d (&lt;head&gt; alternate .md)</text>
+<rect x="430" y="62" width="11" height="11" rx="2" fill="#94a3b8"/>
+<text x="446" y="71" font-size="9.1" fill="#475569">kurzemnek.ru 15d (body/UI .md links only)</text>
+<text x="148" y="94" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">GPTBot</text>
+<rect x="156" y="82" width="357.9" height="9" rx="2" fill="#0284c7"/>
+<text x="518.9" y="90" font-size="8.7" font-weight="700" fill="#0369a1">42.10% (1,468)</text>
+<rect x="156" y="92" width="53.8" height="8" rx="2" fill="#94a3b8"/>
+<text x="214.8" y="99.5" font-size="8.3" fill="#475569">6.33% (29)</text>
+<text x="148" y="118" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">ClaudeBot</text>
+<rect x="156" y="106" width="297.5" height="9" rx="2" fill="#0284c7"/>
+<text x="458.5" y="114" font-size="8.7" font-weight="700" fill="#0369a1">35.00% (1,650)</text>
+<rect x="156" y="116" width="22.0" height="8" rx="2" fill="#94a3b8"/>
+<text x="183.0" y="123.5" font-size="8.3" fill="#475569">2.59% (11)</text>
+<text x="148" y="142" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">Meta-ExternalAgent</text>
+<rect x="156" y="130" width="281.3" height="9" rx="2" fill="#0284c7"/>
+<text x="442.3" y="138" font-size="8.7" font-weight="700" fill="#0369a1">33.09% (4,046)</text>
+<rect x="156" y="140" width="2.0" height="8" rx="2" fill="#94a3b8"/>
+<text x="163.0" y="147.5" font-size="8.3" fill="#475569">0.21% (16)</text>
+<text x="148" y="166" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">Meta-WebIndexer</text>
+<rect x="156" y="154" width="135.1" height="9" rx="2" fill="#0284c7"/>
+<text x="296.1" y="162" font-size="8.7" font-weight="700" fill="#0369a1">15.89% (2,975)</text>
+<rect x="156" y="164" width="2.3" height="8" rx="2" fill="#94a3b8"/>
+<text x="163.3" y="171.5" font-size="8.3" fill="#475569">0.27% (376)</text>
+<text x="148" y="190" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">KeenableBot</text>
+<rect x="156" y="178" width="90.1" height="9" rx="2" fill="#0284c7"/>
+<text x="251.1" y="186" font-size="8.7" font-weight="700" fill="#0369a1">10.60% (1,118)</text>
+<rect x="156" y="188" width="7.2" height="8" rx="2" fill="#94a3b8"/>
+<text x="168.2" y="195.5" font-size="8.3" fill="#475569">0.85% (6)</text>
+<text x="148" y="214" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">OAI-SearchBot</text>
+<rect x="156" y="202" width="63.8" height="9" rx="2" fill="#0284c7"/>
+<text x="224.8" y="210" font-size="8.7" font-weight="700" fill="#0369a1">7.50% (189)</text>
+<rect x="156" y="212" width="2.0" height="8" rx="2" fill="#94a3b8"/>
+<text x="163.0" y="219.5" font-size="8.3" fill="#475569">0.10% (9)</text>
+<text x="148" y="238" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">Applebot</text>
+<rect x="156" y="226" width="57.8" height="9" rx="2" fill="#0284c7"/>
+<text x="218.8" y="234" font-size="8.7" font-weight="700" fill="#0369a1">6.80% (164)</text>
+<rect x="156" y="236" width="15.5" height="8" rx="2" fill="#94a3b8"/>
+<text x="176.5" y="243.5" font-size="8.3" fill="#475569">1.82% (3)</text>
+<text x="148" y="262" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">PerplexityBot</text>
+<rect x="156" y="250" width="2.0" height="9" rx="2" fill="#0284c7"/>
+<text x="163.0" y="258" font-size="8.7" font-weight="700" fill="#0369a1">0.00% (0)</text>
+<rect x="156" y="260" width="10.5" height="8" rx="2" fill="#94a3b8"/>
+<text x="171.5" y="267.5" font-size="8.3" fill="#475569">1.23% (27)</text>
+</svg>

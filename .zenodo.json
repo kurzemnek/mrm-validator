@@ -1,0 +1,43 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Beyond llms.txt: Empirical AI-Crawler Telemetry, Agent Extraction Accuracy, and Organic Lift of Machine-Readable Web Packaging (MRM-WebBench v1.0)",
+  "creators": [
+    {
+      "name": "Kurzemnek, Valeriy",
+      "affiliation": "Zerocoder; Machine-Readable Marketing Lab (kurzemnek.ru)"
+    }
+  ],
+  "description": "Empirical multi-domain production study combining frozen origin Nginx HTTP logs across kurzemnek.ru (15d: 2026-12-06..20 09:25 UTC, 317,764 requests) and ya.zerocoder.ru (7d post-static MRM cutover: 2026-12-14..20 09:25 UTC, 837,801 requests; unnormalized 15d+7d pooled total = 1,155,565 origin requests, including 345,379 requests [29.89%] across 21 observed AI-crawler categories: 20 named bot families + EmergingAICrawler), bot-filtered Yandex Metrika human sessions across zerocoder.ru, ya.zerocoder.ru, and kurzemnek.ru (2026-01-01..2026-12-19: 3,985 human referrals from 9 generative answer engines), and pre-registered 80/20 stratified Holdout Difference-in-Differences cohorts frozen until 2027-01-15, paired with MRM-WebBench v1.0 (N = 60 scenarios x 4 web packaging conditions = 240 blind agent evaluations) and mrm-inspect (open-source CLI + Manifest V3 Chrome Extension scoring the 100-point MRM Web Packaging Score, MWPS v2.0).",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "Machine-Readable Marketing",
+    "MRM",
+    "Generative Engine Optimization",
+    "GEO",
+    "llms.txt",
+    "JSON-LD",
+    "AI Crawlers",
+    "Markdown Mirrors",
+    "RAG Extraction Benchmark",
+    "Autonomous Marketing Agents"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://kurzemnek.ru/method",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://kurzemnek.ru/proof",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25429504",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

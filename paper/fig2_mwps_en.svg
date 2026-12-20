@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 175" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="24" font-size="11.5" font-weight="700" fill="#0f172a">Figure 2. Live MRM Web Packaging Score (MWPS v2.0, 0–100) Across Three Production Properties</text>
+<text x="172" y="59" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">zerocoder.ru/</text>
+<rect x="182" y="44" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="44" width="194.7" height="20" rx="3" fill="#f59e0b"/>
+<text x="384.7" y="58.5" font-size="9.5" font-weight="700" fill="#0f172a">59/100 — 2,441.0 KiB (2.38 MiB) HTML · No 1:1 .md</text>
+<text x="172" y="90" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">kurzemnek.ru/method</text>
+<rect x="182" y="75" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="75" width="300.3" height="20" rx="3" fill="#6366f1"/>
+<text x="490.3" y="89.5" font-size="9.5" font-weight="700" fill="#0f172a">91/100 — 17.52x compression · DOI @graph</text>
+<text x="172" y="121" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">kurzemnek.ru/proof</text>
+<rect x="182" y="106" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="106" width="313.5" height="20" rx="3" fill="#4f46e5"/>
+<text x="503.5" y="120.5" font-size="9.5" font-weight="700" fill="#0f172a">95/100 — 12.31x compression · noindex .md</text>
+<text x="172" y="152" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">ya.zerocoder.ru/slug/</text>
+<rect x="182" y="137" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="137" width="323.4" height="20" rx="3" fill="#16a34a"/>
+<text x="513.4" y="151.5" font-size="9.5" font-weight="700" fill="#0f172a">98/100 — 5.69x compression · &lt;head&gt; alt .md</text>
+</svg>

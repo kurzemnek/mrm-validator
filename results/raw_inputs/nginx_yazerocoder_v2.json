@@ -1,0 +1,647 @@
+{
+  "domain": "ya.zerocoder.ru",
+  "files_scanned": 6,
+  "total_raw_lines": 838347,
+  "parsed_lines_in_frozen_window": 837801,
+  "distinct_dates": [
+    "14/Dec/2026",
+    "15/Dec/2026",
+    "16/Dec/2026",
+    "17/Dec/2026",
+    "18/Dec/2026",
+    "19/Dec/2026",
+    "20/Dec/2026"
+  ],
+  "first_observed_ts": "20/Dec/2026:00:14:12 +0000",
+  "last_observed_ts": "16/Dec/2026:00:00:29 +0000",
+  "summary_ai_crawlers": {
+    "ai_requests_all": 164038,
+    "ai_requests_2xx_3xx": 163624,
+    "ai_html_all": 113153,
+    "ai_html_2xx_3xx": 113020,
+    "ai_markdown_mirror_all": 12387,
+    "ai_markdown_mirror_2xx_3xx": 12189,
+    "ai_llms_txt_plus_full_all": 0,
+    "ai_llms_txt_plus_full_2xx_3xx": 0
+  },
+  "by_agent_all": {
+    "BrowserOrUndisclosedAgent": 517957,
+    "SyntheticSelfProbe": 83726,
+    "Meta-WebIndexer": 46599,
+    "PerplexityBot": 38262,
+    "CommercialSEOBot": 26678,
+    "EmergingAICrawler": 16801,
+    "Bingbot": 15654,
+    "YandexBot": 14998,
+    "Meta-ExternalAgent": 12511,
+    "KeenableBot": 11084,
+    "OtherDeclaredBot": 7199,
+    "GPTBot": 6124,
+    "Googlebot": 5555,
+    "ExaSearchBot": 4986,
+    "ClaudeBot": 4877,
+    "OAI-SearchBot": 3616,
+    "Amazonbot": 3516,
+    "Bytespider": 2775,
+    "Applebot": 2576,
+    "CCBot": 2507,
+    "ElevenLabsCrawler": 2427,
+    "Baiduspider": 1996,
+    "LinkupBot": 1634,
+    "GoogleOther": 1412,
+    "CogBot": 1091,
+    "ReflectionBot": 789,
+    "ChatGPT-User": 298,
+    "DuckAssistBot": 149,
+    "YandexAdditional": 4
+  },
+  "by_agent_2xx_3xx": {
+    "BrowserOrUndisclosedAgent": 501729,
+    "SyntheticSelfProbe": 82672,
+    "Meta-WebIndexer": 46501,
+    "PerplexityBot": 38219,
+    "CommercialSEOBot": 26609,
+    "EmergingAICrawler": 16789,
+    "Bingbot": 15632,
+    "YandexBot": 14971,
+    "Meta-ExternalAgent": 12372,
+    "KeenableBot": 11078,
+    "OtherDeclaredBot": 7064,
+    "GPTBot": 6108,
+    "ExaSearchBot": 4983,
+    "ClaudeBot": 4833,
+    "Googlebot": 4618,
+    "OAI-SearchBot": 3611,
+    "Amazonbot": 3514,
+    "Bytespider": 2760,
+    "Applebot": 2574,
+    "CCBot": 2507,
+    "ElevenLabsCrawler": 2427,
+    "Baiduspider": 1981,
+    "LinkupBot": 1634,
+    "GoogleOther": 1390,
+    "CogBot": 1090,
+    "ReflectionBot": 789,
+    "ChatGPT-User": 293,
+    "DuckAssistBot": 149,
+    "YandexAdditional": 3
+  },
+  "by_agent_bytes": {
+    "BrowserOrUndisclosedAgent": 24283717232,
+    "Meta-WebIndexer": 3944531187,
+    "SyntheticSelfProbe": 3016853705,
+    "CommercialSEOBot": 1589655073,
+    "Bingbot": 993066875,
+    "GPTBot": 964802398,
+    "PerplexityBot": 868138501,
+    "Meta-ExternalAgent": 726679341,
+    "YandexBot": 721964996,
+    "Googlebot": 713318322,
+    "KeenableBot": 503178032,
+    "Amazonbot": 454203330,
+    "OtherDeclaredBot": 298200412,
+    "OAI-SearchBot": 144404018,
+    "ExaSearchBot": 140738613,
+    "ElevenLabsCrawler": 125558367,
+    "EmergingAICrawler": 91068340,
+    "CCBot": 62166876,
+    "Bytespider": 61078586,
+    "ClaudeBot": 53724684,
+    "Baiduspider": 49496123,
+    "Applebot": 46267417,
+    "LinkupBot": 32309093,
+    "GoogleOther": 28446203,
+    "CogBot": 23093380,
+    "ReflectionBot": 19245588,
+    "ChatGPT-User": 9309712,
+    "DuckAssistBot": 5023867,
+    "YandexAdditional": 17102
+  },
+  "matrix_all": {
+    "Bingbot": {
+      "html_document": 11189,
+      "markdown_mirror": 917,
+      "static_or_aux": 3476,
+      "sitemap_xml": 51,
+      "robots_txt": 20,
+      "wp_rest_json": 1
+    },
+    "Googlebot": {
+      "static_or_aux": 2652,
+      "html_document": 2778,
+      "robots_txt": 35,
+      "sitemap_xml": 52,
+      "machine_json": 37,
+      "markdown_mirror": 1
+    },
+    "BrowserOrUndisclosedAgent": {
+      "html_document": 302711,
+      "static_or_aux": 202205,
+      "wp_rest_json": 8141,
+      "markdown_mirror": 2443,
+      "machine_json": 588,
+      "sitemap_xml": 1169,
+      "robots_txt": 593,
+      "llms_txt": 59,
+      "llms_full_txt": 48
+    },
+    "Bytespider": {
+      "html_document": 1502,
+      "static_or_aux": 1245,
+      "robots_txt": 14,
+      "wp_rest_json": 14
+    },
+    "Meta-ExternalAgent": {
+      "html_document": 8181,
+      "wp_rest_json": 34,
+      "markdown_mirror": 4046,
+      "static_or_aux": 248,
+      "robots_txt": 2
+    },
+    "KeenableBot": {
+      "markdown_mirror": 1118,
+      "static_or_aux": 529,
+      "html_document": 9431,
+      "robots_txt": 6
+    },
+    "Amazonbot": {
+      "html_document": 1299,
+      "static_or_aux": 2214,
+      "robots_txt": 3
+    },
+    "ReflectionBot": {
+      "html_document": 775,
+      "static_or_aux": 8,
+      "robots_txt": 6
+    },
+    "SyntheticSelfProbe": {
+      "wp_rest_json": 854,
+      "html_document": 5045,
+      "static_or_aux": 77778,
+      "robots_txt": 3,
+      "markdown_mirror": 5,
+      "sitemap_xml": 32,
+      "machine_json": 7,
+      "llms_txt": 2
+    },
+    "OAI-SearchBot": {
+      "html_document": 2332,
+      "sitemap_xml": 120,
+      "markdown_mirror": 189,
+      "static_or_aux": 932,
+      "robots_txt": 43
+    },
+    "OtherDeclaredBot": {
+      "static_or_aux": 1518,
+      "html_document": 5089,
+      "robots_txt": 570,
+      "sitemap_xml": 20,
+      "machine_json": 2
+    },
+    "YandexBot": {
+      "html_document": 14471,
+      "robots_txt": 216,
+      "markdown_mirror": 60,
+      "sitemap_xml": 36,
+      "static_or_aux": 212,
+      "llms_txt": 3
+    },
+    "Meta-WebIndexer": {
+      "static_or_aux": 27732,
+      "html_document": 15748,
+      "markdown_mirror": 2975,
+      "sitemap_xml": 76,
+      "wp_rest_json": 68
+    },
+    "ExaSearchBot": {
+      "html_document": 3594,
+      "static_or_aux": 1386,
+      "robots_txt": 6
+    },
+    "DuckAssistBot": {
+      "html_document": 92,
+      "robots_txt": 31,
+      "static_or_aux": 26
+    },
+    "PerplexityBot": {
+      "html_document": 38189,
+      "robots_txt": 39,
+      "static_or_aux": 34
+    },
+    "Applebot": {
+      "html_document": 2246,
+      "static_or_aux": 118,
+      "markdown_mirror": 164,
+      "robots_txt": 18,
+      "sitemap_xml": 30
+    },
+    "CCBot": {
+      "html_document": 2476,
+      "robots_txt": 19,
+      "sitemap_xml": 12
+    },
+    "Baiduspider": {
+      "html_document": 1707,
+      "static_or_aux": 144,
+      "markdown_mirror": 141,
+      "wp_rest_json": 4
+    },
+    "LinkupBot": {
+      "robots_txt": 353,
+      "html_document": 1281
+    },
+    "ClaudeBot": {
+      "robots_txt": 71,
+      "sitemap_xml": 78,
+      "html_document": 3064,
+      "markdown_mirror": 1650,
+      "static_or_aux": 14
+    },
+    "CommercialSEOBot": {
+      "html_document": 19356,
+      "robots_txt": 183,
+      "sitemap_xml": 107,
+      "static_or_aux": 7025,
+      "wp_rest_json": 7
+    },
+    "GPTBot": {
+      "static_or_aux": 2637,
+      "html_document": 2019,
+      "markdown_mirror": 1468
+    },
+    "ChatGPT-User": {
+      "html_document": 295,
+      "static_or_aux": 2,
+      "machine_json": 1
+    },
+    "GoogleOther": {
+      "html_document": 1270,
+      "static_or_aux": 140,
+      "markdown_mirror": 2
+    },
+    "EmergingAICrawler": {
+      "robots_txt": 41,
+      "sitemap_xml": 45,
+      "html_document": 16694,
+      "static_or_aux": 21
+    },
+    "ElevenLabsCrawler": {
+      "robots_txt": 7,
+      "html_document": 1577,
+      "static_or_aux": 68,
+      "markdown_mirror": 775
+    },
+    "CogBot": {
+      "robots_txt": 4,
+      "html_document": 1087
+    },
+    "YandexAdditional": {
+      "html_document": 1,
+      "static_or_aux": 3
+    },
+    "Google-Extended": {}
+  },
+  "matrix_2xx_3xx": {
+    "Bingbot": {
+      "html_document": 11170,
+      "markdown_mirror": 917,
+      "static_or_aux": 3476,
+      "sitemap_xml": 49,
+      "robots_txt": 20
+    },
+    "Googlebot": {
+      "static_or_aux": 2618,
+      "html_document": 1918,
+      "robots_txt": 35,
+      "sitemap_xml": 47
+    },
+    "BrowserOrUndisclosedAgent": {
+      "html_document": 292846,
+      "static_or_aux": 200965,
+      "markdown_mirror": 2238,
+      "wp_rest_json": 3819,
+      "sitemap_xml": 1161,
+      "robots_txt": 593,
+      "llms_txt": 59,
+      "llms_full_txt": 48
+    },
+    "Bytespider": {
+      "html_document": 1501,
+      "static_or_aux": 1245,
+      "robots_txt": 14
+    },
+    "Meta-ExternalAgent": {
+      "html_document": 8164,
+      "markdown_mirror": 3963,
+      "static_or_aux": 241,
+      "robots_txt": 2,
+      "wp_rest_json": 2
+    },
+    "KeenableBot": {
+      "markdown_mirror": 1118,
+      "static_or_aux": 529,
+      "html_document": 9425,
+      "robots_txt": 6
+    },
+    "Amazonbot": {
+      "html_document": 1297,
+      "static_or_aux": 2214,
+      "robots_txt": 3
+    },
+    "ReflectionBot": {
+      "html_document": 775,
+      "static_or_aux": 8,
+      "robots_txt": 6
+    },
+    "OAI-SearchBot": {
+      "html_document": 2332,
+      "sitemap_xml": 115,
+      "markdown_mirror": 189,
+      "static_or_aux": 932,
+      "robots_txt": 43
+    },
+    "OtherDeclaredBot": {
+      "static_or_aux": 1423,
+      "html_document": 5051,
+      "robots_txt": 570,
+      "sitemap_xml": 20
+    },
+    "YandexBot": {
+      "html_document": 14444,
+      "robots_txt": 216,
+      "markdown_mirror": 60,
+      "sitemap_xml": 36,
+      "static_or_aux": 212,
+      "llms_txt": 3
+    },
+    "Meta-WebIndexer": {
+      "static_or_aux": 27729,
+      "html_document": 15742,
+      "markdown_mirror": 2899,
+      "sitemap_xml": 70,
+      "wp_rest_json": 61
+    },
+    "ExaSearchBot": {
+      "html_document": 3591,
+      "static_or_aux": 1386,
+      "robots_txt": 6
+    },
+    "DuckAssistBot": {
+      "html_document": 92,
+      "robots_txt": 31,
+      "static_or_aux": 26
+    },
+    "PerplexityBot": {
+      "html_document": 38146,
+      "robots_txt": 39,
+      "static_or_aux": 34
+    },
+    "Applebot": {
+      "html_document": 2244,
+      "static_or_aux": 118,
+      "markdown_mirror": 164,
+      "robots_txt": 18,
+      "sitemap_xml": 30
+    },
+    "CCBot": {
+      "html_document": 2476,
+      "robots_txt": 19,
+      "sitemap_xml": 12
+    },
+    "Baiduspider": {
+      "html_document": 1696,
+      "static_or_aux": 144,
+      "markdown_mirror": 141
+    },
+    "LinkupBot": {
+      "robots_txt": 353,
+      "html_document": 1281
+    },
+    "ClaudeBot": {
+      "robots_txt": 71,
+      "sitemap_xml": 78,
+      "html_document": 3057,
+      "markdown_mirror": 1613,
+      "static_or_aux": 14
+    },
+    "CommercialSEOBot": {
+      "html_document": 19296,
+      "robots_txt": 183,
+      "sitemap_xml": 107,
+      "static_or_aux": 7023
+    },
+    "GPTBot": {
+      "static_or_aux": 2635,
+      "html_document": 2005,
+      "markdown_mirror": 1468
+    },
+    "ChatGPT-User": {
+      "html_document": 291,
+      "static_or_aux": 2
+    },
+    "GoogleOther": {
+      "html_document": 1256,
+      "static_or_aux": 134
+    },
+    "EmergingAICrawler": {
+      "robots_txt": 41,
+      "sitemap_xml": 45,
+      "html_document": 16682,
+      "static_or_aux": 21
+    },
+    "SyntheticSelfProbe": {
+      "html_document": 4914,
+      "static_or_aux": 77580,
+      "wp_rest_json": 136,
+      "robots_txt": 3,
+      "markdown_mirror": 5,
+      "sitemap_xml": 32,
+      "llms_txt": 2
+    },
+    "ElevenLabsCrawler": {
+      "robots_txt": 7,
+      "html_document": 1577,
+      "static_or_aux": 68,
+      "markdown_mirror": 775
+    },
+    "CogBot": {
+      "robots_txt": 4,
+      "html_document": 1086
+    },
+    "YandexAdditional": {
+      "static_or_aux": 3
+    },
+    "Google-Extended": {}
+  },
+  "layer_bytes_2xx_3xx": {
+    "Bingbot": {
+      "html_document": 232473993,
+      "markdown_mirror": 5780084,
+      "static_or_aux": 754277365,
+      "sitemap_xml": 372414,
+      "robots_txt": 9340
+    },
+    "Googlebot": {
+      "static_or_aux": 663421907,
+      "html_document": 39876687,
+      "robots_txt": 16345,
+      "sitemap_xml": 945378
+    },
+    "BrowserOrUndisclosedAgent": {
+      "html_document": 15472700604,
+      "static_or_aux": 8539795452,
+      "markdown_mirror": 19606976,
+      "wp_rest_json": 185725,
+      "sitemap_xml": 81629724,
+      "robots_txt": 271805,
+      "llms_txt": 1919090,
+      "llms_full_txt": 16733862
+    },
+    "Bytespider": {
+      "html_document": 39648904,
+      "static_or_aux": 21419408,
+      "robots_txt": 6538
+    },
+    "Meta-ExternalAgent": {
+      "html_document": 196973303,
+      "markdown_mirror": 21567812,
+      "static_or_aux": 507354764,
+      "robots_txt": 934,
+      "wp_rest_json": 68
+    },
+    "KeenableBot": {
+      "markdown_mirror": 7342843,
+      "static_or_aux": 378233582,
+      "html_document": 117567777,
+      "robots_txt": 2802
+    },
+    "Amazonbot": {
+      "html_document": 34625250,
+      "static_or_aux": 419561508,
+      "robots_txt": 1401
+    },
+    "ReflectionBot": {
+      "html_document": 18589115,
+      "static_or_aux": 653671,
+      "robots_txt": 2802
+    },
+    "OAI-SearchBot": {
+      "html_document": 54100560,
+      "sitemap_xml": 1749846,
+      "markdown_mirror": 1478367,
+      "static_or_aux": 87006894,
+      "robots_txt": 20081
+    },
+    "OtherDeclaredBot": {
+      "static_or_aux": 174504557,
+      "html_document": 119717550,
+      "robots_txt": 266190,
+      "sitemap_xml": 385322
+    },
+    "YandexBot": {
+      "html_document": 371411443,
+      "robots_txt": 100872,
+      "markdown_mirror": 462227,
+      "sitemap_xml": 294005,
+      "static_or_aux": 349408671,
+      "llms_txt": 27120
+    },
+    "Meta-WebIndexer": {
+      "static_or_aux": 3577513146,
+      "html_document": 346536343,
+      "markdown_mirror": 18522768,
+      "sitemap_xml": 1496535,
+      "wp_rest_json": 2074
+    },
+    "ExaSearchBot": {
+      "html_document": 77666414,
+      "static_or_aux": 63040435,
+      "robots_txt": 2802
+    },
+    "DuckAssistBot": {
+      "html_document": 2343010,
+      "robots_txt": 14477,
+      "static_or_aux": 2666380
+    },
+    "PerplexityBot": {
+      "html_document": 848364301,
+      "robots_txt": 18213,
+      "static_or_aux": 19365050
+    },
+    "Applebot": {
+      "html_document": 36378534,
+      "static_or_aux": 8185282,
+      "markdown_mirror": 1094299,
+      "robots_txt": 8406,
+      "sitemap_xml": 594856
+    },
+    "CCBot": {
+      "html_document": 61864351,
+      "robots_txt": 8873,
+      "sitemap_xml": 293652
+    },
+    "Baiduspider": {
+      "html_document": 40704716,
+      "static_or_aux": 7809588,
+      "markdown_mirror": 898964
+    },
+    "LinkupBot": {
+      "robots_txt": 164851,
+      "html_document": 32144242
+    },
+    "ClaudeBot": {
+      "robots_txt": 33157,
+      "sitemap_xml": 29248,
+      "html_document": 44899019,
+      "markdown_mirror": 7847857,
+      "static_or_aux": 762371
+    },
+    "CommercialSEOBot": {
+      "html_document": 428167439,
+      "robots_txt": 85461,
+      "sitemap_xml": 2472304,
+      "static_or_aux": 1158426086
+    },
+    "GPTBot": {
+      "static_or_aux": 931415372,
+      "html_document": 27143061,
+      "markdown_mirror": 6145099
+    },
+    "ChatGPT-User": {
+      "html_document": 7226640,
+      "static_or_aux": 2013012
+    },
+    "GoogleOther": {
+      "html_document": 26735921,
+      "static_or_aux": 1585408
+    },
+    "EmergingAICrawler": {
+      "robots_txt": 5137,
+      "sitemap_xml": 588048,
+      "html_document": 90370924,
+      "static_or_aux": 87097
+    },
+    "SyntheticSelfProbe": {
+      "html_document": 260305384,
+      "static_or_aux": 2746078050,
+      "wp_rest_json": 7287,
+      "robots_txt": 1401,
+      "markdown_mirror": 104933,
+      "sitemap_xml": 6562571,
+      "llms_txt": 59262
+    },
+    "ElevenLabsCrawler": {
+      "robots_txt": 3269,
+      "html_document": 36489814,
+      "static_or_aux": 84038593,
+      "markdown_mirror": 5026691
+    },
+    "CogBot": {
+      "robots_txt": 1868,
+      "html_document": 23081858
+    },
+    "YandexAdditional": {
+      "static_or_aux": 7448
+    }
+  }
+}

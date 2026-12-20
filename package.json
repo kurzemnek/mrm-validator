@@ -1,18 +1,21 @@
 {
   "name": "mrm-validator",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "CLI & Node.js validator for Machine-Readable Marketing (MRM v2.0) & GEO readiness: llms.txt (<32 KiB), JSON-LD @graph entity linkage, AI-bot robots.txt rules, and Markdown twins.",
   "type": "module",
   "bin": {
-    "mrm-validator": "./bin/mrm-validator.mjs"
+    "mrm-validator": "./bin/mrm-validator.mjs",
+    "mrm-inspect": "./bin/mrm-inspect.mjs"
   },
   "main": "./src/index.mjs",
   "exports": {
-    ".": "./src/index.mjs"
+    ".": "./src/index.mjs",
+    "./inspector-core": "./lib/inspector-core.mjs"
   },
   "files": [
     "bin/",
     "src/",
+    "lib/",
     "README.md",
     "LICENSE"
   ],
@@ -27,7 +30,7 @@
   "bugs": {
     "url": "https://github.com/kurzemnek/mrm-validator/issues"
   },
-  "author": "Valery Kurzemnek <v@kurzemnek.ru> (https://kurzemnek.ru)",
+  "author": "Valeriy Kurzemnek <v@kurzemnek.ru> (https://kurzemnek.ru/method)",
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"

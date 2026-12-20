@@ -1,0 +1,361 @@
+[
+  {
+    "standard": "Machine-Readable Marketing (MRM v2.0)",
+    "reference": "https://kurzemnek.ru/method",
+    "targetUrl": "https://zerocoder.ru/",
+    "origin": "https://zerocoder.ru",
+    "totalScore": 59,
+    "maxScore": 100,
+    "tier": "Tier 1 — Partial / Routing-Only Packaging",
+    "tokenCompressionRatio": 110.8,
+    "breakdown": {
+      "L1_robots_governance": {
+        "score": 18,
+        "max": 20,
+        "notes": [
+          "/robots.txt HTTP 200 and root crawlable (+5)",
+          "5/5 primary AI crawlers permitted (+10)",
+          "Sitemap directive declared in robots.txt (+3)"
+        ]
+      },
+      "L2_agent_manifest": {
+        "score": 17,
+        "max": 20,
+        "notes": [
+          "/llms.txt valid Markdown (22560 B) (+8)",
+          "/llms.txt fits <32 KiB single-turn context budget (+6)",
+          "/llms-full.txt extended corpus available (+3)"
+        ]
+      },
+      "L3_jsonld_entity_graph": {
+        "score": 17,
+        "max": 20,
+        "notes": [
+          "SSR JSON-LD detected (2 nodes: EducationalOrganization, WebSite) (+6)",
+          "Unified @graph or multi-entity schema (>=3 nodes) (+4)",
+          "Persistent @id entity linkage (2 @ids) (+4)",
+          "External authority/DOI provenance anchors (1) (+3)"
+        ]
+      },
+      "L4_markdown_mirrors": {
+        "score": 0,
+        "max": 20,
+        "notes": [
+          "No 1:1 Markdown mirror resolved for target URL (+0)"
+        ]
+      },
+      "L5_ssr_token_efficiency": {
+        "score": 7,
+        "max": 20,
+        "notes": [
+          "Partial SSR text without full semantic landmarks (+4)",
+          "Bloated HTML payload (2441.0 KiB > 1,500,000 B; severe RAG truncation risk) (+0)",
+          "Machine surface compression 110.8x (+3)"
+        ]
+      }
+    },
+    "rawProbe": {
+      "dom": {
+        "pageUrl": "https://zerocoder.ru/",
+        "htmlBytes": 2499618,
+        "estimatedHtmlTokens": 624905,
+        "visibleTextBytes": 44997,
+        "visibleTextChars": 26162,
+        "hasMainOrArticle": false,
+        "hasH1": false,
+        "alternateMarkdownHref": null,
+        "bodyMarkdownHref": null
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "validBlocks": 1,
+        "nodeCount": 2,
+        "hasGraphArray": true,
+        "types": [
+          "EducationalOrganization",
+          "WebSite"
+        ],
+        "idCount": 2,
+        "crossRefCount": 1,
+        "provenanceCount": 1
+      },
+      "markdownMirrorUrl": null,
+      "markdownMirrorBytes": 0,
+      "llmsTxtBytes": 22560
+    }
+  },
+  {
+    "standard": "Machine-Readable Marketing (MRM v2.0)",
+    "reference": "https://kurzemnek.ru/method",
+    "targetUrl": "https://ya.zerocoder.ru/qwen-ne-rabotaet/",
+    "origin": "https://ya.zerocoder.ru",
+    "totalScore": 98,
+    "maxScore": 100,
+    "tier": "Tier 3 — MRM v2.0 Native Dual-Surface",
+    "tokenCompressionRatio": 5.69,
+    "breakdown": {
+      "L1_robots_governance": {
+        "score": 18,
+        "max": 20,
+        "notes": [
+          "/robots.txt HTTP 200 and root crawlable (+5)",
+          "5/5 primary AI crawlers permitted (+10)",
+          "Sitemap directive declared in robots.txt (+3)"
+        ]
+      },
+      "L2_agent_manifest": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "/llms.txt valid Markdown (29631 B) (+8)",
+          "/llms.txt fits <32 KiB single-turn context budget (+6)",
+          "/llms-full.txt extended corpus available (+3)",
+          "Machine spec / blueprint endpoints indexed in /llms.txt (+3)"
+        ]
+      },
+      "L3_jsonld_entity_graph": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "SSR JSON-LD detected (8 nodes: Article, WebPage, BreadcrumbList, WebSite, Person) (+6)",
+          "Unified @graph or multi-entity schema (>=3 nodes) (+4)",
+          "Persistent @id entity linkage (7 @ids) (+4)",
+          "External authority/DOI provenance anchors (2) (+6)"
+        ]
+      },
+      "L4_markdown_mirrors": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "1:1 Markdown mirror HTTP 200 (21587 B) (+8)",
+          "<link rel=\"alternate\" type=\"text/markdown\"> in <head> (+8)",
+          "X-Robots-Tag: noindex cannibalization guard on .md (+4)"
+        ]
+      },
+      "L5_ssr_token_efficiency": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "Semantic SSR landmarks (<main>/<article>, <h1>, prose >=800 chars) (+8)",
+          "Compact SSR HTML payload (120.0 KiB <= 200,000 B) (+6)",
+          "1:1 Markdown token compression 5.69x (>=4.0x) (+6)"
+        ]
+      }
+    },
+    "rawProbe": {
+      "dom": {
+        "pageUrl": "https://ya.zerocoder.ru/qwen-ne-rabotaet/",
+        "htmlBytes": 122901,
+        "estimatedHtmlTokens": 30725,
+        "visibleTextBytes": 29786,
+        "visibleTextChars": 17324,
+        "hasMainOrArticle": true,
+        "hasH1": true,
+        "alternateMarkdownHref": "https://ya.zerocoder.ru/qwen-ne-rabotaet/index.md",
+        "bodyMarkdownHref": null
+      },
+      "jsonLd": {
+        "blockCount": 2,
+        "validBlocks": 2,
+        "nodeCount": 8,
+        "hasGraphArray": true,
+        "types": [
+          "Article",
+          "WebPage",
+          "BreadcrumbList",
+          "WebSite",
+          "Person",
+          "Organization",
+          "EducationalOrganization",
+          "ImageObject",
+          "FAQPage"
+        ],
+        "idCount": 7,
+        "crossRefCount": 12,
+        "provenanceCount": 2
+      },
+      "markdownMirrorUrl": "https://ya.zerocoder.ru/qwen-ne-rabotaet/index.md",
+      "markdownMirrorBytes": 21587,
+      "llmsTxtBytes": 29631
+    }
+  },
+  {
+    "standard": "Machine-Readable Marketing (MRM v2.0)",
+    "reference": "https://kurzemnek.ru/method",
+    "targetUrl": "https://kurzemnek.ru/method",
+    "origin": "https://kurzemnek.ru",
+    "totalScore": 91,
+    "maxScore": 100,
+    "tier": "Tier 3 — MRM v2.0 Native Dual-Surface",
+    "tokenCompressionRatio": 17.52,
+    "breakdown": {
+      "L1_robots_governance": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "/robots.txt HTTP 200 and root crawlable (+5)",
+          "5/5 primary AI crawlers permitted (+10)",
+          "Sitemap directive declared in robots.txt (+3)",
+          "Explicit AI crawler governance stanzas present (+2)"
+        ]
+      },
+      "L2_agent_manifest": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "/llms.txt valid Markdown (31390 B) (+8)",
+          "/llms.txt fits <32 KiB single-turn context budget (+6)",
+          "/llms-full.txt extended corpus available (+3)",
+          "Machine spec / blueprint endpoints indexed in /llms.txt (+3)"
+        ]
+      },
+      "L3_jsonld_entity_graph": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "SSR JSON-LD detected (3 nodes: Article, DefinedTermSet, ScholarlyArticle) (+6)",
+          "Unified @graph or multi-entity schema (>=3 nodes) (+4)",
+          "Persistent @id entity linkage (3 @ids) (+4)",
+          "External authority/DOI provenance anchors (6) (+6)"
+        ]
+      },
+      "L4_markdown_mirrors": {
+        "score": 13,
+        "max": 20,
+        "notes": [
+          "1:1 Markdown mirror HTTP 200 (19165 B) (+8)",
+          "Visible <a href='*.md'> mirror link in DOM (+5)"
+        ]
+      },
+      "L5_ssr_token_efficiency": {
+        "score": 18,
+        "max": 20,
+        "notes": [
+          "Semantic SSR landmarks (<main>/<article>, <h1>, prose >=800 chars) (+8)",
+          "Moderate SSR HTML payload (327.9 KiB <= 500,000 B) (+4)",
+          "1:1 Markdown token compression 17.52x (>=4.0x) (+6)"
+        ]
+      }
+    },
+    "rawProbe": {
+      "dom": {
+        "pageUrl": "https://kurzemnek.ru/method",
+        "htmlBytes": 335801,
+        "estimatedHtmlTokens": 83950,
+        "visibleTextBytes": 28807,
+        "visibleTextChars": 16936,
+        "hasMainOrArticle": true,
+        "hasH1": true,
+        "alternateMarkdownHref": null,
+        "bodyMarkdownHref": "/method.md"
+      },
+      "jsonLd": {
+        "blockCount": 2,
+        "validBlocks": 2,
+        "nodeCount": 3,
+        "hasGraphArray": true,
+        "types": [
+          "Article",
+          "DefinedTermSet",
+          "ScholarlyArticle"
+        ],
+        "idCount": 3,
+        "crossRefCount": 2,
+        "provenanceCount": 6
+      },
+      "markdownMirrorUrl": "https://kurzemnek.ru/method.md",
+      "markdownMirrorBytes": 19165,
+      "llmsTxtBytes": 31390
+    }
+  },
+  {
+    "standard": "Machine-Readable Marketing (MRM v2.0)",
+    "reference": "https://kurzemnek.ru/method",
+    "targetUrl": "https://kurzemnek.ru/proof",
+    "origin": "https://kurzemnek.ru",
+    "totalScore": 95,
+    "maxScore": 100,
+    "tier": "Tier 3 — MRM v2.0 Native Dual-Surface",
+    "tokenCompressionRatio": 12.31,
+    "breakdown": {
+      "L1_robots_governance": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "/robots.txt HTTP 200 and root crawlable (+5)",
+          "5/5 primary AI crawlers permitted (+10)",
+          "Sitemap directive declared in robots.txt (+3)",
+          "Explicit AI crawler governance stanzas present (+2)"
+        ]
+      },
+      "L2_agent_manifest": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "/llms.txt valid Markdown (31390 B) (+8)",
+          "/llms.txt fits <32 KiB single-turn context budget (+6)",
+          "/llms-full.txt extended corpus available (+3)",
+          "Machine spec / blueprint endpoints indexed in /llms.txt (+3)"
+        ]
+      },
+      "L3_jsonld_entity_graph": {
+        "score": 20,
+        "max": 20,
+        "notes": [
+          "SSR JSON-LD detected (3 nodes: ProfilePage, ScholarlyArticle, BreadcrumbList) (+6)",
+          "Unified @graph or multi-entity schema (>=3 nodes) (+4)",
+          "Persistent @id entity linkage (2 @ids) (+4)",
+          "External authority/DOI provenance anchors (3) (+6)"
+        ]
+      },
+      "L4_markdown_mirrors": {
+        "score": 17,
+        "max": 20,
+        "notes": [
+          "1:1 Markdown mirror HTTP 200 (23037 B) (+8)",
+          "Visible <a href='*.md'> mirror link in DOM (+5)",
+          "X-Robots-Tag: noindex cannibalization guard on .md (+4)"
+        ]
+      },
+      "L5_ssr_token_efficiency": {
+        "score": 18,
+        "max": 20,
+        "notes": [
+          "Semantic SSR landmarks (<main>/<article>, <h1>, prose >=800 chars) (+8)",
+          "Moderate SSR HTML payload (276.9 KiB <= 500,000 B) (+4)",
+          "1:1 Markdown token compression 12.31x (>=4.0x) (+6)"
+        ]
+      }
+    },
+    "rawProbe": {
+      "dom": {
+        "pageUrl": "https://kurzemnek.ru/proof",
+        "htmlBytes": 283536,
+        "estimatedHtmlTokens": 70884,
+        "visibleTextBytes": 20428,
+        "visibleTextChars": 12546,
+        "hasMainOrArticle": true,
+        "hasH1": true,
+        "alternateMarkdownHref": null,
+        "bodyMarkdownHref": "/proof.md"
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "validBlocks": 1,
+        "nodeCount": 3,
+        "hasGraphArray": true,
+        "types": [
+          "ProfilePage",
+          "ScholarlyArticle",
+          "BreadcrumbList"
+        ],
+        "idCount": 2,
+        "crossRefCount": 2,
+        "provenanceCount": 3
+      },
+      "markdownMirrorUrl": "https://kurzemnek.ru/proof.md",
+      "markdownMirrorBytes": 23037,
+      "llmsTxtBytes": 31390
+    }
+  }
+]

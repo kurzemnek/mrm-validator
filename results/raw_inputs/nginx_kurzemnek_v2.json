@@ -1,0 +1,690 @@
+{
+  "domain": "kurzemnek.ru",
+  "files_scanned": 15,
+  "total_raw_lines": 318128,
+  "parsed_lines_in_frozen_window": 317764,
+  "distinct_dates": [
+    "06/Dec/2026",
+    "07/Dec/2026",
+    "08/Dec/2026",
+    "09/Dec/2026",
+    "10/Dec/2026",
+    "11/Dec/2026",
+    "12/Dec/2026",
+    "13/Dec/2026",
+    "14/Dec/2026",
+    "15/Dec/2026",
+    "16/Dec/2026",
+    "17/Dec/2026",
+    "18/Dec/2026",
+    "19/Dec/2026",
+    "20/Dec/2026"
+  ],
+  "first_observed_ts": "20/Dec/2026:00:00:26 +0000",
+  "last_observed_ts": "11/Dec/2026:23:59:12 +0000",
+  "summary_ai_crawlers": {
+    "ai_requests_all": 181341,
+    "ai_requests_2xx_3xx": 180778,
+    "ai_html_all": 164468,
+    "ai_html_2xx_3xx": 164038,
+    "ai_markdown_mirror_all": 756,
+    "ai_markdown_mirror_2xx_3xx": 756,
+    "ai_llms_txt_plus_full_all": 45,
+    "ai_llms_txt_plus_full_2xx_3xx": 45
+  },
+  "by_agent_all": {
+    "Meta-WebIndexer": 148404,
+    "BrowserOrUndisclosedAgent": 109446,
+    "SyntheticSelfProbe": 12579,
+    "OAI-SearchBot": 9984,
+    "Meta-ExternalAgent": 8287,
+    "CommercialSEOBot": 4356,
+    "EmergingAICrawler": 4293,
+    "OtherDeclaredBot": 3591,
+    "Googlebot": 2599,
+    "PerplexityBot": 2385,
+    "YandexBot": 2215,
+    "YandexAdditional": 1385,
+    "Bingbot": 1266,
+    "GPTBot": 1224,
+    "Bytespider": 1201,
+    "ClaudeBot": 975,
+    "GoogleOther": 923,
+    "KeenableBot": 722,
+    "Applebot": 551,
+    "ExaSearchBot": 513,
+    "Baiduspider": 371,
+    "ChatGPT-User": 206,
+    "ElevenLabsCrawler": 147,
+    "ReflectionBot": 77,
+    "DuckAssistBot": 64
+  },
+  "by_agent_2xx_3xx": {
+    "Meta-WebIndexer": 147934,
+    "BrowserOrUndisclosedAgent": 87973,
+    "SyntheticSelfProbe": 11249,
+    "OAI-SearchBot": 9980,
+    "Meta-ExternalAgent": 8258,
+    "CommercialSEOBot": 4350,
+    "EmergingAICrawler": 4293,
+    "OtherDeclaredBot": 3267,
+    "PerplexityBot": 2384,
+    "Googlebot": 2271,
+    "YandexBot": 2213,
+    "YandexAdditional": 1373,
+    "Bingbot": 1256,
+    "GPTBot": 1224,
+    "Bytespider": 1199,
+    "ClaudeBot": 974,
+    "GoogleOther": 923,
+    "KeenableBot": 722,
+    "Applebot": 549,
+    "ExaSearchBot": 501,
+    "Baiduspider": 371,
+    "ChatGPT-User": 196,
+    "ElevenLabsCrawler": 147,
+    "ReflectionBot": 77,
+    "DuckAssistBot": 44
+  },
+  "by_agent_bytes": {
+    "BrowserOrUndisclosedAgent": 4463703503,
+    "Meta-WebIndexer": 2269683136,
+    "Meta-ExternalAgent": 1013781039,
+    "GPTBot": 591395752,
+    "Googlebot": 463914905,
+    "CommercialSEOBot": 346564572,
+    "EmergingAICrawler": 339905024,
+    "SyntheticSelfProbe": 296738262,
+    "PerplexityBot": 193294441,
+    "OtherDeclaredBot": 193078232,
+    "YandexBot": 147041923,
+    "OAI-SearchBot": 136973188,
+    "Bingbot": 87765667,
+    "Bytespider": 87150035,
+    "KeenableBot": 63588166,
+    "ClaudeBot": 42468063,
+    "ExaSearchBot": 33329993,
+    "Applebot": 19706065,
+    "YandexAdditional": 18131473,
+    "Baiduspider": 14668190,
+    "ChatGPT-User": 13104154,
+    "ElevenLabsCrawler": 11550422,
+    "GoogleOther": 10738673,
+    "ReflectionBot": 5791503,
+    "DuckAssistBot": 3016088
+  },
+  "matrix_all": {
+    "BrowserOrUndisclosedAgent": {
+      "html_document": 56132,
+      "robots_txt": 268,
+      "markdown_mirror": 785,
+      "static_or_aux": 49464,
+      "sitemap_xml": 311,
+      "wp_rest_json": 8,
+      "machine_json": 2327,
+      "llms_txt": 107,
+      "research_pdf": 22,
+      "llms_full_txt": 22
+    },
+    "KeenableBot": {
+      "html_document": 698,
+      "markdown_mirror": 6,
+      "static_or_aux": 8,
+      "llms_txt": 5,
+      "robots_txt": 4,
+      "sitemap_xml": 1
+    },
+    "Bytespider": {
+      "html_document": 1033,
+      "markdown_mirror": 63,
+      "static_or_aux": 96,
+      "robots_txt": 8,
+      "llms_txt": 1
+    },
+    "Meta-ExternalAgent": {
+      "html_document": 7532,
+      "static_or_aux": 730,
+      "llms_txt": 6,
+      "robots_txt": 2,
+      "markdown_mirror": 16,
+      "llms_full_txt": 1
+    },
+    "ExaSearchBot": {
+      "html_document": 335,
+      "static_or_aux": 136,
+      "markdown_mirror": 27,
+      "robots_txt": 15
+    },
+    "Googlebot": {
+      "html_document": 785,
+      "static_or_aux": 1653,
+      "sitemap_xml": 120,
+      "robots_txt": 26,
+      "machine_json": 15
+    },
+    "PerplexityBot": {
+      "html_document": 2161,
+      "static_or_aux": 114,
+      "markdown_mirror": 27,
+      "robots_txt": 76,
+      "sitemap_xml": 4,
+      "research_pdf": 2,
+      "llms_txt": 1
+    },
+    "Bingbot": {
+      "html_document": 996,
+      "sitemap_xml": 21,
+      "static_or_aux": 217,
+      "robots_txt": 23,
+      "markdown_mirror": 8,
+      "llms_txt": 1
+    },
+    "Meta-WebIndexer": {
+      "html_document": 137681,
+      "static_or_aux": 10280,
+      "sitemap_xml": 36,
+      "markdown_mirror": 376,
+      "llms_txt": 25,
+      "machine_json": 6
+    },
+    "SyntheticSelfProbe": {
+      "static_or_aux": 4767,
+      "sitemap_xml": 34,
+      "robots_txt": 22,
+      "html_document": 7675,
+      "llms_txt": 21,
+      "research_pdf": 2,
+      "machine_json": 13,
+      "markdown_mirror": 39,
+      "llms_full_txt": 6
+    },
+    "OtherDeclaredBot": {
+      "html_document": 2401,
+      "static_or_aux": 888,
+      "robots_txt": 90,
+      "machine_json": 78,
+      "markdown_mirror": 103,
+      "sitemap_xml": 18,
+      "llms_txt": 8,
+      "llms_full_txt": 4,
+      "wp_rest_json": 1
+    },
+    "YandexBot": {
+      "robots_txt": 338,
+      "html_document": 1749,
+      "research_pdf": 1,
+      "markdown_mirror": 30,
+      "static_or_aux": 74,
+      "sitemap_xml": 19,
+      "llms_txt": 4
+    },
+    "CommercialSEOBot": {
+      "html_document": 3489,
+      "robots_txt": 274,
+      "sitemap_xml": 83,
+      "markdown_mirror": 111,
+      "machine_json": 2,
+      "static_or_aux": 394,
+      "llms_txt": 2,
+      "llms_full_txt": 1
+    },
+    "Applebot": {
+      "markdown_mirror": 3,
+      "html_document": 162,
+      "static_or_aux": 363,
+      "robots_txt": 23
+    },
+    "EmergingAICrawler": {
+      "html_document": 3934,
+      "sitemap_xml": 104,
+      "research_pdf": 2,
+      "robots_txt": 30,
+      "markdown_mirror": 175,
+      "static_or_aux": 46,
+      "llms_txt": 1,
+      "machine_json": 1
+    },
+    "GPTBot": {
+      "research_pdf": 1,
+      "static_or_aux": 732,
+      "html_document": 429,
+      "sitemap_xml": 32,
+      "markdown_mirror": 29,
+      "llms_txt": 1
+    },
+    "YandexAdditional": {
+      "static_or_aux": 1385
+    },
+    "OAI-SearchBot": {
+      "static_or_aux": 922,
+      "html_document": 8984,
+      "robots_txt": 65,
+      "markdown_mirror": 9,
+      "llms_txt": 2,
+      "sitemap_xml": 1,
+      "llms_full_txt": 1
+    },
+    "Baiduspider": {
+      "markdown_mirror": 17,
+      "html_document": 97,
+      "static_or_aux": 257
+    },
+    "ChatGPT-User": {
+      "html_document": 191,
+      "markdown_mirror": 8,
+      "llms_txt": 1,
+      "machine_json": 3,
+      "static_or_aux": 3
+    },
+    "ClaudeBot": {
+      "robots_txt": 73,
+      "sitemap_xml": 153,
+      "html_document": 414,
+      "static_or_aux": 324,
+      "markdown_mirror": 11
+    },
+    "DuckAssistBot": {
+      "html_document": 32,
+      "static_or_aux": 20,
+      "robots_txt": 12
+    },
+    "GoogleOther": {
+      "html_document": 690,
+      "static_or_aux": 233
+    },
+    "ElevenLabsCrawler": {
+      "robots_txt": 8,
+      "html_document": 130,
+      "sitemap_xml": 5,
+      "markdown_mirror": 4
+    },
+    "ReflectionBot": {
+      "html_document": 62,
+      "robots_txt": 10,
+      "static_or_aux": 3,
+      "markdown_mirror": 2
+    },
+    "CCBot": {},
+    "Google-Extended": {},
+    "CogBot": {},
+    "LinkupBot": {},
+    "Amazonbot": {}
+  },
+  "matrix_2xx_3xx": {
+    "BrowserOrUndisclosedAgent": {
+      "html_document": 41802,
+      "robots_txt": 254,
+      "markdown_mirror": 744,
+      "static_or_aux": 44720,
+      "sitemap_xml": 290,
+      "llms_txt": 107,
+      "research_pdf": 22,
+      "llms_full_txt": 22,
+      "machine_json": 10,
+      "wp_rest_json": 2
+    },
+    "KeenableBot": {
+      "html_document": 698,
+      "markdown_mirror": 6,
+      "static_or_aux": 8,
+      "llms_txt": 5,
+      "robots_txt": 4,
+      "sitemap_xml": 1
+    },
+    "Bytespider": {
+      "html_document": 1031,
+      "markdown_mirror": 63,
+      "static_or_aux": 96,
+      "robots_txt": 8,
+      "llms_txt": 1
+    },
+    "Meta-ExternalAgent": {
+      "html_document": 7503,
+      "static_or_aux": 730,
+      "llms_txt": 6,
+      "robots_txt": 2,
+      "markdown_mirror": 16,
+      "llms_full_txt": 1
+    },
+    "Googlebot": {
+      "html_document": 481,
+      "static_or_aux": 1644,
+      "sitemap_xml": 120,
+      "robots_txt": 26
+    },
+    "PerplexityBot": {
+      "html_document": 2160,
+      "static_or_aux": 114,
+      "markdown_mirror": 27,
+      "robots_txt": 76,
+      "sitemap_xml": 4,
+      "research_pdf": 2,
+      "llms_txt": 1
+    },
+    "Bingbot": {
+      "html_document": 992,
+      "sitemap_xml": 17,
+      "static_or_aux": 215,
+      "robots_txt": 23,
+      "markdown_mirror": 8,
+      "llms_txt": 1
+    },
+    "Meta-WebIndexer": {
+      "html_document": 137309,
+      "static_or_aux": 10182,
+      "sitemap_xml": 36,
+      "markdown_mirror": 376,
+      "llms_txt": 25,
+      "machine_json": 6
+    },
+    "SyntheticSelfProbe": {
+      "static_or_aux": 4757,
+      "sitemap_xml": 34,
+      "robots_txt": 22,
+      "html_document": 6371,
+      "llms_txt": 21,
+      "research_pdf": 2,
+      "markdown_mirror": 36,
+      "llms_full_txt": 6
+    },
+    "OtherDeclaredBot": {
+      "html_document": 2223,
+      "static_or_aux": 829,
+      "robots_txt": 90,
+      "markdown_mirror": 96,
+      "sitemap_xml": 17,
+      "llms_txt": 8,
+      "llms_full_txt": 4
+    },
+    "YandexBot": {
+      "robots_txt": 338,
+      "html_document": 1747,
+      "research_pdf": 1,
+      "markdown_mirror": 30,
+      "static_or_aux": 74,
+      "sitemap_xml": 19,
+      "llms_txt": 4
+    },
+    "CommercialSEOBot": {
+      "html_document": 3483,
+      "robots_txt": 274,
+      "sitemap_xml": 83,
+      "markdown_mirror": 111,
+      "machine_json": 2,
+      "static_or_aux": 394,
+      "llms_txt": 2,
+      "llms_full_txt": 1
+    },
+    "Applebot": {
+      "markdown_mirror": 3,
+      "html_document": 160,
+      "static_or_aux": 363,
+      "robots_txt": 23
+    },
+    "EmergingAICrawler": {
+      "html_document": 3934,
+      "sitemap_xml": 104,
+      "research_pdf": 2,
+      "robots_txt": 30,
+      "markdown_mirror": 175,
+      "static_or_aux": 46,
+      "llms_txt": 1,
+      "machine_json": 1
+    },
+    "GPTBot": {
+      "research_pdf": 1,
+      "static_or_aux": 732,
+      "html_document": 429,
+      "sitemap_xml": 32,
+      "markdown_mirror": 29,
+      "llms_txt": 1
+    },
+    "ExaSearchBot": {
+      "html_document": 323,
+      "static_or_aux": 136,
+      "markdown_mirror": 27,
+      "robots_txt": 15
+    },
+    "YandexAdditional": {
+      "static_or_aux": 1373
+    },
+    "OAI-SearchBot": {
+      "static_or_aux": 922,
+      "html_document": 8980,
+      "robots_txt": 65,
+      "markdown_mirror": 9,
+      "llms_txt": 2,
+      "sitemap_xml": 1,
+      "llms_full_txt": 1
+    },
+    "Baiduspider": {
+      "markdown_mirror": 17,
+      "html_document": 97,
+      "static_or_aux": 257
+    },
+    "ChatGPT-User": {
+      "html_document": 184,
+      "markdown_mirror": 8,
+      "llms_txt": 1,
+      "static_or_aux": 3
+    },
+    "ClaudeBot": {
+      "robots_txt": 73,
+      "sitemap_xml": 153,
+      "html_document": 413,
+      "static_or_aux": 324,
+      "markdown_mirror": 11
+    },
+    "DuckAssistBot": {
+      "html_document": 32,
+      "robots_txt": 12
+    },
+    "GoogleOther": {
+      "html_document": 690,
+      "static_or_aux": 233
+    },
+    "ElevenLabsCrawler": {
+      "robots_txt": 8,
+      "html_document": 130,
+      "sitemap_xml": 5,
+      "markdown_mirror": 4
+    },
+    "ReflectionBot": {
+      "html_document": 62,
+      "robots_txt": 10,
+      "static_or_aux": 3,
+      "markdown_mirror": 2
+    },
+    "CCBot": {},
+    "Google-Extended": {},
+    "CogBot": {},
+    "LinkupBot": {},
+    "Amazonbot": {}
+  },
+  "layer_bytes_2xx_3xx": {
+    "BrowserOrUndisclosedAgent": {
+      "html_document": 2046870633,
+      "robots_txt": 61777,
+      "markdown_mirror": 2727747,
+      "static_or_aux": 1683139371,
+      "sitemap_xml": 4684293,
+      "llms_txt": 4760294,
+      "research_pdf": 7919224,
+      "llms_full_txt": 61365727,
+      "machine_json": 24956,
+      "wp_rest_json": 36
+    },
+    "KeenableBot": {
+      "html_document": 63394167,
+      "markdown_mirror": 19912,
+      "static_or_aux": 62212,
+      "llms_txt": 101233,
+      "robots_txt": 764,
+      "sitemap_xml": 9878
+    },
+    "Bytespider": {
+      "html_document": 86332455,
+      "markdown_mirror": 179822,
+      "static_or_aux": 484703,
+      "robots_txt": 1528,
+      "llms_txt": 61733
+    },
+    "Meta-ExternalAgent": {
+      "html_document": 994116576,
+      "static_or_aux": 15910311,
+      "llms_txt": 262002,
+      "robots_txt": 382,
+      "markdown_mirror": 48003,
+      "llms_full_txt": 2348258
+    },
+    "Googlebot": {
+      "html_document": 422760354,
+      "static_or_aux": 36904189,
+      "sitemap_xml": 626670,
+      "robots_txt": 5337
+    },
+    "PerplexityBot": {
+      "html_document": 187116098,
+      "static_or_aux": 4790026,
+      "markdown_mirror": 104296,
+      "robots_txt": 14972,
+      "sitemap_xml": 1137,
+      "research_pdf": 1232117,
+      "llms_txt": 8760
+    },
+    "Bingbot": {
+      "html_document": 82340474,
+      "sitemap_xml": 174310,
+      "static_or_aux": 4922275,
+      "robots_txt": 4393,
+      "markdown_mirror": 21218,
+      "llms_txt": 59584
+    },
+    "Meta-WebIndexer": {
+      "html_document": 1771224703,
+      "static_or_aux": 495985121,
+      "sitemap_xml": 309901,
+      "markdown_mirror": 1162658,
+      "llms_txt": 959119,
+      "machine_json": 12258
+    },
+    "SyntheticSelfProbe": {
+      "static_or_aux": 138659867,
+      "sitemap_xml": 1610591,
+      "robots_txt": 7645,
+      "html_document": 135784009,
+      "llms_txt": 604049,
+      "research_pdf": 1620026,
+      "markdown_mirror": 232422,
+      "llms_full_txt": 15234615
+    },
+    "OtherDeclaredBot": {
+      "html_document": 154813000,
+      "static_or_aux": 21738316,
+      "robots_txt": 19478,
+      "markdown_mirror": 295313,
+      "sitemap_xml": 107331,
+      "llms_txt": 106409,
+      "llms_full_txt": 7308057
+    },
+    "YandexBot": {
+      "robots_txt": 137162,
+      "html_document": 141037571,
+      "research_pdf": 854024,
+      "markdown_mirror": 97611,
+      "static_or_aux": 4593443,
+      "sitemap_xml": 46288,
+      "llms_txt": 186030
+    },
+    "CommercialSEOBot": {
+      "html_document": 333982628,
+      "robots_txt": 58920,
+      "sitemap_xml": 358175,
+      "markdown_mirror": 381854,
+      "machine_json": 2043,
+      "static_or_aux": 11417886,
+      "llms_txt": 18354,
+      "llms_full_txt": 147414
+    },
+    "Applebot": {
+      "markdown_mirror": 9468,
+      "html_document": 14593300,
+      "static_or_aux": 5044732,
+      "robots_txt": 4545
+    },
+    "EmergingAICrawler": {
+      "html_document": 337576775,
+      "sitemap_xml": 682617,
+      "research_pdf": 1232117,
+      "robots_txt": 5730,
+      "markdown_mirror": 328603,
+      "static_or_aux": 11931,
+      "llms_txt": 65208,
+      "machine_json": 2043
+    },
+    "GPTBot": {
+      "research_pdf": 609279,
+      "static_or_aux": 16167135,
+      "html_document": 574337091,
+      "sitemap_xml": 168466,
+      "markdown_mirror": 105021,
+      "llms_txt": 8760
+    },
+    "ExaSearchBot": {
+      "html_document": 27596092,
+      "static_or_aux": 5268686,
+      "markdown_mirror": 101256,
+      "robots_txt": 3017
+    },
+    "YandexAdditional": {
+      "static_or_aux": 17812772
+    },
+    "OAI-SearchBot": {
+      "static_or_aux": 11501106,
+      "html_document": 114826687,
+      "robots_txt": 12871,
+      "markdown_mirror": 53859,
+      "llms_txt": 40591,
+      "sitemap_xml": 115242,
+      "llms_full_txt": 10422280
+    },
+    "Baiduspider": {
+      "markdown_mirror": 53880,
+      "html_document": 8252872,
+      "static_or_aux": 6361438
+    },
+    "ChatGPT-User": {
+      "html_document": 12420654,
+      "markdown_mirror": 26639,
+      "llms_txt": 57030,
+      "static_or_aux": 446041
+    },
+    "ClaudeBot": {
+      "robots_txt": 13943,
+      "sitemap_xml": 769124,
+      "html_document": 35057888,
+      "static_or_aux": 6549628,
+      "markdown_mirror": 50450
+    },
+    "DuckAssistBot": {
+      "html_document": 2476683,
+      "robots_txt": 2469
+    },
+    "GoogleOther": {
+      "html_document": 6357507,
+      "static_or_aux": 4381166
+    },
+    "ElevenLabsCrawler": {
+      "robots_txt": 1641,
+      "html_document": 11509399,
+      "sitemap_xml": 20577,
+      "markdown_mirror": 18805
+    },
+    "ReflectionBot": {
+      "html_document": 5726218,
+      "robots_txt": 1910,
+      "static_or_aux": 54879,
+      "markdown_mirror": 8496
+    }
+  }
+}

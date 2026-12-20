@@ -1,0 +1,686 @@
+{
+  "window": "2026-01-01..2026-12-19",
+  "domains": {
+    "zerocoder.ru": {
+      "counter_id": 72085663,
+      "monthly_human_visits": {
+        "2026-01": {
+          "visits": 1015192,
+          "users": 567649
+        },
+        "2026-02": {
+          "visits": 924836,
+          "users": 483844
+        },
+        "2026-03": {
+          "visits": 749402,
+          "users": 362590
+        },
+        "2026-04": {
+          "visits": 480769,
+          "users": 214084
+        },
+        "2026-05": {
+          "visits": 456024,
+          "users": 192764
+        },
+        "2026-06": {
+          "visits": 553109,
+          "users": 266408
+        },
+        "2026-07": {
+          "visits": 501849,
+          "users": 232750
+        },
+        "2026-08": {
+          "visits": 409305,
+          "users": 185610
+        },
+        "2026-09": {
+          "visits": 514718,
+          "users": 246577
+        },
+        "2026-10": {
+          "visits": 728727,
+          "users": 393127
+        },
+        "2026-11": {
+          "visits": 745763,
+          "users": 371363
+        },
+        "2026-12": {
+          "visits": 477631,
+          "users": 261127
+        }
+      },
+      "monthly_organic_human_visits": {
+        "2026-01": {
+          "visits": 64458,
+          "users": 33327
+        },
+        "2026-02": {
+          "visits": 59107,
+          "users": 29863
+        },
+        "2026-03": {
+          "visits": 56152,
+          "users": 27047
+        },
+        "2026-04": {
+          "visits": 53811,
+          "users": 26900
+        },
+        "2026-05": {
+          "visits": 53139,
+          "users": 23368
+        },
+        "2026-06": {
+          "visits": 46326,
+          "users": 19373
+        },
+        "2026-07": {
+          "visits": 47023,
+          "users": 20688
+        },
+        "2026-08": {
+          "visits": 47637,
+          "users": 22784
+        },
+        "2026-09": {
+          "visits": 52231,
+          "users": 26087
+        },
+        "2026-10": {
+          "visits": 63148,
+          "users": 40038
+        },
+        "2026-11": {
+          "visits": 54806,
+          "users": 31554
+        },
+        "2026-12": {
+          "visits": 32539,
+          "users": 18927
+        }
+      },
+      "llm_referrals_2026_by_engine": {
+        "alice.yandex.ru": {
+          "visits": 1000,
+          "users": 776,
+          "bounce_rate_pct": 13.8,
+          "page_depth": 3.39,
+          "avg_duration_sec": 174.4
+        },
+        "perplexity.ai": {
+          "visits": 728,
+          "users": 501,
+          "bounce_rate_pct": 8.65,
+          "page_depth": 3.58,
+          "avg_duration_sec": 227.1
+        },
+        "chatgpt.com": {
+          "visits": 570,
+          "users": 363,
+          "bounce_rate_pct": 5.61,
+          "page_depth": 5.71,
+          "avg_duration_sec": 267.1
+        },
+        "gemini.google.com": {
+          "visits": 111,
+          "users": 88,
+          "bounce_rate_pct": 5.41,
+          "page_depth": 6.23,
+          "avg_duration_sec": 296.1
+        },
+        "claude.ai": {
+          "visits": 79,
+          "users": 54,
+          "bounce_rate_pct": 15.19,
+          "page_depth": 4.52,
+          "avg_duration_sec": 196.6
+        },
+        "chat.qwen.ai": {
+          "visits": 70,
+          "users": 60,
+          "bounce_rate_pct": 18.57,
+          "page_depth": 4.13,
+          "avg_duration_sec": 247.2
+        },
+        "copilot.microsoft.com": {
+          "visits": 19,
+          "users": 14,
+          "bounce_rate_pct": 10.53,
+          "page_depth": 1.26,
+          "avg_duration_sec": 130.4
+        },
+        "alicepro.yandex.ru": {
+          "visits": 7,
+          "users": 7,
+          "bounce_rate_pct": 14.29,
+          "page_depth": 5.14,
+          "avg_duration_sec": 465.7
+        },
+        "chat.deepseek.com": {
+          "visits": 1,
+          "users": 1,
+          "bounce_rate_pct": 100.0,
+          "page_depth": 1.0,
+          "avg_duration_sec": 0.0
+        }
+      },
+      "llm_referrals_2026_monthly": {
+        "2026-01": 272,
+        "2026-02": 271,
+        "2026-03": 216,
+        "2026-04": 209,
+        "2026-05": 207,
+        "2026-06": 177,
+        "2026-07": 165,
+        "2026-08": 218,
+        "2026-09": 257,
+        "2026-10": 198,
+        "2026-11": 232,
+        "2026-12": 163
+      },
+      "channel_engagement_2026": {
+        "Ad traffic": {
+          "visits": 3494305,
+          "users": 1810205,
+          "bounce_rate_pct": 14.37,
+          "page_depth": 3.21,
+          "avg_duration_sec": 135.2
+        },
+        "Direct traffic": {
+          "visits": 1453906,
+          "users": 765747,
+          "bounce_rate_pct": 26.2,
+          "page_depth": 3.6,
+          "avg_duration_sec": 211.0
+        },
+        "Link traffic": {
+          "visits": 1072889,
+          "users": 258044,
+          "bounce_rate_pct": 11.26,
+          "page_depth": 5.19,
+          "avg_duration_sec": 452.4
+        },
+        "Search engine traffic": {
+          "visits": 630377,
+          "users": 292150,
+          "bounce_rate_pct": 12.21,
+          "page_depth": 8.49,
+          "avg_duration_sec": 671.0
+        },
+        "Internal traffic": {
+          "visits": 437385,
+          "users": 182097,
+          "bounce_rate_pct": 13.99,
+          "page_depth": 4.72,
+          "avg_duration_sec": 429.6
+        },
+        "Mailing traffic": {
+          "visits": 349384,
+          "users": 84990,
+          "bounce_rate_pct": 11.26,
+          "page_depth": 5.9,
+          "avg_duration_sec": 325.8
+        },
+        "Messenger traffic": {
+          "visits": 43570,
+          "users": 5502,
+          "bounce_rate_pct": 7.62,
+          "page_depth": 9.97,
+          "avg_duration_sec": 877.1
+        },
+        "Recommendation system traffic": {
+          "visits": 14591,
+          "users": 9263,
+          "bounce_rate_pct": 14.2,
+          "page_depth": 3.15,
+          "avg_duration_sec": 119.4
+        },
+        "Social network traffic": {
+          "visits": 10820,
+          "users": 3797,
+          "bounce_rate_pct": 11.55,
+          "page_depth": 9.79,
+          "avg_duration_sec": 801.7
+        },
+        "Cached page traffic": {
+          "visits": 6988,
+          "users": 5800,
+          "bounce_rate_pct": 48.2,
+          "page_depth": 2.05,
+          "avg_duration_sec": 100.5
+        },
+        "Clicks by QR code": {
+          "visits": 13,
+          "users": 11,
+          "bounce_rate_pct": 46.15,
+          "page_depth": 2.46,
+          "avg_duration_sec": 338.4
+        }
+      }
+    },
+    "ya.zerocoder.ru": {
+      "counter_id": 74672059,
+      "monthly_human_visits": {
+        "2026-01": {
+          "visits": 37174,
+          "users": 30559
+        },
+        "2026-02": {
+          "visits": 33257,
+          "users": 27377
+        },
+        "2026-03": {
+          "visits": 29697,
+          "users": 24238
+        },
+        "2026-04": {
+          "visits": 31003,
+          "users": 25967
+        },
+        "2026-05": {
+          "visits": 27038,
+          "users": 22471
+        },
+        "2026-06": {
+          "visits": 23306,
+          "users": 19849
+        },
+        "2026-07": {
+          "visits": 21141,
+          "users": 17338
+        },
+        "2026-08": {
+          "visits": 25005,
+          "users": 21403
+        },
+        "2026-09": {
+          "visits": 26854,
+          "users": 22710
+        },
+        "2026-10": {
+          "visits": 45873,
+          "users": 39564
+        },
+        "2026-11": {
+          "visits": 34301,
+          "users": 29130
+        },
+        "2026-12": {
+          "visits": 20781,
+          "users": 17394
+        }
+      },
+      "monthly_organic_human_visits": {
+        "2026-01": {
+          "visits": 27200,
+          "users": 23740
+        },
+        "2026-02": {
+          "visits": 24888,
+          "users": 21570
+        },
+        "2026-03": {
+          "visits": 21728,
+          "users": 18756
+        },
+        "2026-04": {
+          "visits": 22790,
+          "users": 19861
+        },
+        "2026-05": {
+          "visits": 18974,
+          "users": 16542
+        },
+        "2026-06": {
+          "visits": 14921,
+          "users": 13025
+        },
+        "2026-07": {
+          "visits": 15553,
+          "users": 13388
+        },
+        "2026-08": {
+          "visits": 17966,
+          "users": 15713
+        },
+        "2026-09": {
+          "visits": 20860,
+          "users": 18187
+        },
+        "2026-10": {
+          "visits": 36845,
+          "users": 32498
+        },
+        "2026-11": {
+          "visits": 28376,
+          "users": 24617
+        },
+        "2026-12": {
+          "visits": 16906,
+          "users": 14476
+        }
+      },
+      "llm_referrals_2026_by_engine": {
+        "alice.yandex.ru": {
+          "visits": 702,
+          "users": 586,
+          "bounce_rate_pct": 17.52,
+          "page_depth": 1.51,
+          "avg_duration_sec": 150.6
+        },
+        "perplexity.ai": {
+          "visits": 486,
+          "users": 345,
+          "bounce_rate_pct": 10.49,
+          "page_depth": 1.21,
+          "avg_duration_sec": 177.0
+        },
+        "chatgpt.com": {
+          "visits": 91,
+          "users": 75,
+          "bounce_rate_pct": 14.29,
+          "page_depth": 1.18,
+          "avg_duration_sec": 127.3
+        },
+        "chat.qwen.ai": {
+          "visits": 40,
+          "users": 36,
+          "bounce_rate_pct": 27.5,
+          "page_depth": 1.18,
+          "avg_duration_sec": 235.2
+        },
+        "gemini.google.com": {
+          "visits": 34,
+          "users": 29,
+          "bounce_rate_pct": 11.76,
+          "page_depth": 1.12,
+          "avg_duration_sec": 242.6
+        },
+        "claude.ai": {
+          "visits": 19,
+          "users": 17,
+          "bounce_rate_pct": 21.05,
+          "page_depth": 1.11,
+          "avg_duration_sec": 329.8
+        },
+        "copilot.microsoft.com": {
+          "visits": 19,
+          "users": 14,
+          "bounce_rate_pct": 10.53,
+          "page_depth": 1.05,
+          "avg_duration_sec": 57.2
+        },
+        "alicepro.yandex.ru": {
+          "visits": 5,
+          "users": 5,
+          "bounce_rate_pct": 20.0,
+          "page_depth": 2.0,
+          "avg_duration_sec": 212.4
+        },
+        "chat.deepseek.com": {
+          "visits": 2,
+          "users": 2,
+          "bounce_rate_pct": 50.0,
+          "page_depth": 1.5,
+          "avg_duration_sec": 563.0
+        }
+      },
+      "llm_referrals_2026_monthly": {
+        "2026-01": 126,
+        "2026-02": 152,
+        "2026-03": 104,
+        "2026-04": 130,
+        "2026-05": 91,
+        "2026-06": 93,
+        "2026-07": 76,
+        "2026-08": 118,
+        "2026-09": 111,
+        "2026-10": 120,
+        "2026-11": 155,
+        "2026-12": 122
+      },
+      "channel_engagement_2026": {
+        "Search engine traffic": {
+          "visits": 267007,
+          "users": 225194,
+          "bounce_rate_pct": 20.36,
+          "page_depth": 1.22,
+          "avg_duration_sec": 111.0
+        },
+        "Direct traffic": {
+          "visits": 55909,
+          "users": 41846,
+          "bounce_rate_pct": 34.37,
+          "page_depth": 1.34,
+          "avg_duration_sec": 136.1
+        },
+        "Link traffic": {
+          "visits": 23096,
+          "users": 14190,
+          "bounce_rate_pct": 10.77,
+          "page_depth": 1.75,
+          "avg_duration_sec": 220.6
+        },
+        "Recommendation system traffic": {
+          "visits": 3245,
+          "users": 3245,
+          "bounce_rate_pct": 6.35,
+          "page_depth": 2.15,
+          "avg_duration_sec": 117.4
+        },
+        "Internal traffic": {
+          "visits": 3184,
+          "users": 1275,
+          "bounce_rate_pct": 15.39,
+          "page_depth": 1.59,
+          "avg_duration_sec": 194.0
+        },
+        "Mailing traffic": {
+          "visits": 560,
+          "users": 239,
+          "bounce_rate_pct": 10.89,
+          "page_depth": 1.37,
+          "avg_duration_sec": 193.9
+        },
+        "Social network traffic": {
+          "visits": 335,
+          "users": 183,
+          "bounce_rate_pct": 18.51,
+          "page_depth": 2.27,
+          "avg_duration_sec": 324.3
+        },
+        "Ad traffic": {
+          "visits": 268,
+          "users": 224,
+          "bounce_rate_pct": 27.99,
+          "page_depth": 1.87,
+          "avg_duration_sec": 134.1
+        },
+        "Messenger traffic": {
+          "visits": 213,
+          "users": 98,
+          "bounce_rate_pct": 10.33,
+          "page_depth": 1.47,
+          "avg_duration_sec": 159.6
+        },
+        "Cached page traffic": {
+          "visits": 84,
+          "users": 56,
+          "bounce_rate_pct": 27.38,
+          "page_depth": 1.69,
+          "avg_duration_sec": 226.9
+        }
+      }
+    },
+    "kurzemnek.ru": {
+      "counter_id": 100870342,
+      "monthly_human_visits": {
+        "2026-04": {
+          "visits": 2075,
+          "users": 1691
+        },
+        "2026-05": {
+          "visits": 1657,
+          "users": 1273
+        },
+        "2026-06": {
+          "visits": 141,
+          "users": 71
+        },
+        "2026-07": {
+          "visits": 57,
+          "users": 41
+        },
+        "2026-08": {
+          "visits": 68,
+          "users": 51
+        },
+        "2026-09": {
+          "visits": 757,
+          "users": 706
+        },
+        "2026-10": {
+          "visits": 12878,
+          "users": 11121
+        },
+        "2026-11": {
+          "visits": 183466,
+          "users": 152826
+        },
+        "2026-12": {
+          "visits": 2279,
+          "users": 1395
+        }
+      },
+      "monthly_organic_human_visits": {
+        "2026-04": {
+          "visits": 1,
+          "users": 1
+        },
+        "2026-05": {
+          "visits": 10,
+          "users": 7
+        },
+        "2026-07": {
+          "visits": 25,
+          "users": 15
+        },
+        "2026-08": {
+          "visits": 21,
+          "users": 12
+        },
+        "2026-09": {
+          "visits": 18,
+          "users": 13
+        },
+        "2026-10": {
+          "visits": 16,
+          "users": 10
+        },
+        "2026-11": {
+          "visits": 95,
+          "users": 82
+        },
+        "2026-12": {
+          "visits": 99,
+          "users": 83
+        }
+      },
+      "llm_referrals_2026_by_engine": {
+        "chat.qwen.ai": {
+          "visits": 1,
+          "users": 1,
+          "bounce_rate_pct": 0.0,
+          "page_depth": 4.0,
+          "avg_duration_sec": 890.0
+        },
+        "chatgpt.com": {
+          "visits": 1,
+          "users": 1,
+          "bounce_rate_pct": 100.0,
+          "page_depth": 1.0,
+          "avg_duration_sec": 5.0
+        }
+      },
+      "llm_referrals_2026_monthly": {
+        "2026-12": 2
+      },
+      "channel_engagement_2026": {
+        "Ad traffic": {
+          "visits": 201814,
+          "users": 166496,
+          "bounce_rate_pct": 60.55,
+          "page_depth": 1.0,
+          "avg_duration_sec": 32.1
+        },
+        "Direct traffic": {
+          "visits": 1056,
+          "users": 841,
+          "bounce_rate_pct": 46.5,
+          "page_depth": 1.48,
+          "avg_duration_sec": 113.8
+        },
+        "Search engine traffic": {
+          "visits": 285,
+          "users": 213,
+          "bounce_rate_pct": 20.0,
+          "page_depth": 1.22,
+          "avg_duration_sec": 69.9
+        },
+        "Link traffic": {
+          "visits": 74,
+          "users": 23,
+          "bounce_rate_pct": 8.11,
+          "page_depth": 2.41,
+          "avg_duration_sec": 448.7
+        },
+        "Internal traffic": {
+          "visits": 23,
+          "users": 15,
+          "bounce_rate_pct": 30.43,
+          "page_depth": 1.43,
+          "avg_duration_sec": 105.2
+        },
+        "Social network traffic": {
+          "visits": 15,
+          "users": 12,
+          "bounce_rate_pct": 26.67,
+          "page_depth": 1.13,
+          "avg_duration_sec": 67.1
+        },
+        "Recommendation system traffic": {
+          "visits": 15,
+          "users": 7,
+          "bounce_rate_pct": 20.0,
+          "page_depth": 1.0,
+          "avg_duration_sec": 50.4
+        },
+        "Messenger traffic": {
+          "visits": 15,
+          "users": 10,
+          "bounce_rate_pct": 13.33,
+          "page_depth": 1.47,
+          "avg_duration_sec": 341.7
+        },
+        "Mailing traffic": {
+          "visits": 11,
+          "users": 11,
+          "bounce_rate_pct": 18.18,
+          "page_depth": 1.36,
+          "avg_duration_sec": 20.3
+        },
+        "Cached page traffic": {
+          "visits": 8,
+          "users": 8,
+          "bounce_rate_pct": 50.0,
+          "page_depth": 2.38,
+          "avg_duration_sec": 408.1
+        }
+      }
+    }
+  }
+}

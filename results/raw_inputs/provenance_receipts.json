@@ -1,0 +1,41 @@
+{
+  "kurzemnek_gsc_site_totals_19d_settled": {
+    "pre_window": "2026-11-10..2026-11-28",
+    "post_window": "2026-11-29..2026-12-17",
+    "pre": {
+      "clicks": 180,
+      "impressions": 10089
+    },
+    "post": {
+      "clicks": 87,
+      "impressions": 15655
+    }
+  },
+  "kurzemnek_contour_a_apply_receipt": {
+    "applied_at": "2026-11-29T06:02:47.012780+00:00",
+    "release_id": "r_0e097b69f1a036db7ebb",
+    "non_holdout_articles_total": 418,
+    "holdout_frozen_verified": 24,
+    "articles_modified": 415,
+    "seo_audit_pages": 639
+  },
+  "ya_zerocoder_static_build_inventory": {
+    "cutover_date": "2026-12-14",
+    "static_html_routes_built": 8763,
+    "static_markdown_mirrors_built": 4021
+  },
+  "proof_md_historical_benchmarks_ya_zerocoder_ru": {
+    "source_url": "https://kurzemnek.ru/proof.md",
+    "edited_articles_historical_wordpress_phase": 2865,
+    "surgical_edits_count": 4413,
+    "full_rewrites_count": 483,
+    "unfiltered_all_traffic_approx_monthly_visits_before_after": [
+      33000,
+      45000
+    ],
+    "bot_filtered_organic_search_june_august_2026": [
+      14921,
+      17966
+    ]
+  }
+}

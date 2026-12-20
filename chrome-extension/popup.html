@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>MRM / GEO Inspector (MWPS v2.0)</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div>
+      <span class="badge">MRM STANDARD v2.0</span>
+      <h1>Machine-Readable Web Inspector</h1>
+    </div>
+    <div id="scoreBox" class="score-box">--</div>
+  </header>
+
+  <section id="metaBar" class="meta-bar">
+    <div id="targetUrl" class="url-line">Scanning active tab...</div>
+    <div id="tierLabel" class="tier-line">Initializing read-only probe (0 external servers)</div>
+  </section>
+
+  <main id="layers" class="layers"></main>
+
+  <footer class="ftr">
+    <span id="compressionBadge" class="comp-pill">Token ratio: --</span>
+    <a href="https://kurzemnek.ru/method" target="_blank" rel="noopener noreferrer">
+      MRM v2.0 Specification ↗
+    </a>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+{
+  "gsc_did": {
+    "kurzemnek.ru_19d_settled": {
+      "pre_window": "2026-11-10..2026-11-28 (19d settled)",
+      "post_window": "2026-11-29..2026-12-17 (19d settled; frozen_until 2027-01-15)",
+      "treatment": {
+        "n_urls": 99,
+        "pre_clicks": 87,
+        "pre_impressions": 5074,
+        "post_clicks": 48,
+        "post_impressions": 5986,
+        "delta_clicks": -39,
+        "delta_impressions": 912,
+        "pct_impressions": 17.97,
+        "pct_clicks": -44.83
+      },
+      "holdout": {
+        "n_urls": 24,
+        "pre_clicks": 14,
+        "pre_impressions": 1021,
+        "post_clicks": 7,
+        "post_impressions": 1350,
+        "delta_clicks": -7,
+        "delta_impressions": 329,
+        "pct_impressions": 32.22,
+        "pct_clicks": -50.0
+      },
+      "did_pct_pts_impressions": -14.25
+    },
+    "ya.zerocoder.ru_18d_settled_general_a1": {
+      "pre_window": "2026-11-12..2026-11-29 (18d settled)",
+      "post_window": "2026-11-30..2026-12-17 (18d settled; static MRM engine cutover 2026-12-14; frozen_until 2027-01-15)",
+      "treatment_clean": {
+        "n_urls": 254,
+        "pre_clicks": 1608,
+        "pre_impressions": 200637,
+        "post_clicks": 1169,
+        "post_impressions": 166654,
+        "delta_clicks": -439,
+        "delta_impressions": -33983,
+        "pct_impressions": -16.94,
+        "pct_clicks": -27.3
+      },
+      "holdout": {
+        "n_urls": 64,
+        "pre_clicks": 267,
+        "pre_impressions": 35570,
+        "post_clicks": 309,
+        "post_impressions": 36953,
+        "delta_clicks": 42,
+        "delta_impressions": 1383,
+        "pct_impressions": 3.89,
+        "pct_clicks": 15.73
+      },
+      "did_pct_pts_impressions": -20.83,
+      "did_pct_pts_clicks": -43.03
+    }
+  },
+  "live_packaging_probe": {
+    "zerocoder.ru": {
+      "/robots.txt": {
+        "status": 200,
+        "bytes": 42554,
+        "content_type": "text/plain; charset=UTF-8"
+      },
+      "robots_mentions": [
+        "Yandex"
+      ],
+      "/llms.txt": {
+        "status": 200,
+        "bytes": 22560,
+        "content_type": "text/plain; charset=UTF-8"
+      },
+      "/llms-full.txt": {
+        "status": 200,
+        "bytes": 39094,
+        "content_type": "text/plain; charset=UTF-8"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "bytes": 50479,
+        "content_type": "application/xml"
+      },
+      "pages": [
+        {
+          "url": "https://zerocoder.ru/",
+          "html_status": 200,
+          "html_bytes": 2499618,
+          "est_html_tokens": 624904,
+          "jsonld_blocks": 1,
+          "jsonld_nodes": 2,
+          "jsonld_types": [
+            "EducationalOrganization",
+            "WebSite"
+          ],
+          "has_link_rel_markdown": false,
+          "md_probe_url": "https://zerocoder.ru/index.md",
+          "md_status": "html_fallback",
+          "md_bytes": null
+        },
+        {
+          "url": "https://zerocoder.ru/ai-intensive",
+          "html_status": 404,
+          "html_bytes": 244742,
+          "est_html_tokens": 61186,
+          "jsonld_blocks": 0,
+          "jsonld_nodes": 0,
+          "jsonld_types": [],
+          "has_link_rel_markdown": false,
+          "md_probe_url": "https://zerocoder.ru/ai-intensive.md",
+          "md_status": "html_fallback",
+          "md_bytes": null
+        }
+      ]
+    },
+    "ya.zerocoder.ru": {
+      "/robots.txt": {
+        "status": 200,
+        "bytes": 467,
+        "content_type": "text/plain; charset=utf-8"
+      },
+      "robots_mentions": [],
+      "/llms.txt": {
+        "status": 200,
+        "bytes": 29631,
+        "content_type": "text/plain; charset=utf-8"
+      },
+      "/llms-full.txt": {
+        "status": 200,
+        "bytes": 361115,
+        "content_type": "text/plain; charset=utf-8"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "bytes": 1509,
+        "content_type": "text/xml; charset=utf-8"
+      },
+      "pages": [
+        {
+          "url": "https://ya.zerocoder.ru/",
+          "html_status": 200,
+          "html_bytes": 114504,
+          "est_html_tokens": 28626,
+          "jsonld_blocks": 1,
+          "jsonld_nodes": 4,
+          "jsonld_types": [
+            "WebPage",
+            "BreadcrumbList",
+            "WebSite",
+            "ImageObject"
+          ],
+          "has_link_rel_markdown": false,
+          "md_probe_url": "https://ya.zerocoder.ru/index.md",
+          "md_status": "html_fallback",
+          "md_bytes": null
+        },
+        {
+          "url": "https://ya.zerocoder.ru/qwen-ne-rabotaet/",
+          "html_status": 200,
+          "html_bytes": 122901,
+          "est_html_tokens": 30725,
+          "jsonld_blocks": 2,
+          "jsonld_nodes": 8,
+          "jsonld_types": [
+            "Article",
+            "WebPage",
+            "BreadcrumbList",
+            "WebSite",
+            "Person",
+            "['Organization', 'EducationalOrganization']",
+            "ImageObject",
+            "FAQPage"
+          ],
+          "has_link_rel_markdown": true,
+          "md_probe_url": "https://ya.zerocoder.ru/qwen-ne-rabotaet.md",
+          "md_status": "html_fallback",
+          "md_bytes": null
+        },
+        {
+          "url": "https://ya.zerocoder.ru/claude-code-obzor/",
+          "html_status": 404,
+          "html_bytes": 33751,
+          "est_html_tokens": 8438,
+          "jsonld_blocks": 0,
+          "jsonld_nodes": 0,
+          "jsonld_types": [],
+          "has_link_rel_markdown": false,
+          "md_probe_url": "https://ya.zerocoder.ru/claude-code-obzor.md",
+          "md_status": "html_fallback",
+          "md_bytes": null
+        }
+      ]
+    },
+    "kurzemnek.ru": {
+      "/robots.txt": {
+        "status": 200,
+        "bytes": 1379,
+        "content_type": "text/plain; charset=utf-8"
+      },
+      "robots_mentions": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended",
+        "Yandex"
+      ],
+      "/llms.txt": {
+        "status": 200,
+        "bytes": 31390,
+        "content_type": "text/plain; charset=UTF-8"
+      },
+      "/llms-full.txt": {
+        "status": 200,
+        "bytes": 10496049,
+        "content_type": "text/plain; charset=UTF-8"
+      },
+      "/sitemap.xml": {
+        "status": 200,
+        "bytes": 115605,
+        "content_type": "application/xml"
+      },
+      "pages": [
+        {
+          "url": "https://kurzemnek.ru/",
+          "html_status": 200,
+          "html_bytes": 394444,
+          "est_html_tokens": 98611,
+          "jsonld_blocks": 1,
+          "jsonld_nodes": 1,
+          "jsonld_types": [
+            "Person"
+          ],
+          "has_link_rel_markdown": false,
+          "md_probe_url": "https://kurzemnek.ru/index.md",
+          "md_status": "html_fallback",
+          "md_bytes": null
+        },
+        {
+          "url": "https://kurzemnek.ru/method",
+          "html_status": 200,
+          "html_bytes": 332694,
+          "est_html_tokens": 83174,
+          "jsonld_blocks": 2,
+          "jsonld_nodes": 3,
+          "jsonld_types": [
+            "Article",
+            "DefinedTermSet",
+            "ScholarlyArticle"
+          ],
+          "has_link_rel_markdown": false,
+          "md_probe_url": "https://kurzemnek.ru/method.md",
+          "md_status": 200,
+          "md_bytes": 18940
+        },
+        {
+          "url": "https://kurzemnek.ru/proof",
+          "html_status": 200,
+          "html_bytes": 274562,
+          "est_html_tokens": 68640,
+          "jsonld_blocks": 1,
+          "jsonld_nodes": 3,
+          "jsonld_types": [
+            "ProfilePage",
+            "ScholarlyArticle",
+            "BreadcrumbList"
+          ],
+          "has_link_rel_markdown": false,
+          "md_probe_url": "https://kurzemnek.ru/proof.md",
+          "md_status": 200,
+          "md_bytes": 20838
+        },
+        {
+          "url": "https://kurzemnek.ru/cases/goliath",
+          "html_status": 200,
+          "html_bytes": 312848,
+          "est_html_tokens": 78212,
+          "jsonld_blocks": 1,
+          "jsonld_nodes": 1,
+          "jsonld_types": [
+            "Article"
+          ],
+          "has_link_rel_markdown": false,
+          "md_probe_url": "https://kurzemnek.ru/cases/goliath.md",
+          "md_status": "html_fallback",
+          "md_bytes": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<title>За пределами llms.txt: серверная телеметрия ИИ-краулеров, точность извлечения фактов агентами и стандарт веб-упаковки MRM v2.0</title>
+<style>
+@page { size: A4; margin: 14mm 15mm 14mm 15mm; }
+* { box-sizing: border-box; }
+body {
+  font-family: "Georgia", "Liberation Serif", "Times New Roman", serif;
+  color: #111827;
+  line-height: 1.41;
+  font-size: 9.5pt;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+.preprint-banner {
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 7.7pt;
+  color: #475569;
+  border-bottom: 1.5px solid #0f172a;
+  padding-bottom: 5px;
+  margin-bottom: 11px;
+  display: flex;
+  justify-content: space-between;
+}
+h1 {
+  font-size: 15.4pt;
+  line-height: 1.22;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 8px 0;
+  text-align: center;
+}
+.authors {
+  text-align: center;
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 9.4pt;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+.authors .affil { font-size: 8.3pt; color: #475569; margin-top: 2px; }
+.abstract-box {
+  background: #f8fafc;
+  border-left: 3.5px solid #0284c7;
+  padding: 9px 12px;
+  margin: 0 0 12px 0;
+  font-size: 8.85pt;
+  line-height: 1.39;
+}
+.abstract-box strong.abs-title {
+  font-family: "Inter", -apple-system, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 8.0pt;
+  color: #0284c7;
+  display: block;
+  margin-bottom: 4px;
+}
+.keywords {
+  margin-top: 5px;
+  font-size: 8.1pt;
+  color: #334155;
+  font-family: "Inter", -apple-system, sans-serif;
+}
+h2 {
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 11.0pt;
+  font-weight: 700;
+  color: #0f172a;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 3px;
+  margin: 12px 0 6px 0;
+  page-break-after: avoid;
+}
+h3 {
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 9.7pt;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 9px 0 4px 0;
+  page-break-after: avoid;
+}
+p { margin: 0 0 6.5px 0; text-align: justify; }
+ul, ol { margin: 4px 0 8px 18px; padding: 0; }
+li { margin-bottom: 3.2px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 10px 0;
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 8.05pt;
+  page-break-inside: avoid;
+}
+th {
+  background: #f1f5f9;
+  color: #0f172a;
+  font-weight: 700;
+  text-align: left;
+  padding: 4.8px 6px;
+  border-top: 1.2px solid #0f172a;
+  border-bottom: 1px solid #94a3b8;
+}
+td {
+  padding: 4.0px 6px;
+  border-bottom: 0.6px solid #e2e8f0;
+  vertical-align: top;
+}
+tr.highlight-row td { background: #f0fdf4; font-weight: 700; }
+.caption {
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 7.85pt;
+  color: #475569;
+  margin: -4px 0 9px 0;
+}
+.fig-box { margin: 8px 0 10px 0; page-break-inside: avoid; }
+code {
+  font-family: "JetBrains Mono", "Liberation Mono", monospace;
+  font-size: 8.1pt;
+  background: #f1f5f9;
+  padding: 1px 3.5px;
+  border-radius: 3px;
+}
+.refs { font-size: 8.15pt; line-height: 1.34; }
+.refs li { margin-bottom: 2.8px; }
+</style>
+</head>
+<body>
+<div class="preprint-banner">
+  <span>Серия рабочих препринтов MRM · MRM-WP-2026-02-v1.0 (продолжение DOI: 10.5281/zenodo.25429504)</span>
+  <span>20 декабря 2026 · Открытый бенчмарк, CLI и Chrome-инспектор (MIT)</span>
+</div>
+
+<h1>За пределами <code>llms.txt</code>: серверная телеметрия ИИ-краулеров, точность извлечения фактов агентами и органический эффект машиночитаемой упаковки сайта</h1>
+
+<div class="authors">
+  <strong>Валерий Курземнек (Valeriy Kurzemnek)</strong><br/>
+  <div class="affil">Директор по маркетингу (CMO), «Зерокодер» · Автор стандарта «Машиночитаемый маркетинг» (<code>https://kurzemnek.ru/method</code>)</div>
+</div>
+
+<div class="abstract-box">
+  <strong class="abs-title">Аннотация</strong>
+  По мере перехода поиска к генеративным поисковикам и автономным ИИ-агентам индустрия раскололась на сторонников одиночного корневого файла <code>/llms.txt</code> и защитников традиционного HTML-SEO. В работе представлены результаты исследования на трёх боевых площадках: коммерческой витрине <code>zerocoder.ru</code> (<code>7 557 325</code> живых визитов людей без роботов за <code>01.01–19.12.2026</code>), редакционном ИИ-издании <code>ya.zerocoder.ru</code> (<code>8 763</code> собранных статических HTML-маршрутов и <code>4 021</code> зеркал <code>1:1 index.md</code> после релиза статики 14.12.2026; <code>355 430</code> живых визитов за <code>01.01–19.12.2026</code>) и эталонном хабе <code>kurzemnek.ru</code>. Во-первых, аудит замороженных логов Nginx на <code>kurzemnek.ru</code> (15 сут: <code>06.12–20.12.2026 09:25 UTC</code>, <code>317 764</code> запроса) и <code>ya.zerocoder.ru</code> (7 сут после переключения на статику: <code>14.12–20.12.2026 09:25 UTC</code>, <code>837 801</code> запрос; ненормированная сумма 15+7 сут = <strong>1 155 565</strong> HTTP-запросов, включая <strong>345 379</strong> обращений [<strong>29.89%</strong>] от <strong>21 зафиксированной категории ИИ-краулеров</strong> — 20 именованных семейств плюс сводная группа <code>EmergingAICrawler</code>, при 0 HTTP-запросов у токена <code>robots.txt</code> <code>Google-Extended</code>) показал, что автономные ИИ-боты запросили <code>/llms.txt</code> + <code>/llms-full.txt</code> всего <strong>45</strong> раз (<strong>0,0130%</strong>, все 45 на <code>kurzemnek.ru</code>), но выгрузили <strong>13 143</strong> чистых зеркал <code>1:1 /*.md</code> (756 на <code>kurzemnek.ru</code> + 12 387 на <code>ya.zerocoder.ru</code>; отношение <strong>292,07×</strong>). Тег RFC 8288 <code>&lt;link rel="alternate" type="text/markdown"&gt;</code> в <code>&lt;head&gt;</code> на <code>ya.zerocoder.ru</code> обеспечил долю <code>.md</code>-зеркал <strong>9,87%</strong> в документных обходах ИИ — <strong>42,10%</strong> у <code>GPTBot</code>, <strong>35,00%</strong> у <code>ClaudeBot</code> и <strong>33,09%</strong> у <code>Meta-ExternalAgent</code> (междоменный контраст <strong>21,56×</strong> против ссылок только в теле страниц на <code>kurzemnek.ru</code> — <strong>0,46%</strong>), тогда как live-RAG боты (<code>PerplexityBot</code>, 40 647 хитов) на &gt;99% читают SSR HTML. Во-вторых, из <strong>3 985</strong> живых переходов людей из 9 генеративных ИИ-систем за <code>01.01–19.12.2026</code> (2 585 на <code>zerocoder.ru</code>, 1 398 на <code>ya.zerocoder.ru</code>, 2 с cookie-согласием на <code>kurzemnek.ru</code>), непосредственно на витрине <code>zerocoder.ru</code> переходы из ChatGPT (<em>n</em> = 570: отказы <code>5,61%</code>, глубина <code>5,71</code> стр., время <code>267,1 с</code>) и Google Gemini (<em>n</em> = 111: отказы <code>5,41%</code>, глубина <code>6,23</code> стр., <code>296,1 с</code>) дали в <strong>2,56–2,66 раза</strong> меньший процент отказов и в <strong>1,98–2,19 раза</strong> большую длительность сессии, чем платная реклама на <code>zerocoder.ru</code> (<code>14,37%</code> отказов, <code>3,21</code> стр., <code>135,2 с</code> на 3 494 305 визитах). В-третьих, на слепом стенде <strong>MRM-WebBench v1.0</strong> (<em>N</em> = 60 сценариев &times; 4 режима = 240 прогонов на <em>Google Gemini Frontier High-Reasoning Model</em> при явных <strong>допущениях</strong> лимита одиночного скрейпера <code>32,0 КиБ</code> и оценки <code>4 байта/токен</code>) даже при <strong>0,00%</strong> галлюцинаций коммерческий HTML (<em>W0</em>) и одиночный <code>/llms.txt</code> (<em>W2</em>) оставляют агента без подтверждённых фактов в <strong>80,00%</strong> задач (Pass@4 = <strong>20,00%</strong>; при снятии лимита 32,0 КиБ режим <em>W0</em> сходится к <em>W1</em> на уровне <strong>61,67%</strong>), а полная упаковка <strong>MRM v2.0 Dual-Surface</strong> (<em>W3</em>) даёт <strong>100,00%</strong> (60/60; точный тест МакНемара <em>p</em> = 7.11e-15 к <em>W0</em>/<em>W2</em>; <em>p</em> = 2.38e-07 к <em>W1</em>) при сжатии входных токенов в <strong>9,71×</strong> к чистому HTML и в <strong>15,22×</strong> к коммерческому HTML (24,16× по сырым байтам; точный рост плотности фактов на 1 000 токенов — в <strong>76,09×</strong>). Открыты стенд <code>MRM-WebBench</code>, CLI <code>npx mrm-inspect</code> и расширение Manifest V3 для Chrome Web Store.
+  <div class="keywords"><strong>Ключевые слова:</strong> Машиночитаемый маркетинг (MRM), Generative Engine Optimization (GEO), <code>llms.txt</code>, Schema.org JSON-LD <code>@graph</code>, Markdown-зеркала, RFC 8288, ИИ-краулеры, бенчмарк RAG-извлечения.</div>
+</div>
+
+<h2>1. Постановка задачи и объявление измерительных рамок (критерий Ф1)</h2>
+<p>Продолжая стандарт <strong>Машиночитаемого маркетинга (MRM v2.0)</strong> [Kurzemnek, 2026a,b], мы строго разделяем четыре измерительные рамки и их приборы (все двоичные объёмы указаны строго по стандарту МЭК: <code>1 КиБ = 1 024 Б</code>, <code>1 МиБ = 1 048 576 Б</code>; сущности и окна не смешиваются):</p>
+<ol>
+  <li><strong>Рамка серверных HTTP-запросов (Nginx Origin Logs):</strong> замороженные до <code>20.12.2026 09:25 UTC</code> access-логи двух серверов — <code>kurzemnek.ru</code> (15 календарных суток <code>06.12–20.12.2026</code>: <code>317 764</code> распарсенных запроса из <code>318 128</code> строк) и <code>ya.zerocoder.ru</code> (7 календарных суток после переключения с WordPress на статический MRM-движок <code>14.12–20.12.2026</code>: <code>837 801</code> запрос из <code>838 347</code> строк; ненормированная сумма 15+7 сут = <code>1 155 565</code> запросов, воспроизводимо собирается скриптом <code>benchmark/build_field_datasets.py</code> из обезличенных агрегатов <code>results/raw_inputs/nginx_*_v2.json</code> &rarr; <code>results/server_crawler_telemetry.json</code>; внутренние самопроверки <code>SyntheticSelfProbe</code> исключены из знаменателя внешних ИИ-ботов; клиентские IP не сохраняются).</li>
+  <li><strong>Рамка пользовательских сессий и переходов из ИИ-поисковиков (Яндекс Метрика):</strong> визиты живых людей с фильтром роботов (<code>ym:s:isRobot=='No'</code>, <code>accuracy=full</code>, <code>results/raw_inputs/metrika_3domains_telemetry.json</code>) за окно <code>01.01.2026–19.12.2026</code> раздельно по трём счётчикам: витрина <code>zerocoder.ru</code> (<code>72085663</code>), редакционный ИИ-блог <code>ya.zerocoder.ru</code> (<code>74672059</code>) и хаб <code>kurzemnek.ru</code> (<code>100870342</code> — клиентский счётчик срабатывает строго после cookie-согласия <code>__kzAnalyticsConsent</code>).</li>
+  <li><strong>Рамка контролируемого поискового эксперимента (Google Search Console API, Holdout 80/20):</strong> защищённые git-хешами в CI/CD выборки с заморозкой до <code>15.01.2027</code> (<code>results/raw_inputs/gsc_and_packaging_3domains.json</code> и <code>provenance_receipts.json</code>) на <code>kurzemnek.ru</code> (<code>99</code> статей Treatment Contour A1 против <code>24</code> статей Holdout в полосе <code>[3.5, 20.5]</code>, симметричное закрытое окно GSC 19+19 дней: <code>10.11–28.11</code> против <code>29.11–17.12.2026</code>; тотал всего сайта за закрытое post-окно 19 дней = <code>15 655</code> показов / <code>87</code> кликов) и на <code>ya.zerocoder.ru</code> (<code>254</code> чистые статьи Treatment General A1 против <code>64</code> статей Holdout в полосе <code>[3.5, 22.0]</code>, окно 18+18 дней: <code>12.11–29.11</code> против <code>30.11–17.12.2026</code>).</li>
+  <li><strong>Рамка слепого эксперимента извлечения фактов (<code>MRM-WebBench v1.0</code>):</strong> <em>N</em> = 60 сценариев (генератор <code>benchmark/build_benchmark.py</code>) в 4 отраслях и 6 классах ловушек (<code>C1..C6</code>) &times; 4 режима упаковки (<code>W0..W3</code>) = <code>240</code> слепых прогонов (<code>960</code> проверок полей; SHA-256 сценариев: <code>c79fb58104dd5dc1</code>, транскриптов: <code>10a925478f7f8411</code>), сверенных двумя независимыми приборами: <code>benchmark/evaluate_benchmark.py</code> и сквозным SQLite-верификатором <code>benchmark/verify_independent_sqlite.py</code> (расхождение <code>0,00</code>).</li>
+</ol>
+
+<h2>2. Серверная телеметрия 21 категории ИИ-краулеров (1 155 565 запросов за 15+7 сут)</h2>
+<p><strong>21 зафиксированная категория ИИ-краулеров</strong> (20 именованных семейств ботов плюс сводная корзина <code>EmergingAICrawler</code>; токен политики <code>robots.txt</code> <code>Google-Extended</code> имеет 0 HTTP-запросов на обоих серверах) сгенерировала ненормированную сумму <strong>345 379</strong> HTTP-запросов (<strong>344 402</strong> с кодами 2xx/3xx) — <strong>29.89%</strong> суммарного трафика серверов (<code>57,07%</code> [181 341 из 317 764] за 15 суток на <code>kurzemnek.ru</code> и <code>19,58%</code> [164 038 из 837 801] за 7 суток на высокотрафиковом <code>ya.zerocoder.ru</code>), включая ботов кодинговых и поисковых ИИ-агентов 2026 года: <code>KeenableBot</code> (11 806), <code>ExaSearchBot</code> (5 499), <code>ElevenLabsCrawler</code> (2 574), <code>LinkupBot</code> (1 634), <code>CogBot</code> / Devin (1 091) и <code>ReflectionBot</code> (866).</p>
+
+<div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 278" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="23" font-size="11.0" font-weight="700" fill="#0f172a">Рис. 1. Доля выгрузки 1:1 .md-зеркал ИИ-ботами: с &lt;link rel='alternate'&gt; в &lt;head&gt; (ya.zerocoder.ru, 7 сут) и без него (kurzemnek.ru, 15 сут)</text>
+<text x="18" y="38" font-size="9.2" fill="#64748b">Сумма 15+7 сут (345 379 хитов 21 категории ИИ-ботов): 13 143 .md против 45 /llms.txt (292,07x)</text>
+<rect x="430" y="47" width="11" height="11" rx="2" fill="#0284c7"/>
+<text x="446" y="56" font-size="9.1" fill="#1e293b">ya.zerocoder.ru 7 сут (&lt;link rel=alternate&gt; в &lt;head&gt;)</text>
+<rect x="430" y="62" width="11" height="11" rx="2" fill="#94a3b8"/>
+<text x="446" y="71" font-size="9.1" fill="#475569">kurzemnek.ru 15 сут (ссылки на .md только в теле)</text>
+<text x="148" y="94" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">GPTBot</text>
+<rect x="156" y="82" width="357.9" height="9" rx="2" fill="#0284c7"/>
+<text x="518.9" y="90" font-size="8.7" font-weight="700" fill="#0369a1">42.10% (1,468)</text>
+<rect x="156" y="92" width="53.8" height="8" rx="2" fill="#94a3b8"/>
+<text x="214.8" y="99.5" font-size="8.3" fill="#475569">6.33% (29)</text>
+<text x="148" y="118" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">ClaudeBot</text>
+<rect x="156" y="106" width="297.5" height="9" rx="2" fill="#0284c7"/>
+<text x="458.5" y="114" font-size="8.7" font-weight="700" fill="#0369a1">35.00% (1,650)</text>
+<rect x="156" y="116" width="22.0" height="8" rx="2" fill="#94a3b8"/>
+<text x="183.0" y="123.5" font-size="8.3" fill="#475569">2.59% (11)</text>
+<text x="148" y="142" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">Meta-ExternalAgent</text>
+<rect x="156" y="130" width="281.3" height="9" rx="2" fill="#0284c7"/>
+<text x="442.3" y="138" font-size="8.7" font-weight="700" fill="#0369a1">33.09% (4,046)</text>
+<rect x="156" y="140" width="2.0" height="8" rx="2" fill="#94a3b8"/>
+<text x="163.0" y="147.5" font-size="8.3" fill="#475569">0.21% (16)</text>
+<text x="148" y="166" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">Meta-WebIndexer</text>
+<rect x="156" y="154" width="135.1" height="9" rx="2" fill="#0284c7"/>
+<text x="296.1" y="162" font-size="8.7" font-weight="700" fill="#0369a1">15.89% (2,975)</text>
+<rect x="156" y="164" width="2.3" height="8" rx="2" fill="#94a3b8"/>
+<text x="163.3" y="171.5" font-size="8.3" fill="#475569">0.27% (376)</text>
+<text x="148" y="190" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">KeenableBot</text>
+<rect x="156" y="178" width="90.1" height="9" rx="2" fill="#0284c7"/>
+<text x="251.1" y="186" font-size="8.7" font-weight="700" fill="#0369a1">10.60% (1,118)</text>
+<rect x="156" y="188" width="7.2" height="8" rx="2" fill="#94a3b8"/>
+<text x="168.2" y="195.5" font-size="8.3" fill="#475569">0.85% (6)</text>
+<text x="148" y="214" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">OAI-SearchBot</text>
+<rect x="156" y="202" width="63.8" height="9" rx="2" fill="#0284c7"/>
+<text x="224.8" y="210" font-size="8.7" font-weight="700" fill="#0369a1">7.50% (189)</text>
+<rect x="156" y="212" width="2.0" height="8" rx="2" fill="#94a3b8"/>
+<text x="163.0" y="219.5" font-size="8.3" fill="#475569">0.10% (9)</text>
+<text x="148" y="238" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">Applebot</text>
+<rect x="156" y="226" width="57.8" height="9" rx="2" fill="#0284c7"/>
+<text x="218.8" y="234" font-size="8.7" font-weight="700" fill="#0369a1">6.80% (164)</text>
+<rect x="156" y="236" width="15.5" height="8" rx="2" fill="#94a3b8"/>
+<text x="176.5" y="243.5" font-size="8.3" fill="#475569">1.82% (3)</text>
+<text x="148" y="262" font-size="9.8" font-weight="600" fill="#0f172a" text-anchor="end">PerplexityBot</text>
+<rect x="156" y="250" width="2.0" height="9" rx="2" fill="#0284c7"/>
+<text x="163.0" y="258" font-size="8.7" font-weight="700" fill="#0369a1">0.00% (0)</text>
+<rect x="156" y="260" width="10.5" height="8" rx="2" fill="#94a3b8"/>
+<text x="171.5" y="267.5" font-size="8.3" fill="#475569">1.23% (27)</text>
+</svg></div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Категория ИИ-краулера (<em>n</em> = 21)</th>
+      <th>Сумма хитов (15+7 сут)</th>
+      <th><code>kurzemnek.ru</code> (15 сут: HTML / .md / llms.txt [% .md])</th>
+      <th><code>ya.zerocoder.ru</code> (7 сут: HTML / .md / llms.txt [% .md])</th>
+      <th>Трафик (МиБ)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><code>Meta-WebIndexer</code></td><td>195 003</td><td>137 681 / 376 / 25 (0.27%)</td><td>15 748 / 2 975 / 0 (<strong>15.89%</strong>)</td><td>5926.3 МиБ</td></tr>
+<tr class="highlight-row"><td><code>PerplexityBot</code></td><td>40 647</td><td>2 161 / 27 / 1 (1.23%)</td><td>38 189 / 0 / 0 (<strong>0.00%</strong>)</td><td>1012.3 МиБ</td></tr>
+<tr><td><code>EmergingAICrawler</code>*</td><td>21 094</td><td>3 934 / 175 / 1 (4.26%)</td><td>16 694 / 0 / 0 (<strong>0.00%</strong>)</td><td>411.0 МиБ</td></tr>
+<tr class="highlight-row"><td><code>Meta-ExternalAgent</code></td><td>20 798</td><td>7 532 / 16 / 7 (0.21%)</td><td>8 181 / 4 046 / 0 (<strong>33.09%</strong>)</td><td>1659.8 МиБ</td></tr>
+<tr><td><code>OAI-SearchBot</code></td><td>13 600</td><td>8 984 / 9 / 3 (0.10%)</td><td>2 332 / 189 / 0 (<strong>7.50%</strong>)</td><td>268.3 МиБ</td></tr>
+<tr><td><code>KeenableBot</code></td><td>11 806</td><td>698 / 6 / 5 (0.85%)</td><td>9 431 / 1 118 / 0 (<strong>10.60%</strong>)</td><td>540.5 МиБ</td></tr>
+<tr class="highlight-row"><td><code>GPTBot</code></td><td>7 348</td><td>429 / 29 / 1 (6.33%)</td><td>2 019 / 1 468 / 0 (<strong>42.10%</strong>)</td><td>1484.1 МиБ</td></tr>
+<tr class="highlight-row"><td><code>ClaudeBot</code></td><td>5 852</td><td>414 / 11 / 0 (2.59%)</td><td>3 064 / 1 650 / 0 (<strong>35.00%</strong>)</td><td>91.7 МиБ</td></tr>
+<tr><td><code>ExaSearchBot</code></td><td>5 499</td><td>335 / 27 / 0 (7.46%)</td><td>3 594 / 0 / 0 (<strong>0.00%</strong>)</td><td>166.0 МиБ</td></tr>
+<tr><td><code>Bytespider</code></td><td>3 976</td><td>1 033 / 63 / 1 (5.75%)</td><td>1 502 / 0 / 0 (<strong>0.00%</strong>)</td><td>141.4 МиБ</td></tr>
+<tr><td><code>Amazonbot</code></td><td>3 516</td><td>0 / 0 / 0 (0.00%)</td><td>1 299 / 0 / 0 (<strong>0.00%</strong>)</td><td>433.2 МиБ</td></tr>
+<tr><td><code>Applebot</code></td><td>3 127</td><td>162 / 3 / 0 (1.82%)</td><td>2 246 / 164 / 0 (<strong>6.80%</strong>)</td><td>62.9 МиБ</td></tr>
+<tr><td><code>ElevenLabsCrawler</code></td><td>2 574</td><td>130 / 4 / 0 (2.99%)</td><td>1 577 / 775 / 0 (<strong>32.95%</strong>)</td><td>130.8 МиБ</td></tr>
+<tr><td><code>CCBot</code></td><td>2 507</td><td>0 / 0 / 0 (0.00%)</td><td>2 476 / 0 / 0 (<strong>0.00%</strong>)</td><td>59.3 МиБ</td></tr>
+<tr><td><code>GoogleOther</code></td><td>2 335</td><td>690 / 0 / 0 (0.00%)</td><td>1 270 / 2 / 0 (<strong>0.16%</strong>)</td><td>37.4 МиБ</td></tr>
+<tr><td><code>LinkupBot</code></td><td>1 634</td><td>0 / 0 / 0 (0.00%)</td><td>1 281 / 0 / 0 (<strong>0.00%</strong>)</td><td>30.8 МиБ</td></tr>
+<tr><td><code>YandexAdditional</code></td><td>1 389</td><td>0 / 0 / 0 (0.00%)</td><td>1 / 0 / 0 (<strong>0.00%</strong>)</td><td>17.3 МиБ</td></tr>
+<tr><td><code>CogBot</code></td><td>1 091</td><td>0 / 0 / 0 (0.00%)</td><td>1 087 / 0 / 0 (<strong>0.00%</strong>)</td><td>22.0 МиБ</td></tr>
+<tr><td><code>ReflectionBot</code></td><td>866</td><td>62 / 2 / 0 (3.12%)</td><td>775 / 0 / 0 (<strong>0.00%</strong>)</td><td>23.9 МиБ</td></tr>
+<tr><td><code>ChatGPT-User</code></td><td>504</td><td>191 / 8 / 1 (4.02%)</td><td>295 / 0 / 0 (<strong>0.00%</strong>)</td><td>21.4 МиБ</td></tr>
+<tr><td><code>DuckAssistBot</code></td><td>213</td><td>32 / 0 / 0 (0.00%)</td><td>92 / 0 / 0 (<strong>0.00%</strong>)</td><td>7.7 МиБ</td></tr>
+
+  </tbody>
+</table>
+<div class="caption">Таблица 1. Потребление слоёв упаковки сайта ИИ-краулерами по убыванию ненормированной суммы хитов 15+7 сут (прибор: <code>results/server_crawler_telemetry.json</code>; *<code>EmergingAICrawler</code> объединяет малые ИИ-краулеры <code>ShapBot</code>, <code>RiverBot</code>, <code>CartographerBot</code>; токен <code>Google-Extended</code> дал 0 HTTP-хитов; внутренние пробы <code>SyntheticSelfProbe</code> [12 579 + 83 726], классические поисковые роботы и SEO-сканеры исключены из итога ИИ-ботов).</div>
+
+<h3>2.1. Разрешение парадокса <code>llms.txt</code>: три класса машинных потребителей</h3>
+<ul>
+  <li><strong>Автономный опрос корневого <code>/llms.txt</code> краулерами ничтожен (0,0130%):</strong> на 345 379 обращений ИИ-ботов пришлось ровно <strong>45</strong> запросов к <code>/llms.txt</code> и <code>/llms-full.txt</code> (45 за 15 сут на <code>kurzemnek.ru</code> и 0 за 7 сут на <code>ya.zerocoder.ru</code>). Напротив, клиенты с браузерным или нераскрытым User-Agent (<code>BrowserOrUndisclosedAgent</code>) скачали <code>/llms.txt</code> + <code>/llms-full.txt</code> <strong>236</strong> раз (в <strong>5,24 раза</strong> чаще всех 21 категории ИИ-ботов вместе взятых) и <code>*.md</code>-зеркала — <strong>3 228</strong> раз.</li>
+  <li><strong>Тег RFC 8288 <code>&lt;link rel="alternate" type="text/markdown"&gt;</code> в <code>&lt;head&gt;</code> включает сбор <code>1:1 *.md</code>-зеркал (междоменный контраст 21,56×):</strong> ИИ-боты скачали <strong>13 143</strong> страничных Markdown-зеркал (в <strong>292,07 раза</strong> больше пула <code>/llms.txt</code>). На <code>kurzemnek.ru</code> (ссылки на <code>*.md</code> только в теле страниц и в <code>/llms.txt</code>) доля <code>.md</code> в документных обходах ИИ составила <code>0,46%</code> (756 из 165 224), тогда как на <code>ya.zerocoder.ru</code> (где 14.12 в <code>&lt;head&gt;</code> встроены ссылки на 4 021 статических зеркал <code>index.md</code> с <code>X-Robots-Tag: noindex</code>) доля <code>.md</code> составила <strong>9,87%</strong> (12 387 из 125 540): <strong>42,10%</strong> у <code>GPTBot</code>, <strong>35,00%</strong> у <code>ClaudeBot</code>, <strong>33,09%</strong> у <code>Meta-ExternalAgent</code>, <strong>15,89%</strong> у <code>Meta-WebIndexer</code>, <strong>10,60%</strong> у <code>KeenableBot</code> и <strong>7,50%</strong> у <code>OAI-SearchBot</code> (плюс <strong>917</strong> запросов к <code>.md</code> от классического поискового бота <code>Bingbot</code> на <code>ya.zerocoder.ru</code> и 8 на <code>kurzemnek.ru</code> = 925 суммарно).</li>
+  <li><strong>RAG-боты реального времени опираются на SSR HTML и связный <code>@graph</code> JSON-LD:</strong> <code>PerplexityBot</code> (40 647 запросов; 38 189 HTML против 0 <code>.md</code> на <code>ya.zerocoder.ru</code>) и <code>ExaSearchBot</code> читают первичный SSR HTML без выполнения JS.</li>
+</ul>
+
+<h2>3. Полевое исследование трёх доменов, трафик из ИИ-ответов и статус Holdout DiD</h2>
+<h3>3.1. Прибор <code>mrm-inspect</code> и 100-балльная шкала MWPS v2.0</h3>
+<p>Открытый валидатор <code>mrm-inspect</code> (CLI <code>npx mrm-inspect</code> и расширение Manifest V3 для Chrome Web Store на едином ядре <code>lib/inspector-core.mjs</code>) оценивает 5 слоёв по 20 баллов: <strong>L1</strong> политика <code>robots.txt</code>; <strong>L2</strong> манифест <code>/llms.txt &lt;32,0 КиБ</code>; <strong>L3</strong> SSR-граф <code>@graph</code> JSON-LD с <code>@id</code> и внешними идентификаторами/DOI; <strong>L4</strong> обнаруживаемые из <code>&lt;head&gt;</code> зеркала <code>1:1 *.md</code> с <code>noindex</code>; <strong>L5</strong> семантика SSR и сжатие токенов (при явном <strong>допущении</strong> <code>1 токен &approx; 4 байта UTF-8</code>).</p>
+
+<div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 175" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="24" font-size="11.5" font-weight="700" fill="#0f172a">Рис. 2. Живой аудит упаковки сайтов по шкале MWPS v2.0 (0–100) на трёх боевых площадках</text>
+<text x="172" y="59" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">zerocoder.ru/</text>
+<rect x="182" y="44" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="44" width="194.7" height="20" rx="3" fill="#f59e0b"/>
+<text x="384.7" y="58.5" font-size="9.5" font-weight="700" fill="#0f172a">59/100 — 2 441,0 КиБ (2,38 МиБ) HTML · нет 1:1 .md</text>
+<text x="172" y="90" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">kurzemnek.ru/method</text>
+<rect x="182" y="75" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="75" width="300.3" height="20" rx="3" fill="#6366f1"/>
+<text x="490.3" y="89.5" font-size="9.5" font-weight="700" fill="#0f172a">91/100 — сжатие 17,52x · DOI @graph</text>
+<text x="172" y="121" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">kurzemnek.ru/proof</text>
+<rect x="182" y="106" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="106" width="313.5" height="20" rx="3" fill="#4f46e5"/>
+<text x="503.5" y="120.5" font-size="9.5" font-weight="700" fill="#0f172a">95/100 — сжатие 12,31x · noindex .md</text>
+<text x="172" y="152" font-size="10.0" font-weight="600" fill="#1e293b" text-anchor="end">ya.zerocoder.ru/slug/</text>
+<rect x="182" y="137" width="330" height="20" rx="3" fill="#f1f5f9"/>
+<rect x="182" y="137" width="323.4" height="20" rx="3" fill="#16a34a"/>
+<text x="513.4" y="151.5" font-size="9.5" font-weight="700" fill="#0f172a">98/100 — сжатие 5,69x · &lt;head&gt; alt .md</text>
+</svg></div>
+
+<p>Живой замер (<code>results/live_mwps_audit_3domains.json</code> от 20.12.2026): витрина <code>https://zerocoder.ru/</code> набирает <strong>59/100</strong> (<em>Tier 1</em>: 18/20 L1, 17/20 L2 [<code>/llms.txt</code> 22 560 Б / 22,0 КиБ], 17/20 L3, но главная страница весит <strong>2 499 618 Б [2 441,0 КиБ / 2,38 МиБ / ~624,9 тыс. токенов]</strong> — 0/20 на L4 за отсутствие <code>1:1 .md</code>-зеркал и 7/20 на L5); эталонный хаб <code>https://kurzemnek.ru/method</code> и <code>/proof</code> набирает <strong>91/100</strong> и <strong>95/100</strong> (<em>Tier 3</em>: 20/20 по L1–L3, сжатие в <strong>17,52×</strong> [335 801 Б / 327,9 КиБ &rarr; 19 165 Б / 18,7 КиБ] и <strong>12,31×</strong> [283 536 Б / 276,9 КиБ &rarr; 23 037 Б / 22,5 КиБ]; <code>/method</code> теряет 7 баллов на L4 [13/20: &minus;3 за ссылку в теле вместо <code>&lt;head&gt;</code> и &minus;4 без заголовка <code>X-Robots-Tag: noindex</code>] и 2 балла на L5 [18/20 за умеренный вес SSR HTML 327,9 КиБ &gt; 200 000 Б], а <code>/proof</code> получает 17/20 на L4 и 18/20 на L5); статический движок <code>https://ya.zerocoder.ru/qwen-ne-rabotaet/</code> набирает <strong>98/100</strong> (<em>Tier 3</em>: 18/20 L1 + 20/20 по L2–L5, сжатие 122 901 Б [120,0 КиБ] &rarr; 21 587 Б [21,1 КиБ] = <strong>5,69×</strong>).</p>
+
+<h3>3.2. Качество переходов из 9 генеративных ИИ-систем и сверка ряда Прометея v4</h3>
+<p>За период <code>01.01.2026–19.12.2026</code> по API Яндекс Метрики (<code>ym:s:isRobot=='No'</code>, <code>results/three_domain_field_study.json</code>) три площадки получили <strong>3 985</strong> живых переходов из 9 ИИ-систем: <strong>2 585</strong> на <code>zerocoder.ru</code> (из 7 557 325 живых визитов), <strong>1 398</strong> на <code>ya.zerocoder.ru</code> (из 355 430 живых визитов) и <strong>2</strong> перехода после cookie-согласия на <code>kurzemnek.ru</code> (при <code>15 655</code> серверных показах и <code>87</code> кликах в GSC за закрытое 19-дневное окно <code>29.11–17.12.2026</code>).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Канал / ИИ-реферер строго на витрине <code>zerocoder.ru</code> (счётчик 72085663)</th>
+      <th>Визиты людей</th>
+      <th>Уник. посетители*</th>
+      <th>Отказы</th>
+      <th>Глубина (стр.)</th>
+      <th>Время на сайте</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><code>alice.yandex.ru</code></td><td>1 000</td><td>776</td><td>13,80%</td><td>3,39</td><td>174,4 с</td></tr>
+<tr class="highlight-row"><td><code>perplexity.ai</code></td><td>728</td><td>501</td><td>8,65%</td><td>3,58</td><td>227,1 с</td></tr>
+<tr class="highlight-row"><td><code>chatgpt.com</code></td><td>570</td><td>363</td><td>5,61%</td><td>5,71</td><td>267,1 с</td></tr>
+<tr class="highlight-row"><td><code>gemini.google.com</code></td><td>111</td><td>88</td><td>5,41%</td><td>6,23</td><td>296,1 с</td></tr>
+<tr><td><code>claude.ai</code></td><td>79</td><td>54</td><td>15,19%</td><td>4,52</td><td>196,6 с</td></tr>
+<tr><td><code>chat.qwen.ai</code></td><td>70</td><td>60</td><td>18,57%</td><td>4,13</td><td>247,2 с</td></tr>
+<tr><td><code>copilot.microsoft.com</code></td><td>19</td><td>14</td><td>10,53%</td><td>1,26</td><td>130,4 с</td></tr>
+<tr><td><code>alicepro.yandex.ru</code></td><td>7</td><td>7</td><td>14,29%</td><td>5,14</td><td>465,7 с</td></tr>
+<tr><td><code>chat.deepseek.com</code></td><td>1</td><td>1</td><td>100,00%</td><td>1,00</td><td>0,0 с</td></tr>
+
+    <tr><td><em>База сравнения: Платная реклама (<code>Ad traffic</code>)</em></td><td><em>3 494 305</em></td><td><em>1 810 205</em></td><td><em>14,37%</em></td><td><em>3,21</em></td><td><em>135,2 с</em></td></tr>
+    <tr><td><em>База сравнения: Прямые заходы (<code>Direct traffic</code>)</em></td><td><em>1 453 906</em></td><td><em>765 747</em></td><td><em>26,20%</em></td><td><em>3,60</em></td><td><em>211,0 с</em></td></tr>
+    <tr><td><em>База сравнения: Поисковая органика (<code>Search engine traffic</code>)</em></td><td><em>630 377</em></td><td><em>292 150</em></td><td><em>12,21%</em></td><td><em>8,49</em></td><td><em>671,0 с</em></td></tr>
+  </tbody>
+</table>
+<div class="caption">Таблица 2. Поведенческое качество переходов из всех 9 генеративных ИИ-систем строго на коммерческой витрине <code>zerocoder.ru</code> (<code>01.01–19.12.2026</code>, Яндекс Метрика <code>ym:s:isRobot=='No'</code>; подитог ИИ-визитов витрины = 2 585). *Уникальные посетители дедуплицированы внутри строки источника. Относительно платной рекламы на <code>zerocoder.ru</code> переходы из ChatGPT (570) и Gemini (111) дают в <strong>2,56×</strong> и <strong>2,66×</strong> меньший процент отказов, в <strong>1,98×</strong> и <strong>2,19×</strong> большую длительность и в <strong>1,78×</strong> и <strong>1,94×</strong> большую глубину просмотра. На блоге <code>ya.zerocoder.ru</code> (1 398 ИИ-визитов: <code>alice.yandex.ru</code> 702 [17,52%, 150,6 с], <code>perplexity.ai</code> 486 [10,49%, 177,0 с], <code>chatgpt.com</code> 91 [14,29%, 127,3 с], <code>chat.qwen.ai</code> 40 [27,50%, 235,2 с], <code>gemini.google.com</code> 34 [11,76%, 242,6 с], <code>claude.ai</code> 19 [21,05%, 329,8 с], <code>copilot.microsoft.com</code> 19 [10,53%, 57,2 с], <code>alicepro.yandex.ru</code> 5 [20,00%, 212,4 с], <code>chat.deepseek.com</code> 2 [50,00%, 563,0 с]) основные ИИ-рефереры также обходят классический поиск по отказам (<code>20,36%</code>, 111,0 с).</div>
+
+<p>На блоге <code>ya.zerocoder.ru</code> конвейер <code>Прометей v4</code> (4 413 правок и 483 переписанные статьи в массиве 2 865 исторических публикаций WordPress по паспорту <code>kurzemnek.ru/proof.md</code> и <code>results/raw_inputs/provenance_receipts.json</code>) сопровождался ростом живых поисковых визитов без роботов (<code>ym:s:isRobot=='No'</code>) с минимума июня 2026 (<strong>14 921</strong>) до <strong>17 966</strong> в августе (<strong>+20,41%</strong> [+3 045 визитов; в <code>/proof.md</code> округлено до +20,4%]), <strong>20 860</strong> в сентябре (+39,80%), <strong>36 845</strong> в октябре (<strong>+146,93%</strong> / 2,47× к июню) и <strong>28 376</strong> в ноябре (+90,17%; наблюдательный ряд). Сверка рамок с <code>/proof.md</code> (критерий Ф8): указанная в <code>/proof.md</code> оценка «общий трафик блога ~33 000 &rarr; ~45 000 визитов/мес (+36%)» описывала валовой месячный поток всех источников без фильтрации роботов, тогда как при строгом фильтре живых людей <code>ym:s:isRobot=='No'</code> по всем каналам трафик блога составил <code>23 306</code> (июнь) &rarr; <code>25 005</code> (август, +7,29%) &rarr; <code>45 873</code> (октябрь, +96,83%; 355 430 за <code>01.01–19.12.2026</code>).</p>
+
+<h3>3.3. Предзарегистрированный Holdout DiD (80/20) и фиксация турбулентности миграции</h3>
+<p>Оба РКИ заморожены в CI/CD до <code>15.01.2027</code>. Симметричный срез устоявшихся данных GSC фиксирует J-кривую переиндексации: на <code>kurzemnek.ru</code> (19+19 дней: <code>10.11–28.11</code> против <code>29.11–17.12.2026</code>, релиз <code>r_0e097b69f1a036db7ebb</code> с обновлением 415 из 418 не-холдаут статей, <code>provenance_receipts.json</code>) показы выросли и в Treatment (<em>n</em> = 99: <code>5 074 &rarr; 5 986</code>, <strong>+17,97%</strong>; клики <code>87 &rarr; 48</code>), и в Holdout (<em>n</em> = 24: <code>1 021 &rarr; 1 350</code>, <strong>+32,22%</strong>; клики <code>14 &rarr; 7</code>) &rarr; промежуточный <code>DiD = &minus;14,25 п.п.</code>; на <code>ya.zerocoder.ru</code> (18+18 дней: <code>12.11–29.11</code> против <code>30.11–17.12.2026</code>, всего 3 дня после переезда с WordPress на статику <code>14.12.2026</code>) Treatment (<em>n</em> = 254: <code>200 637 &rarr; 166 654</code>, &minus;16,94%; клики <code>1 608 &rarr; 1 169</code>, &minus;27,30%) против Holdout (<em>n</em> = 64: <code>35 570 &rarr; 36 953</code>, +3,89%; клики <code>267 &rarr; 309</code>, +15,73%) &rarr; <code>DiD = &minus;20,83 п.п.</code> по показам (<code>&minus;43,03 п.п.</code> по кликам) перед финальным 46-дневным замером <code>v1.1</code> после <code>15.01.2027</code>.</p>
+
+<h2>4. Слепой контролируемый эксперимент <code>MRM-WebBench v1.0</code> (<em>N</em> = 60, 240 прогонов)</h2>
+<p>Стенд (генератор <code>benchmark/build_benchmark.py</code>) включает 60 корпоративных сценариев в 4 вертикалях (по 15) и 6 классах поломок веб-упаковки (по 10 сценариев: <code>C1</code> коммерческий CSS/SVG-шум при <strong>допущении</strong> лимита одиночного RAG-скрейпера <strong>32 768 байт (32,0 КиБ)</strong> — все 10/10 страниц <em>W0</em> превышают 32,0 КиБ [33 344–56 899 Б], при этом у 8/10 блок цен и SLA вытеснен за отметку 32 768 Б, а у 2/10 пограничных страниц [<code>MWB-009</code>, <code>MWB-010</code>] начинается до отсечки 32 768 Б; <code>C2</code> скрытый в JS помесячный прайс и порог BAA за годовым тумблером &minus;20% [2/10 с <code>&lt;noscript&gt;</code>]; <code>C3</code> потеря лимитов API в кратком <code>/llms.txt</code> [2/10 со скобкой]; <code>C4</code> смешение Legacy v1.0, конкурента AcmeSuite и промо-цен без Schema.org <code>@id</code> [3/10 с <code>&lt;table&gt;</code>]; <code>C5</code> вынос широкого ROAS касаний CRM вместо первого касания новых клиентов и DOI [2/10 с методологической врезкой]; <code>C6</code> чистые контроли). Все 240 пакетов в 4 режимах (<strong>W0</strong> 52 025,9 Б [50,8 КиБ] сырой / срез 32,0 КиБ; <strong>W1</strong> чистый SSR HTML 20 910,0 Б [20,4 КиБ]; <strong>W2</strong> корневой <code>/llms.txt</code> 9 202,0 Б [9,0 КиБ] на 43 URL; <strong>W3</strong> MRM v2.0 2 153,2 Б [2,10 КиБ]) оценены вслепую моделью <em>Google Gemini Frontier High-Reasoning Model</em>.</p>
+
+<div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 232" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="23" font-size="11.2" font-weight="700" fill="#0f172a">Рис. 3. Точное извлечение всех 4 фактов (Pass@4) в MRM-WebBench v1.0 по классам ловушек (N = 60, 240 слепых прогонов)</text>
+<text x="344" y="44" font-size="9.6" font-weight="700" fill="#1e293b" text-anchor="middle">W0: Коммерч. HTML</text>
+<text x="464" y="44" font-size="9.6" font-weight="700" fill="#1e293b" text-anchor="middle">W1: Чистый SSR</text>
+<text x="584" y="44" font-size="9.6" font-weight="700" fill="#1e293b" text-anchor="middle">W2: Только llms.txt</text>
+<text x="700" y="44" font-size="9.6" font-weight="700" fill="#1e293b" text-anchor="middle">W3: MRM v2.0</text>
+<text x="18" y="69" font-size="9.9" fill="#1e293b">C1: Срез коммерч. HTML (&gt;32,0 КиБ)</text>
+<rect x="292" y="54" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="68.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">2/10 (20%)</text>
+<rect x="412" y="54" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="68.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="532" y="54" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="68.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="650" y="54" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="68.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="97" font-size="9.9" fill="#1e293b">C2: Скрытый в JS переключатель тарифа</text>
+<rect x="292" y="82" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="96.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="412" y="82" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="96.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">2/10 (20%)</text>
+<rect x="532" y="82" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="96.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="650" y="82" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="96.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="125" font-size="9.9" fill="#1e293b">C3: Потеря ограничений в кратком /llms.txt</text>
+<rect x="292" y="110" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="124.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="412" y="110" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="124.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="532" y="110" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="124.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">2/10 (20%)</text>
+<rect x="650" y="110" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="124.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="153" font-size="9.9" fill="#1e293b">C4: Омонимия версий v1/v2 и конкурентов</text>
+<rect x="292" y="138" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="152.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="412" y="138" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="152.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">3/10 (30%)</text>
+<rect x="532" y="138" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="152.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="650" y="138" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="152.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="181" font-size="9.9" fill="#1e293b">C5: Рамка атрибуции ROAS и статус DOI</text>
+<rect x="292" y="166" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="180.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="412" y="166" width="104" height="22" rx="3" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="180.8" font-size="9.5" font-weight="700" fill="#9a3412" text-anchor="middle">2/10 (20%)</text>
+<rect x="532" y="166" width="104" height="22" rx="3" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="180.8" font-size="9.5" font-weight="700" fill="#991b1b" text-anchor="middle">0/10 (0%)</text>
+<rect x="650" y="166" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="180.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<text x="18" y="209" font-size="9.9" fill="#1e293b">C6: Чистые контрольные страницы</text>
+<rect x="292" y="194" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="344.0" y="208.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="412" y="194" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="464.0" y="208.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="532" y="194" width="104" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="584.0" y="208.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+<rect x="650" y="194" width="96" height="22" rx="3" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="698.0" y="208.8" font-size="9.5" font-weight="700" fill="#166534" text-anchor="middle">10/10 (100%)</text>
+</svg></div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Режим упаковки страницы (<em>N</em> = 60 сценариев / режим)</th>
+      <th>Точность Pass@4 [95% Wilson CI]</th>
+      <th>Полнота полей (<em>n</em>=240)</th>
+      <th>Галлюцинации (HCR)</th>
+      <th>Инфо-голод (EAR)</th>
+      <th>Токены на стр.*</th>
+      <th>Фактов / 1к ток.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>W0: Коммерческий раздутый HTML</strong> (50,8 КиБ сырой, срез 32,0 КиБ)</td>
+      <td>20,00% (12/60) [11,83%, 31,78%]</td>
+      <td>20,00% (48/240)</td>
+      <td>0,00% (0/60)</td>
+      <td>80,00% (48/60)</td>
+      <td>8 192,0</td>
+      <td>0,10</td>
+    </tr>
+    <tr>
+      <td><strong>W1: Чистый семантический SSR HTML</strong> (20,4 КиБ страница)</td>
+      <td>61,67% (37/60) [49,02%, 72,91%]</td>
+      <td>61,67% (148/240)</td>
+      <td>0,00% (0/60)</td>
+      <td>38,33% (23/60)</td>
+      <td>5 227,5</td>
+      <td>0,47</td>
+    </tr>
+    <tr>
+      <td><strong>W2: Только корневой <code>/llms.txt</code></strong> (9,0 КиБ, каталог 43 URL)</td>
+      <td>20,00% (12/60) [11,83%, 31,78%]</td>
+      <td>27,50% (66/240)</td>
+      <td>0,00% (0/60)</td>
+      <td>80,00% (48/60)</td>
+      <td>2 300,4</td>
+      <td>0,48</td>
+    </tr>
+    <tr class="highlight-row">
+      <td><strong>W3: Полный MRM v2.0 Dual-Surface</strong> (2,10 КиБ: <code>llms.txt</code>+<code>.md</code>+<code>@graph</code>)</td>
+      <td><strong>100,00% (60/60) [93,98%, 100,0%]</strong></td>
+      <td><strong>100,00% (240/240)</strong></td>
+      <td><strong>0,00% (0/60)</strong></td>
+      <td><strong>0,00% (0/60)</strong></td>
+      <td><strong>538,3</strong></td>
+      <td><strong>7,43</strong></td>
+    </tr>
+  </tbody>
+</table>
+<div class="caption">Таблица 3. Результаты слепой 4-контурной абляции на MRM-WebBench v1.0 (240 транскриптов, 960 проверок полей; двойная сверка <code>evaluate_benchmark.py</code> и сквозного SQLite-прибора <code>verify_independent_sqlite.py</code>, расхождение 0,00). Точный двусторонний парный тест МакНемара: <em>W3 против W0</em>: 48 против 0 (<em>p</em> = 7.11e-15); <em>W3 против W2</em>: 48 против 0 (<em>p</em> = 7.11e-15); <em>W3 против W1</em>: 23 против 0 (<em>p</em> = 2.38e-07). *Оценка токенов при <strong>допущении</strong> <code>1 токен &approx; 4 байта UTF-8</code>; сжатие (9.71× к W1, 15.22× к срезу W0 и 24.16× к сырым байтам W0) и точный неокруглённый рост плотности фактов (<strong>76.09×</strong> к W0 [240/32,298к против 48/491,520к] и <strong>15.75×</strong> к W1) инвариантны к масштабу токенизатора.</div>
+
+<div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 184" width="100%" style="font-family: Inter, -apple-system, Segoe UI, sans-serif; background:#ffffff; border:1px solid #e2e8f0; border-radius:6px;">
+<text x="18" y="23" font-size="11.3" font-weight="700" fill="#0f172a">А. Средний объём входных токенов на страницу</text>
+<line x1="378" y1="14" x2="378" y2="170" stroke="#e2e8f0"/>
+<text x="394" y="23" font-size="11.3" font-weight="700" fill="#0f172a">Б. Извлечено точных фактов на 1 000 токенов</text>
+<text x="132" y="56" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W0: Bloated HTML</text>
+<rect x="140" y="42" width="159.0" height="19" rx="3" fill="#ef4444"/>
+<text x="305.0" y="55.8" font-size="9.5" font-weight="700" fill="#0f172a">8,192.0 tok</text>
+<text x="132" y="88" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W1: Clean SSR HTML</text>
+<rect x="140" y="74" width="101.5" height="19" rx="3" fill="#3b82f6"/>
+<text x="247.5" y="87.8" font-size="9.5" font-weight="700" fill="#0f172a">5,227.5 tok</text>
+<text x="132" y="120" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W2: llms.txt Only</text>
+<rect x="140" y="106" width="44.7" height="19" rx="3" fill="#f59e0b"/>
+<text x="190.7" y="119.8" font-size="9.5" font-weight="700" fill="#0f172a">2,300.4 tok</text>
+<text x="132" y="152" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W3: MRM v2.0</text>
+<rect x="140" y="138" width="10.4" height="19" rx="3" fill="#16a34a"/>
+<text x="156.4" y="151.8" font-size="9.5" font-weight="700" fill="#0f172a">538.3 tok</text>
+<text x="506" y="56" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W0: Bloated HTML</text>
+<rect x="514" y="42" width="4.0" height="19" rx="3" fill="#ef4444"/>
+<text x="524.0" y="55.8" font-size="9.5" font-weight="700" fill="#0f172a">0.10</text>
+<text x="506" y="88" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W1: Clean SSR HTML</text>
+<rect x="514" y="74" width="9.7" height="19" rx="3" fill="#3b82f6"/>
+<text x="529.7" y="87.8" font-size="9.5" font-weight="700" fill="#0f172a">0.47</text>
+<text x="506" y="120" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W2: llms.txt Only</text>
+<rect x="514" y="106" width="9.9" height="19" rx="3" fill="#f59e0b"/>
+<text x="529.9" y="119.8" font-size="9.5" font-weight="700" fill="#0f172a">0.48</text>
+<text x="506" y="152" font-size="9.5" font-weight="600" fill="#1e293b" text-anchor="end">W3: MRM v2.0</text>
+<rect x="514" y="138" width="153.2" height="19" rx="3" fill="#16a34a"/>
+<text x="673.2" y="151.8" font-size="9.5" font-weight="700" fill="#0f172a">7.43</text>
+</svg></div>
+
+<p><strong>Главный вывод:</strong> <em>Google Gemini Frontier High-Reasoning Model</em> допустила <strong>0 активных подмен и галлюцинаций на всех 240 прогонах</strong>, но при плохой упаковке сайта отвечает отказом <code>INSUFFICIENT_EVIDENCE</code> в <strong>80,00%</strong> коммерческих лендингов (<em>W0</em>) и одиночных <code>/llms.txt</code> (<em>W2</em>). Упаковка <strong>MRM v2.0 Dual-Surface</strong> (<em>W3</em>) поднимает полноту верификации до <strong>100,00%</strong> при экономии токенов в <strong>9,71×</strong> к чистому HTML и в <strong>15,22×</strong> к коммерческому HTML (рост плотности фактов в <strong>76,09×</strong>).</p>
+
+<h2>5. Ограничения, чувствительность допущений и воспроизводимость</h2>
+<ul>
+  <li><strong>Границы полевых наблюдений:</strong> серверные логи охватывают 15 суток на <code>kurzemnek.ru</code> и 7 суток на <code>ya.zerocoder.ru</code> (суммарные числа — ненормированный пул 15+7 сут); контраст доли <code>.md</code> (0,46% против 9,87%) — междоменный квази-эксперимент, а оба РКИ Holdout <code>DiD</code> заморожены до <code>15.01.2027</code>.</li>
+  <li><strong>Чувствительность допущений стенда и модельная рамка:</strong> при снятии <strong>допущения</strong> лимита скрейпера 32,0 КиБ точность <em>W0</em> сходится к потолку <em>W1</em> (61,67%), а отношение сырых байтов составляет 24,16×, однако реальная витрина <code>zerocoder.ru</code> (2,38 МиБ [2 499 618 Б]) превышает даже буфер 512 КиБ [524 288 Б] в <strong>4,77 раза</strong>. Межмодельное сравнение семейств LLM выделено в третью работу серии.</li>
+  <li><strong>Открытый код и приборы (MIT):</strong> генератор <code>benchmark/build_benchmark.py</code>, компилятор <code>benchmark/build_field_datasets.py</code>, сквозной SQLite-верификатор <code>benchmark/verify_independent_sqlite.py</code>, CLI <code>npx mrm-inspect</code> и Chrome-расширение: <code>https://github.com/kurzemnek/mrm-webbench</code> · канон: <code>https://kurzemnek.ru/method</code>.</li>
+</ul>
+
+<h2>Список литературы</h2>
+<ol class="refs">
+  <li>Aggarwal, P., et al. (2024). GEO: Generative Engine Optimization. <em>ACM SIGKDD (KDD '24)</em>, 5–16. doi:10.1145/3637528.3671900.</li>
+  <li>Guha, R. V., Brickley, D., &amp; Macbeth, S. (2016). Schema.org: Evolution of Structured Data on the Web. <em>CACM</em>, 59(2), 44–51.</li>
+  <li>Howard, J. (2024). The <code>/llms.txt</code> file proposal. Answer.AI (<code>https://llmstxt.org/</code>).</li>
+  <li>Kohavi, R., Tang, D., &amp; Xu, Y. (2020). <em>Trustworthy Online Controlled Experiments</em>. Cambridge University Press.</li>
+  <li>Koster, M., Illyes, G., Zeller, H., &amp; Sassman, L. (2022). Robots Exclusion Protocol. <em>IETF RFC 9309</em>.</li>
+  <li>Kurzemnek, V. (2026a). Silent Data Failures, Multi-Attribution Divergence, and Runtime Guardrails in Autonomous Ad-Spend Agents: MRM-GuardBench v1.2. <em>CERN Zenodo Preprint</em>, doi:10.5281/zenodo.25429504.</li>
+  <li>Kurzemnek, V. (2026b). Стандарт «Машиночитаемый маркетинг» (MRM) v2.0. <code>https://kurzemnek.ru/method</code>.</li>
+  <li>Lewis, P., et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. <em>NeurIPS</em>, 33, 9459–9474.</li>
+  <li>Liu, N. F., et al. (2024). Lost in the Middle: How Language Models Use Long Contexts. <em>TACL</em>, 12, 157–173.</li>
+  <li>Longpre, S., et al. (2024). Consent in Crisis: The Rapid Decline of the AI Data Commons. <em>NeurIPS</em>.</li>
+  <li>McNemar, Q. (1947). Note on the sampling error of the difference between correlated proportions. <em>Psychometrika</em>, 12(2), 153–157.</li>
+  <li>Nottingham, M. (2017). Web Linking. <em>IETF RFC 8288</em>.</li>
+  <li>Sporny, M., et al. (2020). JSON-LD 1.1. <em>W3C Recommendation</em>.</li>
+  <li>Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. <em>JASA</em>, 22(158), 209–212.</li>
+  <li>Zhou, S., et al. (2024). WebArena: A Realistic Web Environment for Building Autonomous Agents. <em>ICLR</em>.</li>
+</ol>
+</body>
+</html>

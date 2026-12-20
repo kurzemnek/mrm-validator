@@ -1,155 +1,47 @@
-# `mrm-validator` — Machine-Readable Marketing (MRM v2.0) & GEO Validator
+# MRM-WebBench v1.0 & `mrm-inspect` (CLI + Chrome Web Store Inspector)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
-[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](https://kurzemnek.ru/method)
-[![Standard: MRM v2.0](https://img.shields.io/badge/standard-MRM%20v2.0-indigo.svg)](https://kurzemnek.ru/method)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![MRM Standard](https://img.shields.io/badge/Standard-MRM%20v2.0-0284c7)](https://kurzemnek.ru/method)
 
-Zero-dependency Node.js CLI & ESM library that deterministically audits any website's readiness for **AI Search**, **Generative Engine Optimization (GEO)**, **LLM citations**, and **autonomous agents** according to Valery Kurzemnek's **[Machine-Readable Marketing (MRM v2.0)](https://kurzemnek.ru/method)** standard.
+> **Paper II in the Machine-Readable Marketing (MRM v2.0) Working Paper Series** *(Companion to Paper I `MRM-GuardBench v1.2`, CERN Zenodo Concept DOI: [`10.5281/zenodo.25429504`](https://doi.org/10.5281/zenodo.25429504))*  
+> **Canonical Specification & Proof Hub:** [https://kurzemnek.ru/method](https://kurzemnek.ru/method) · [https://kurzemnek.ru/method.en.md](https://kurzemnek.ru/method.en.md) · [https://kurzemnek.ru/proof](https://kurzemnek.ru/proof)  
+> **Preprints (PDF):** [`paper/MRM_WebBench_Preprint_EN_v1.pdf`](paper/MRM_WebBench_Preprint_EN_v1.pdf) (English) · [`paper/MRM_WebBench_Paper_RU_v1.pdf`](paper/MRM_WebBench_Paper_RU_v1.pdf) (Russian) · [`llms-full.txt`](llms-full.txt)  
+> **Author:** Valeriy Kurzemnek · **License:** MIT
 
-> **Русская документация ниже** — [перейти к разделу на русском языке](#русская-документация-mrm-v20-и-geo-валидатор).
-
----
-
-## Why `mrm-validator`?
-
-Modern discovery happens across two layers simultaneously: classic search engines (Google, Yandex) and LLM retrieval pipelines (`OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `PerplexityBot`, RAG indexers, and MCP agents). Sites frequently lose AI citations silently due to:
-
-1. Missing or bloated `/llms.txt` exceeding the **32 KiB (`32,768` bytes) context-window index budget** defined in [MRM v2.0](https://kurzemnek.ru/method).
-2. Missing `/llms-full.txt` corpus or `.md` Markdown twins (`<link rel="alternate" type="text/markdown">`), forcing agents to parse noisy JS/HTML hydration payloads.
-3. Overbroad WAF or `robots.txt` rules blocking `OAI-SearchBot`, `PerplexityBot`, or `Claude-SearchBot` while intending only to restrict training scrapers.
-4. Unlinked or malformed Schema.org JSON-LD lacking `@graph` / `@id` entity anchors and external `sameAs` verification proofs ([Proof Layer](https://kurzemnek.ru/proof)).
-5. Accidental `noindex` headers, missing `<link rel="canonical">`, or duplicate `<h1>` headings.
-
-`mrm-validator` checks all five engineering layers in parallel (<500 ms typical runtime) with **zero third-party runtime dependencies**.
+Open multi-domain AI-crawler telemetry dataset (**`1,155,565` unnormalized 15d+7d frozen Nginx origin HTTP requests** across `kurzemnek.ru` [15d: `2026-12-06..20 09:25 UTC`, `317,764` requests] and `ya.zerocoder.ru` [7d post-static MRM cutover: `2026-12-14..20 09:25 UTC`, `837,801` requests], covering **`345,379` requests [`29.89%`] across 21 observed AI-crawler categories** — 20 named bot families + `EmergingAICrawler`), three-domain field telemetry (**`3,985` verified human referrals from 9 generative answer engines** in `2026-01-01..2026-12-19` across `zerocoder.ru` [`2,585`], `ya.zerocoder.ru` [`1,398`], and consent-gated `kurzemnek.ru` [`2`], Yandex Metrika `ym:s:isRobot=='No'`), **MRM-WebBench v1.0** (**`N = 60` enterprise extraction scenarios × `4` web packaging conditions = `240` blind agent transcripts**), and **`mrm-inspect`** — the official zero-dependency CLI & Manifest V3 Chrome Extension measuring the **100-point MRM Web Packaging Score (`MWPS v2.0`)**.
 
 ---
 
-## Quick Start (CLI)
+## Headline Empirical Findings (With Measurement Windows & Scopes)
 
-Run instantly with `npx` (Node.js 18+):
+1. **The `llms.txt` Paradox Resolved (`kurzemnek.ru` 15d `2026-12-06..20` + `ya.zerocoder.ru` 7d `2026-12-14..20` Frozen Origin Nginx Logs; `1,155,565` Pooled HTTP Requests, `345,379` Hits [`29.89%`] Across 21 Observed AI-Crawler Categories):**
+   - Autonomous AI crawlers polled root `/llms.txt` + `/llms-full.txt` only **`45` times (`0.0130%`**, all 45 on `kurzemnek.ru`; `0` on `ya.zerocoder.ru`; `robots.txt` token `Google-Extended` issued `0` HTTP requests), whereas interactive browser/IDE sessions (`BrowserOrUndisclosedAgent`) fetched `/llms.txt` + `/llms-full.txt` **`236` times (`5.24x` more)**.
+   - By contrast, declared AI crawlers harvested **`13,143` clean `1:1 /*.md` page mirrors (`756` on `kurzemnek.ru` + `12,387` on `ya.zerocoder.ru` = `292.07x` pooled ratio over `/llms.txt`)**.
+   - **The `<head>` RFC 8288 Discovery Contrast (`21.56x`):** Injecting `<link rel="alternate" type="text/markdown" href=".../index.md" />` (`+ X-Robots-Tag: noindex`) into HTML `<head>` on `ya.zerocoder.ru` yielded **`9.87%`** Markdown share of AI document crawls — reaching **`42.10%` on `GPTBot`**, **`35.00%` on `ClaudeBot`**, **`33.09%` on `Meta-ExternalAgent`**, **`15.89%` on `Meta-WebIndexer`**, and **`10.60%` on `KeenableBot`** — vs. **`0.46%`** with body-only `.md` links on `kurzemnek.ru`. Meanwhile, real-time RAG crawlers (`PerplexityBot`: `40,647` hits) consumed **`>99%` SSR HTML**, proving that **Dual-Surface packaging (`SSR HTML + @graph JSON-LD` AND `<head>`-linked `1:1 /*.md` mirrors + `<32.0 KiB /llms.txt`)** is required to cover all machine consumers.
+2. **Generative Answer-Engine Referrals on `zerocoder.ru` (`2026-01-01..2026-12-19`, Yandex Metrika `ym:s:isRobot=='No'`):**
+   - Out of `3,985` 3-domain LLM referral visits (`2,585` on `zerocoder.ru`, `1,398` on `ya.zerocoder.ru`, `2` post-consent on `kurzemnek.ru`), strictly on commercial storefront `zerocoder.ru` (`7,557,325` total human visits), referrals from **Google Gemini** (`n=111`: `5.41%` bounce, `6.23` pages/visit, `296.1s`) and **OpenAI ChatGPT** (`n=570`: `5.61%` bounce, `5.71` pages/visit, `267.1s`) delivered **`2.56x–2.66x` lower bounce rates** and **`1.98x–2.19x` longer session duration** than `zerocoder.ru` paid advertising (`14.37%` bounce, `3.21` pages, `135.2s` across `3,494,305` visits).
+   - On `ya.zerocoder.ru`, bot-filtered organic human search visits rose `14,921` (Jun 2026) -> `17,966` (Aug, `+20.41%`, rounded to `+20.4%` in `kurzemnek.ru/proof.md` across `2,865` edited articles; note `/proof.md` also reports `~33k -> ~45k/mo` [`+36%`] unfiltered all-traffic blog volume vs. `23,306 -> 25,005` [`+7.29%`] Jun–Aug and `45,873` Oct under strict `ym:s:isRobot=='No'`) -> `36,845` (Oct, `+146.93%`; observational).
+3. **`MRM-WebBench v1.0` Four-Condition Blind Ablation (`N = 60` Scenarios, `240` Blind Runs on *Google Gemini Frontier High-Reasoning Model*):**
+
+| Condition (`N = 60` / condition; `1 KiB = 1,024 B`) | Exact Pass@4 [95% Wilson CI] | Atomic Field Recall (`n=240`) | Active Misattrib. (HCR) | Info Starvation (EAR) | Mean Tokens* | Facts / 1k Tok |
+|---|---|---|---|---|---|---|
+| **W0: Commercial Bloated HTML** (`50.8 KiB` raw, `32.0 KiB` cap) | `20.00%` (`12/60`) `[11.83%, 31.78%]` | `20.00%` (`48/240`) | `0.00%` (`0/60`) | `80.00%` (`48/60`) | `8,192.0` | `0.10` |
+| **W1: Clean Semantic SSR HTML** (`20.4 KiB` full page) | `61.67%` (`37/60`) `[49.02%, 72.91%]` | `61.67%` (`148/240`) | `0.00%` (`0/60`) | `38.33%` (`23/60`) | `5,227.5` | `0.47` |
+| **W2: Root `/llms.txt` Directory Only** (`9.0 KiB`, 43 URLs) | `20.00%` (`12/60`) `[11.83%, 31.78%]` | `27.50%` (`66/240`) | `0.00%` (`0/60`) | `80.00%` (`48/60`) | `2,300.4` | `0.48` |
+| **W3: Full MRM v2.0 Dual-Surface** (`2.10 KiB`: `llms.txt`+`.md`+`@graph`) | **`100.00%` (`60/60`) `[93.98%, 100.0%]`** | **`100.00%` (`240/240`)** | **`0.00%` (`0/60`)** | **`0.00%` (`0/60`)** | **`538.3`** | **`7.43`** |
+
+*Exact two-sided paired McNemar tests: `W3 vs W0` `p = 7.11e-15` (`48` vs `0`); `W3 vs W2` `p = 7.11e-15` (`48` vs `0`); `W3 vs W1` `p = 2.38e-07` (`23` vs `0`). Assumptions & Sensitivity: Token estimates use the **`1 token ≈ 4 UTF-8 bytes` assumption** (`9.71x` compression vs. `W1`, `15.22x` ingested / `24.16x` raw bytes vs. `W0`, and **`76.09x`** exact unrounded factual density gain vs. `W0` [`15.75x` vs. `W1`] are scale-invariant); `W0` imposes a **`32.0 KiB` (`32,768 B`) single-fetch RAG scraper cap assumption** (lifting this cap above `60 KiB` shifts `W0` Pass@4 from `20.00%` to `W1`'s `61.67%`, though live commercial storefront `zerocoder.ru` at `2.38 MiB` [`2,499,618 B`] exceeds even a `512 KiB` cap by `4.77x`).*
+
+---
+
+## Quickstart: Audit Any Website & Reproduce All Tables
 
 ```bash
-npx mrm-validator https://kurzemnek.ru
+# 1. Audit any live URL via Node.js CLI (Node >= 18, zero npm dependencies!)
+node bin/mrm-inspect.mjs https://kurzemnek.ru/method https://ya.zerocoder.ru/qwen-ne-rabotaet/
+
+# 2. Rebuild field datasets, score 240 blind transcripts, run SQLite dual-verifier & unit tests
+python3 benchmark/build_field_datasets.py
+python3 benchmark/evaluate_benchmark.py
+python3 benchmark/verify_independent_sqlite.py
+python3 -m unittest discover -s tests -v
 ```
-
-Or install globally / in CI:
-
-```bash
-npm install -g mrm-validator
-mrm-validator https://kurzemnek.ru --min-score 90
-```
-
-### Real CLI Output
-
-```text
-$ npx mrm-validator https://kurzemnek.ru
-
-MRM v2.0 & GEO Readiness Audit (mrm-validator v1.0.0)
-Target:   https://kurzemnek.ru/
-Standard: https://kurzemnek.ru/method
-Score:    100 / 100 (A+) in 407ms
-
-  [PASS] 25/25  /llms.txt Index & 32 KiB Context Budget
-               HTTP 200 · 31,492 B / 32,768 B · H1:yes · Quote:yes · Links:156
-  [PASS] 15/15  /llms-full.txt Corpus & Markdown Twins
-               llms-full.txt:HTTP 200 · <link rel=alternate markdown>:0 · .md twins:20
-  [PASS] 20/20  /robots.txt AI-Search & Crawler Access
-               HTTP 200 · Sitemaps:2 · Allowed:9/9 (explicit:1, wildcard:8, blocked:0)
-  [PASS] 25/25  JSON-LD @graph Entity & sameAs Proof Linkage
-               Blocks:1 · @graph:linked(4) · Types:[Person, Organization, ProfilePage] · @id:4 · sameAs:16
-  [PASS] 15/15  Canonical, Metadata & Indexability Hygiene
-               HTTP 200 · Title:yes · Desc:yes · Canonical:match · H1:1 · Indexable:yes
-
-  AI Bot Matrix: OAI-SearchBot:wildcard · ChatGPT-User:wildcard · GPTBot:wildcard · Claude-SearchBot:wildcard · ClaudeBot:wildcard · PerplexityBot:wildcard · Google-Extended:wildcard · YandexBot:explicit · Googlebot:wildcard
-
-  ✓ Full Machine-Readable Marketing (MRM v2.0) compliance verified.
-```
-
-### CLI Options
-
-| Flag | Description |
-| :--- | :--- |
-| `--json` | Emit structured JSON report to `stdout` for dashboards, agents, or `jq` pipelines |
-| `--min-score <0-100>` | Exit with code `1` if computed score is below threshold (CI/CD release gate) |
-| `--timeout <ms>` | Per-request HTTP timeout in milliseconds (default: `15000`) |
-| `-h, --help` | Display usage help |
-| `-v, --version` | Print version (`1.0.0`) |
-
-Respects standard [`NO_COLOR`](https://no-color.org/) environment variable automatically.
-
----
-
-## MRM v2.0 100-Point Scoring Rubric
-
-| Check ID | Layer Audited | Max Points | Deterministic Criteria |
-| :--- | :--- | :---: | :--- |
-| `llms-txt` | **`/llms.txt` Index & Budget** | **25** | HTTP 200 (`6`), `text/plain` or `text/markdown` (`3`), UTF-8 size strictly `< 32,768` bytes (`7`), top `# H1` (`3`), `> Blockquote` summary (`3`), `>= 3` canonical markdown links (`3`). |
-| `markdown-twins` | **`/llms-full.txt` & `.md` Twins** | **15** | `/llms-full.txt` HTTP 200 via lightweight `HEAD` probe (`8`), `<link rel="alternate" type="text/markdown">` or `.md` twin URLs in `llms.txt`/HTML (`7`). |
-| `robots-txt` | **`/robots.txt` AI-Search Access** | **20** | HTTP 200 `text/plain` (`4`), `Sitemap:` declaration (`4`), RFC 9309 evaluation across 9 crawlers (`OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `Claude-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `YandexBot`, `Googlebot`) distinguishing `explicit_allow`, `wildcard_allow`, and `disallowed` (`12`). |
-| `json-ld` | **JSON-LD `@graph` & `sameAs`** | **25** | Valid JSON syntax across all `<script type="application/ld+json">` blocks (`6`), `@graph` or multi-entity linkage (`5`), recognized core Schema.org entities (`Organization`, `Person`, `WebSite`, `Article`, `SoftwareApplication`, `ProfilePage`, `BreadcrumbList`) (`6`), `@id` anchors (`4`), external `sameAs` verification URLs (`4`). |
-| `canonical-hygiene` | **Canonical & Indexability** | **15** | Target HTTP 200 (`3`), `<title>` + `<meta name="description">` (`3`), same-origin `<link rel="canonical">` (`3`), single primary `<h1>` outside JS/RSC scripts (`3`), absence of `noindex` in `<meta>` or `X-Robots-Tag` (`3`). |
-
-Grades: **`A+`** (`95–100`), **`A`** (`85–94`), **`B`** (`75–84`), **`C`** (`60–74`), **`D`** (`45–59`), **`F`** (`< 45`).
-
----
-
-## Programmatic ESM Library Usage
-
-```js
-import { auditSite, parseRobotsTxt, extractJsonLd } from "mrm-validator";
-
-const report = await auditSite("https://kurzemnek.ru", { timeout: 10000 });
-
-console.log(report.score, report.grade); // 100 "A+"
-for (const rec of report.recommendations) {
-  console.log("Fix:", rec);
-}
-```
-
-### CI/CD Release Gate (GitHub Actions)
-
-```yaml
-- name: Verify MRM v2.0 & GEO Readiness
-  run: npx mrm-validator https://your-production-domain.com --min-score 85
-```
-
----
-
-## Русская документация: MRM v2.0 и GEO-валидатор
-
-`mrm-validator` — открытая CLI-утилита и ESM-библиотека на Node.js **без единой внешней зависимости**, проверяющая готовность сайта к цитированию в ИИ-поиске (ChatGPT Search, Perplexity, Claude, Алиса / Яндекс Нейро, Google AI Overviews) и чтению автономными агентами по стандарту **[Машиночитаемый маркетинг (MRM v2.0)](https://kurzemnek.ru/method)** Валерия Курземнека.
-
-### Что проверяет `mrm-validator` (шкала 0–100 баллов)
-
-1. **`/llms.txt` и бюджет контекстного окна `< 32 КиБ` (25 баллов)** — статус HTTP 200, `text/plain` или `text/markdown`, размер строго меньше `32 768` байт в UTF-8 (чтобы поисковые и агентские раннеры читали карту сайта целиком без обрезки), наличие заголовка `# H1`, резюме `> цитатой` и канонических Markdown-ссылок.
-2. **`/llms-full.txt` и Markdown-двойники `.md` (15 баллов)** — наличие полного корпуса `/llms-full.txt` (проверяется быстрым `HEAD`-запросом без скачивания мегабайтов) и чистых `.md`-версий страниц или `<link rel="alternate" type="text/markdown">`.
-3. **`/robots.txt` для ИИ-поиска и поисковых роботов (20 баллов)** — директива `Sitemap:` и точный расчёт правил RFC 9309 (`explicit_allow`, `wildcard_allow`, `disallowed`) для 9 ботов: `OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `Claude-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `YandexBot`, `Googlebot`.
-4. **Граф сущностей JSON-LD `@graph`, якоря `@id` и внешние доказательства `sameAs` (25 баллов)** — синтаксическая валидность всех блоков `<script type="application/ld+json">`, связность сущностей (`Organization`, `Person`, `WebSite`, `Article`, `SoftwareApplication`, `ProfilePage`, `BreadcrumbList`) и внешние верифицируемые ссылки `sameAs` ([уровень верификации Proof Layer](https://kurzemnek.ru/proof)).
-5. **Каноническая и индексная гигиена (15 баллов)** — HTTP 200 целевой страницы, непустые `<title>` и `<meta name="description">`, `<link rel="canonical">` на своём домене, ровно один `<h1>` в разметке и отсутствие случайного `noindex` в `<meta name="robots">` или заголовке `X-Robots-Tag`.
-
-### Быстрый запуск
-
-```bash
-# Проверка любого сайта в терминале
-npx mrm-validator https://kurzemnek.ru
-
-# Вывод отчёта в JSON для пайплайнов и ИИ-агентов
-npx mrm-validator https://kurzemnek.ru --json
-
-# Автоматический гейт в CI/CD (код возврата 1 при оценке ниже 85)
-npx mrm-validator https://kurzemnek.ru --min-score 85
-```
-
----
-
-## Canonical References & MRM Ecosystem / Канонические материалы
-
-- **Machine-Readable Marketing Overview (MRM v2.0):** [https://kurzemnek.ru/method](https://kurzemnek.ru/method)
-- **Public MRM Loop Specification v1.0 (MM-01…MM-06):** [https://kurzemnek.ru/method/specification](https://kurzemnek.ru/method/specification)
-- **Third-Party Verification & Proof Layer:** [https://kurzemnek.ru/proof](https://kurzemnek.ru/proof)
-- **Open-Source CRM & 1C → SQLite Bridge for AI Agents:** [https://kurzemnek.ru/tools/bridge](https://kurzemnek.ru/tools/bridge)
-
-## License
-
-MIT © [Valery Kurzemnek](https://kurzemnek.ru)

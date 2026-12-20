@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use MRM-WebBench, mrm-inspect, or the Machine-Readable Marketing (MRM v2.0) web packaging standard, please cite this preprint."
+title: "Beyond llms.txt: Empirical AI-Crawler Telemetry, Agent Extraction Accuracy, and Organic Lift of Machine-Readable Web Packaging"
+authors:
+  - family-names: "Kurzemnek"
+    given-names: "Valeriy"
+    affiliation: "Zerocoder; Machine-Readable Marketing Lab"
+    website: "https://kurzemnek.ru"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: "MIT"
+url: "https://kurzemnek.ru/method"
+repository-code: "https://github.com/kurzemnek/mrm-webbench"
+keywords:
+  - "Machine-Readable Marketing"
+  - "Generative Engine Optimization"
+  - "llms.txt"
+  - "JSON-LD"
+  - "AI Crawlers"
+  - "MRM-WebBench"

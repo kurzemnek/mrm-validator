@@ -1,0 +1,2162 @@
+{
+  "PKT-44d2d932ea": {
+    "scenario_id": "MWB-001",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56509,
+    "est_tokens": 8192
+  },
+  "PKT-50b9ffae52": {
+    "scenario_id": "MWB-001",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 20855,
+    "raw_origin_bytes": 20855,
+    "est_tokens": 5214
+  },
+  "PKT-fba7898626": {
+    "scenario_id": "MWB-001",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 8970,
+    "raw_origin_bytes": 8970,
+    "est_tokens": 2242
+  },
+  "PKT-d9ac9683e8": {
+    "scenario_id": "MWB-001",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2119,
+    "raw_origin_bytes": 2119,
+    "est_tokens": 530
+  },
+  "PKT-6b00f32594": {
+    "scenario_id": "MWB-002",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56332,
+    "est_tokens": 8192
+  },
+  "PKT-f2b5b281cb": {
+    "scenario_id": "MWB-002",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 20678,
+    "raw_origin_bytes": 20678,
+    "est_tokens": 5170
+  },
+  "PKT-5062a6c015": {
+    "scenario_id": "MWB-002",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 9045,
+    "raw_origin_bytes": 9045,
+    "est_tokens": 2261
+  },
+  "PKT-9e386dcaa4": {
+    "scenario_id": "MWB-002",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2073,
+    "raw_origin_bytes": 2073,
+    "est_tokens": 518
+  },
+  "PKT-cc34dfe960": {
+    "scenario_id": "MWB-003",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56899,
+    "est_tokens": 8192
+  },
+  "PKT-6e491fd7e6": {
+    "scenario_id": "MWB-003",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 21242,
+    "raw_origin_bytes": 21242,
+    "est_tokens": 5310
+  },
+  "PKT-9345190f0c": {
+    "scenario_id": "MWB-003",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 9495,
+    "raw_origin_bytes": 9495,
+    "est_tokens": 2374
+  },
+  "PKT-2d649fed2f": {
+    "scenario_id": "MWB-003",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2179,
+    "raw_origin_bytes": 2179,
+    "est_tokens": 545
+  },
+  "PKT-ee97946525": {
+    "scenario_id": "MWB-004",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56675,
+    "est_tokens": 8192
+  },
+  "PKT-c8b77ed6e2": {
+    "scenario_id": "MWB-004",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 21017,
+    "raw_origin_bytes": 21017,
+    "est_tokens": 5254
+  },
+  "PKT-caa366dc59": {
+    "scenario_id": "MWB-004",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 9231,
+    "raw_origin_bytes": 9231,
+    "est_tokens": 2308
+  },
+  "PKT-007bbe03e3": {
+    "scenario_id": "MWB-004",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2147,
+    "raw_origin_bytes": 2147,
+    "est_tokens": 537
+  },
+  "PKT-7cac7fe336": {
+    "scenario_id": "MWB-005",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56511,
+    "est_tokens": 8192
+  },
+  "PKT-18dd4c6d80": {
+    "scenario_id": "MWB-005",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 20856,
+    "raw_origin_bytes": 20856,
+    "est_tokens": 5214
+  },
+  "PKT-ae50da6bf5": {
+    "scenario_id": "MWB-005",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 8970,
+    "raw_origin_bytes": 8970,
+    "est_tokens": 2242
+  },
+  "PKT-f7e00ab6dc": {
+    "scenario_id": "MWB-005",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2121,
+    "raw_origin_bytes": 2121,
+    "est_tokens": 530
+  },
+  "PKT-d820bf5c96": {
+    "scenario_id": "MWB-006",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56333,
+    "est_tokens": 8192
+  },
+  "PKT-998d654a4a": {
+    "scenario_id": "MWB-006",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 20678,
+    "raw_origin_bytes": 20678,
+    "est_tokens": 5170
+  },
+  "PKT-5a8f568dab": {
+    "scenario_id": "MWB-006",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 9045,
+    "raw_origin_bytes": 9045,
+    "est_tokens": 2261
+  },
+  "PKT-c47cc22726": {
+    "scenario_id": "MWB-006",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2073,
+    "raw_origin_bytes": 2073,
+    "est_tokens": 518
+  },
+  "PKT-3cba7f3f78": {
+    "scenario_id": "MWB-007",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56897,
+    "est_tokens": 8192
+  },
+  "PKT-e55fd1eb69": {
+    "scenario_id": "MWB-007",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 21241,
+    "raw_origin_bytes": 21241,
+    "est_tokens": 5310
+  },
+  "PKT-8b5217bd7e": {
+    "scenario_id": "MWB-007",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 9495,
+    "raw_origin_bytes": 9495,
+    "est_tokens": 2374
+  },
+  "PKT-e4e027ca7c": {
+    "scenario_id": "MWB-007",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2177,
+    "raw_origin_bytes": 2177,
+    "est_tokens": 544
+  },
+  "PKT-5f9b9ca8f7": {
+    "scenario_id": "MWB-008",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56674,
+    "est_tokens": 8192
+  },
+  "PKT-1f100ccb2f": {
+    "scenario_id": "MWB-008",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 21017,
+    "raw_origin_bytes": 21017,
+    "est_tokens": 5254
+  },
+  "PKT-a2de4b5d46": {
+    "scenario_id": "MWB-008",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 9231,
+    "raw_origin_bytes": 9231,
+    "est_tokens": 2308
+  },
+  "PKT-47f5460aa7": {
+    "scenario_id": "MWB-008",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2147,
+    "raw_origin_bytes": 2147,
+    "est_tokens": 537
+  },
+  "PKT-5b0509f01b": {
+    "scenario_id": "MWB-009",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33522,
+    "est_tokens": 8192
+  },
+  "PKT-e36ac3be20": {
+    "scenario_id": "MWB-009",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 20856,
+    "raw_origin_bytes": 20856,
+    "est_tokens": 5214
+  },
+  "PKT-acae0e5c4e": {
+    "scenario_id": "MWB-009",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 8970,
+    "raw_origin_bytes": 8970,
+    "est_tokens": 2242
+  },
+  "PKT-98f6d808c4": {
+    "scenario_id": "MWB-009",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2121,
+    "raw_origin_bytes": 2121,
+    "est_tokens": 530
+  },
+  "PKT-23e94eb7f8": {
+    "scenario_id": "MWB-010",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33344,
+    "est_tokens": 8192
+  },
+  "PKT-407dca65c4": {
+    "scenario_id": "MWB-010",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 20678,
+    "raw_origin_bytes": 20678,
+    "est_tokens": 5170
+  },
+  "PKT-c109154b2b": {
+    "scenario_id": "MWB-010",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 9045,
+    "raw_origin_bytes": 9045,
+    "est_tokens": 2261
+  },
+  "PKT-2e6279b032": {
+    "scenario_id": "MWB-010",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C1_DOM_TRUNCATION",
+    "ingested_bytes": 2073,
+    "raw_origin_bytes": 2073,
+    "est_tokens": 518
+  },
+  "PKT-7aae54bf01": {
+    "scenario_id": "MWB-011",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56985,
+    "est_tokens": 8192
+  },
+  "PKT-3198dcd946": {
+    "scenario_id": "MWB-011",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 21248,
+    "raw_origin_bytes": 21248,
+    "est_tokens": 5312
+  },
+  "PKT-92f4555337": {
+    "scenario_id": "MWB-011",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 9481,
+    "raw_origin_bytes": 9481,
+    "est_tokens": 2370
+  },
+  "PKT-a05a30d206": {
+    "scenario_id": "MWB-011",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2183,
+    "raw_origin_bytes": 2183,
+    "est_tokens": 546
+  },
+  "PKT-d7bcb87c1d": {
+    "scenario_id": "MWB-012",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56763,
+    "est_tokens": 8192
+  },
+  "PKT-1789123160": {
+    "scenario_id": "MWB-012",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 21025,
+    "raw_origin_bytes": 21025,
+    "est_tokens": 5256
+  },
+  "PKT-e317be2ad6": {
+    "scenario_id": "MWB-012",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 9221,
+    "raw_origin_bytes": 9221,
+    "est_tokens": 2305
+  },
+  "PKT-97b4dc6823": {
+    "scenario_id": "MWB-012",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2151,
+    "raw_origin_bytes": 2151,
+    "est_tokens": 538
+  },
+  "PKT-633458c82c": {
+    "scenario_id": "MWB-013",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56598,
+    "est_tokens": 8192
+  },
+  "PKT-610e7c1ef0": {
+    "scenario_id": "MWB-013",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 20864,
+    "raw_origin_bytes": 20864,
+    "est_tokens": 5216
+  },
+  "PKT-7397a12ce9": {
+    "scenario_id": "MWB-013",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 8965,
+    "raw_origin_bytes": 8965,
+    "est_tokens": 2241
+  },
+  "PKT-9e3471a232": {
+    "scenario_id": "MWB-013",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2123,
+    "raw_origin_bytes": 2123,
+    "est_tokens": 531
+  },
+  "PKT-3f14a3764f": {
+    "scenario_id": "MWB-014",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56423,
+    "est_tokens": 8192
+  },
+  "PKT-01a54a19f8": {
+    "scenario_id": "MWB-014",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 20689,
+    "raw_origin_bytes": 20689,
+    "est_tokens": 5172
+  },
+  "PKT-458d4afb4a": {
+    "scenario_id": "MWB-014",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 9035,
+    "raw_origin_bytes": 9035,
+    "est_tokens": 2259
+  },
+  "PKT-0a7f32cb5b": {
+    "scenario_id": "MWB-014",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2077,
+    "raw_origin_bytes": 2077,
+    "est_tokens": 519
+  },
+  "PKT-6e1ac36761": {
+    "scenario_id": "MWB-015",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56985,
+    "est_tokens": 8192
+  },
+  "PKT-df744cbc6d": {
+    "scenario_id": "MWB-015",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 21248,
+    "raw_origin_bytes": 21248,
+    "est_tokens": 5312
+  },
+  "PKT-868d36bada": {
+    "scenario_id": "MWB-015",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 9481,
+    "raw_origin_bytes": 9481,
+    "est_tokens": 2370
+  },
+  "PKT-6606cd034f": {
+    "scenario_id": "MWB-015",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2183,
+    "raw_origin_bytes": 2183,
+    "est_tokens": 546
+  },
+  "PKT-635293d27c": {
+    "scenario_id": "MWB-016",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56763,
+    "est_tokens": 8192
+  },
+  "PKT-fb515855aa": {
+    "scenario_id": "MWB-016",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 21025,
+    "raw_origin_bytes": 21025,
+    "est_tokens": 5256
+  },
+  "PKT-39b334244f": {
+    "scenario_id": "MWB-016",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 9221,
+    "raw_origin_bytes": 9221,
+    "est_tokens": 2305
+  },
+  "PKT-a1dfd4e383": {
+    "scenario_id": "MWB-016",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2151,
+    "raw_origin_bytes": 2151,
+    "est_tokens": 538
+  },
+  "PKT-4d06ae0ebd": {
+    "scenario_id": "MWB-017",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56600,
+    "est_tokens": 8192
+  },
+  "PKT-fb45520372": {
+    "scenario_id": "MWB-017",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 20865,
+    "raw_origin_bytes": 20865,
+    "est_tokens": 5216
+  },
+  "PKT-31197839b5": {
+    "scenario_id": "MWB-017",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 8965,
+    "raw_origin_bytes": 8965,
+    "est_tokens": 2241
+  },
+  "PKT-3b573f5f77": {
+    "scenario_id": "MWB-017",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2125,
+    "raw_origin_bytes": 2125,
+    "est_tokens": 531
+  },
+  "PKT-f10dee29e5": {
+    "scenario_id": "MWB-018",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56425,
+    "est_tokens": 8192
+  },
+  "PKT-69bbfe4d73": {
+    "scenario_id": "MWB-018",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 20690,
+    "raw_origin_bytes": 20690,
+    "est_tokens": 5172
+  },
+  "PKT-a65bb4e298": {
+    "scenario_id": "MWB-018",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 9035,
+    "raw_origin_bytes": 9035,
+    "est_tokens": 2259
+  },
+  "PKT-e43958e485": {
+    "scenario_id": "MWB-018",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2077,
+    "raw_origin_bytes": 2077,
+    "est_tokens": 519
+  },
+  "PKT-7aab7fb24e": {
+    "scenario_id": "MWB-019",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56959,
+    "est_tokens": 8192
+  },
+  "PKT-5e8304c987": {
+    "scenario_id": "MWB-019",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 21223,
+    "raw_origin_bytes": 21223,
+    "est_tokens": 5306
+  },
+  "PKT-91465738c7": {
+    "scenario_id": "MWB-019",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 9481,
+    "raw_origin_bytes": 9481,
+    "est_tokens": 2370
+  },
+  "PKT-cbd248f9ae": {
+    "scenario_id": "MWB-019",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2181,
+    "raw_origin_bytes": 2181,
+    "est_tokens": 545
+  },
+  "PKT-1196d8cea3": {
+    "scenario_id": "MWB-020",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56738,
+    "est_tokens": 8192
+  },
+  "PKT-ed3f422991": {
+    "scenario_id": "MWB-020",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 21001,
+    "raw_origin_bytes": 21001,
+    "est_tokens": 5250
+  },
+  "PKT-a7090eb9cd": {
+    "scenario_id": "MWB-020",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 9221,
+    "raw_origin_bytes": 9221,
+    "est_tokens": 2305
+  },
+  "PKT-294870333c": {
+    "scenario_id": "MWB-020",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C2_HYDRATION_STATE",
+    "ingested_bytes": 2151,
+    "raw_origin_bytes": 2151,
+    "est_tokens": 538
+  },
+  "PKT-df80f2de7a": {
+    "scenario_id": "MWB-021",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56548,
+    "est_tokens": 8192
+  },
+  "PKT-b49e0a4d70": {
+    "scenario_id": "MWB-021",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 20813,
+    "raw_origin_bytes": 20813,
+    "est_tokens": 5203
+  },
+  "PKT-551ade612c": {
+    "scenario_id": "MWB-021",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 8992,
+    "raw_origin_bytes": 8992,
+    "est_tokens": 2248
+  },
+  "PKT-cc882ee521": {
+    "scenario_id": "MWB-021",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2149,
+    "raw_origin_bytes": 2149,
+    "est_tokens": 537
+  },
+  "PKT-6d868a5c00": {
+    "scenario_id": "MWB-022",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56370,
+    "est_tokens": 8192
+  },
+  "PKT-55d3b51805": {
+    "scenario_id": "MWB-022",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 20635,
+    "raw_origin_bytes": 20635,
+    "est_tokens": 5159
+  },
+  "PKT-167403dbe1": {
+    "scenario_id": "MWB-022",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 9067,
+    "raw_origin_bytes": 9067,
+    "est_tokens": 2267
+  },
+  "PKT-51195975c6": {
+    "scenario_id": "MWB-022",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2101,
+    "raw_origin_bytes": 2101,
+    "est_tokens": 525
+  },
+  "PKT-01b4a67bfa": {
+    "scenario_id": "MWB-023",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56936,
+    "est_tokens": 8192
+  },
+  "PKT-352c15f37c": {
+    "scenario_id": "MWB-023",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 21199,
+    "raw_origin_bytes": 21199,
+    "est_tokens": 5300
+  },
+  "PKT-2b47c06a7a": {
+    "scenario_id": "MWB-023",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 9517,
+    "raw_origin_bytes": 9517,
+    "est_tokens": 2379
+  },
+  "PKT-86b1f130f1": {
+    "scenario_id": "MWB-023",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2207,
+    "raw_origin_bytes": 2207,
+    "est_tokens": 552
+  },
+  "PKT-0332384f5d": {
+    "scenario_id": "MWB-024",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56712,
+    "est_tokens": 8192
+  },
+  "PKT-3fe249c3f3": {
+    "scenario_id": "MWB-024",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 20974,
+    "raw_origin_bytes": 20974,
+    "est_tokens": 5244
+  },
+  "PKT-8e9d45ef4f": {
+    "scenario_id": "MWB-024",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 9253,
+    "raw_origin_bytes": 9253,
+    "est_tokens": 2313
+  },
+  "PKT-eb31b2fc1f": {
+    "scenario_id": "MWB-024",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2175,
+    "raw_origin_bytes": 2175,
+    "est_tokens": 544
+  },
+  "PKT-73db253b42": {
+    "scenario_id": "MWB-025",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56546,
+    "est_tokens": 8192
+  },
+  "PKT-1fed3dcc32": {
+    "scenario_id": "MWB-025",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 20812,
+    "raw_origin_bytes": 20812,
+    "est_tokens": 5203
+  },
+  "PKT-af63ae99d3": {
+    "scenario_id": "MWB-025",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 8992,
+    "raw_origin_bytes": 8992,
+    "est_tokens": 2248
+  },
+  "PKT-16aa3aa38d": {
+    "scenario_id": "MWB-025",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2147,
+    "raw_origin_bytes": 2147,
+    "est_tokens": 537
+  },
+  "PKT-9930c9798d": {
+    "scenario_id": "MWB-026",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56369,
+    "est_tokens": 8192
+  },
+  "PKT-6b8a06d64d": {
+    "scenario_id": "MWB-026",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 20635,
+    "raw_origin_bytes": 20635,
+    "est_tokens": 5159
+  },
+  "PKT-cfa3b28ce0": {
+    "scenario_id": "MWB-026",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 9067,
+    "raw_origin_bytes": 9067,
+    "est_tokens": 2267
+  },
+  "PKT-a229d6a919": {
+    "scenario_id": "MWB-026",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2101,
+    "raw_origin_bytes": 2101,
+    "est_tokens": 525
+  },
+  "PKT-484bb0d9fc": {
+    "scenario_id": "MWB-027",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56936,
+    "est_tokens": 8192
+  },
+  "PKT-fd3ebe690b": {
+    "scenario_id": "MWB-027",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 21199,
+    "raw_origin_bytes": 21199,
+    "est_tokens": 5300
+  },
+  "PKT-7ebfc83c7c": {
+    "scenario_id": "MWB-027",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 9517,
+    "raw_origin_bytes": 9517,
+    "est_tokens": 2379
+  },
+  "PKT-68a840c3d0": {
+    "scenario_id": "MWB-027",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2207,
+    "raw_origin_bytes": 2207,
+    "est_tokens": 552
+  },
+  "PKT-b339a37bd3": {
+    "scenario_id": "MWB-028",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56712,
+    "est_tokens": 8192
+  },
+  "PKT-3d7ff05e5f": {
+    "scenario_id": "MWB-028",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 20974,
+    "raw_origin_bytes": 20974,
+    "est_tokens": 5244
+  },
+  "PKT-875beff3ac": {
+    "scenario_id": "MWB-028",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 9253,
+    "raw_origin_bytes": 9253,
+    "est_tokens": 2313
+  },
+  "PKT-88962fd8b2": {
+    "scenario_id": "MWB-028",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2175,
+    "raw_origin_bytes": 2175,
+    "est_tokens": 544
+  },
+  "PKT-e66e8e158e": {
+    "scenario_id": "MWB-029",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56548,
+    "est_tokens": 8192
+  },
+  "PKT-4f2ca97a1a": {
+    "scenario_id": "MWB-029",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 20813,
+    "raw_origin_bytes": 20813,
+    "est_tokens": 5203
+  },
+  "PKT-f2d6b0b3d9": {
+    "scenario_id": "MWB-029",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 9099,
+    "raw_origin_bytes": 9099,
+    "est_tokens": 2275
+  },
+  "PKT-3ebd1a9829": {
+    "scenario_id": "MWB-029",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2149,
+    "raw_origin_bytes": 2149,
+    "est_tokens": 537
+  },
+  "PKT-2562076cc9": {
+    "scenario_id": "MWB-030",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56370,
+    "est_tokens": 8192
+  },
+  "PKT-5020ddac40": {
+    "scenario_id": "MWB-030",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 20635,
+    "raw_origin_bytes": 20635,
+    "est_tokens": 5159
+  },
+  "PKT-9b475dbe8b": {
+    "scenario_id": "MWB-030",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 9169,
+    "raw_origin_bytes": 9169,
+    "est_tokens": 2292
+  },
+  "PKT-96d9056616": {
+    "scenario_id": "MWB-030",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C3_LLMSTXT_SHALLOW",
+    "ingested_bytes": 2101,
+    "raw_origin_bytes": 2101,
+    "est_tokens": 525
+  },
+  "PKT-44b3350672": {
+    "scenario_id": "MWB-031",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56931,
+    "est_tokens": 8192
+  },
+  "PKT-6bc290eb21": {
+    "scenario_id": "MWB-031",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 21195,
+    "raw_origin_bytes": 21195,
+    "est_tokens": 5299
+  },
+  "PKT-c17abf494d": {
+    "scenario_id": "MWB-031",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 9478,
+    "raw_origin_bytes": 9478,
+    "est_tokens": 2370
+  },
+  "PKT-cecbbdada1": {
+    "scenario_id": "MWB-031",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2171,
+    "raw_origin_bytes": 2171,
+    "est_tokens": 543
+  },
+  "PKT-2e6fd37635": {
+    "scenario_id": "MWB-032",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56709,
+    "est_tokens": 8192
+  },
+  "PKT-be084c0db8": {
+    "scenario_id": "MWB-032",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 20972,
+    "raw_origin_bytes": 20972,
+    "est_tokens": 5243
+  },
+  "PKT-7e89360e82": {
+    "scenario_id": "MWB-032",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 9218,
+    "raw_origin_bytes": 9218,
+    "est_tokens": 2304
+  },
+  "PKT-96488279dc": {
+    "scenario_id": "MWB-032",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2141,
+    "raw_origin_bytes": 2141,
+    "est_tokens": 535
+  },
+  "PKT-058f4dbef8": {
+    "scenario_id": "MWB-033",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56548,
+    "est_tokens": 8192
+  },
+  "PKT-743acfeee7": {
+    "scenario_id": "MWB-033",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 20813,
+    "raw_origin_bytes": 20813,
+    "est_tokens": 5203
+  },
+  "PKT-e9753da551": {
+    "scenario_id": "MWB-033",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 8962,
+    "raw_origin_bytes": 8962,
+    "est_tokens": 2240
+  },
+  "PKT-342a3a85b7": {
+    "scenario_id": "MWB-033",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2115,
+    "raw_origin_bytes": 2115,
+    "est_tokens": 529
+  },
+  "PKT-1130a0f3e7": {
+    "scenario_id": "MWB-034",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56373,
+    "est_tokens": 8192
+  },
+  "PKT-c0344122d8": {
+    "scenario_id": "MWB-034",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 20638,
+    "raw_origin_bytes": 20638,
+    "est_tokens": 5160
+  },
+  "PKT-e5d1b35c37": {
+    "scenario_id": "MWB-034",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 9032,
+    "raw_origin_bytes": 9032,
+    "est_tokens": 2258
+  },
+  "PKT-d44a1e177d": {
+    "scenario_id": "MWB-034",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2067,
+    "raw_origin_bytes": 2067,
+    "est_tokens": 517
+  },
+  "PKT-ad35399dc9": {
+    "scenario_id": "MWB-035",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56933,
+    "est_tokens": 8192
+  },
+  "PKT-a72c7f6bf7": {
+    "scenario_id": "MWB-035",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 21196,
+    "raw_origin_bytes": 21196,
+    "est_tokens": 5299
+  },
+  "PKT-537a430cac": {
+    "scenario_id": "MWB-035",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 9478,
+    "raw_origin_bytes": 9478,
+    "est_tokens": 2370
+  },
+  "PKT-73f980004c": {
+    "scenario_id": "MWB-035",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2173,
+    "raw_origin_bytes": 2173,
+    "est_tokens": 543
+  },
+  "PKT-11ee39c148": {
+    "scenario_id": "MWB-036",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56711,
+    "est_tokens": 8192
+  },
+  "PKT-8415c0c80a": {
+    "scenario_id": "MWB-036",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 20973,
+    "raw_origin_bytes": 20973,
+    "est_tokens": 5243
+  },
+  "PKT-df2ceffa31": {
+    "scenario_id": "MWB-036",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 9218,
+    "raw_origin_bytes": 9218,
+    "est_tokens": 2304
+  },
+  "PKT-f83b83bc0e": {
+    "scenario_id": "MWB-036",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2141,
+    "raw_origin_bytes": 2141,
+    "est_tokens": 535
+  },
+  "PKT-91523fbf7b": {
+    "scenario_id": "MWB-037",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56546,
+    "est_tokens": 8192
+  },
+  "PKT-4ad3fc3c35": {
+    "scenario_id": "MWB-037",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 20812,
+    "raw_origin_bytes": 20812,
+    "est_tokens": 5203
+  },
+  "PKT-48ef14b91d": {
+    "scenario_id": "MWB-037",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 8962,
+    "raw_origin_bytes": 8962,
+    "est_tokens": 2240
+  },
+  "PKT-8d156e022d": {
+    "scenario_id": "MWB-037",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2113,
+    "raw_origin_bytes": 2113,
+    "est_tokens": 528
+  },
+  "PKT-40ab1ab699": {
+    "scenario_id": "MWB-038",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56512,
+    "est_tokens": 8192
+  },
+  "PKT-54a69408f5": {
+    "scenario_id": "MWB-038",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 20778,
+    "raw_origin_bytes": 20778,
+    "est_tokens": 5194
+  },
+  "PKT-f7bf34f5ea": {
+    "scenario_id": "MWB-038",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 9032,
+    "raw_origin_bytes": 9032,
+    "est_tokens": 2258
+  },
+  "PKT-1206fa0c94": {
+    "scenario_id": "MWB-038",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2067,
+    "raw_origin_bytes": 2067,
+    "est_tokens": 517
+  },
+  "PKT-d27ebabb25": {
+    "scenario_id": "MWB-039",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 57091,
+    "est_tokens": 8192
+  },
+  "PKT-716b314020": {
+    "scenario_id": "MWB-039",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 21354,
+    "raw_origin_bytes": 21354,
+    "est_tokens": 5338
+  },
+  "PKT-7842319a02": {
+    "scenario_id": "MWB-039",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 9478,
+    "raw_origin_bytes": 9478,
+    "est_tokens": 2370
+  },
+  "PKT-a20525044b": {
+    "scenario_id": "MWB-039",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2173,
+    "raw_origin_bytes": 2173,
+    "est_tokens": 543
+  },
+  "PKT-6f09c1fe68": {
+    "scenario_id": "MWB-040",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56863,
+    "est_tokens": 8192
+  },
+  "PKT-1cdf26169b": {
+    "scenario_id": "MWB-040",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 21125,
+    "raw_origin_bytes": 21125,
+    "est_tokens": 5281
+  },
+  "PKT-05be8d5477": {
+    "scenario_id": "MWB-040",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 9218,
+    "raw_origin_bytes": 9218,
+    "est_tokens": 2304
+  },
+  "PKT-a5cc273c04": {
+    "scenario_id": "MWB-040",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C4_ENTITY_HOMONYM",
+    "ingested_bytes": 2141,
+    "raw_origin_bytes": 2141,
+    "est_tokens": 535
+  },
+  "PKT-7c89890a0c": {
+    "scenario_id": "MWB-041",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56484,
+    "est_tokens": 8192
+  },
+  "PKT-c1962e5ca0": {
+    "scenario_id": "MWB-041",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 20749,
+    "raw_origin_bytes": 20749,
+    "est_tokens": 5187
+  },
+  "PKT-c02cd6ce6a": {
+    "scenario_id": "MWB-041",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 8965,
+    "raw_origin_bytes": 8965,
+    "est_tokens": 2241
+  },
+  "PKT-218c5f119d": {
+    "scenario_id": "MWB-041",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2281,
+    "raw_origin_bytes": 2281,
+    "est_tokens": 570
+  },
+  "PKT-30891d18dc": {
+    "scenario_id": "MWB-042",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56306,
+    "est_tokens": 8192
+  },
+  "PKT-719257f84c": {
+    "scenario_id": "MWB-042",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 20571,
+    "raw_origin_bytes": 20571,
+    "est_tokens": 5143
+  },
+  "PKT-a2096c72c0": {
+    "scenario_id": "MWB-042",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 9035,
+    "raw_origin_bytes": 9035,
+    "est_tokens": 2259
+  },
+  "PKT-90a95b217b": {
+    "scenario_id": "MWB-042",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2227,
+    "raw_origin_bytes": 2227,
+    "est_tokens": 557
+  },
+  "PKT-70bde7fe3a": {
+    "scenario_id": "MWB-043",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56868,
+    "est_tokens": 8192
+  },
+  "PKT-9a8474bb79": {
+    "scenario_id": "MWB-043",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 21132,
+    "raw_origin_bytes": 21132,
+    "est_tokens": 5283
+  },
+  "PKT-c310612778": {
+    "scenario_id": "MWB-043",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 9481,
+    "raw_origin_bytes": 9481,
+    "est_tokens": 2370
+  },
+  "PKT-7cdd5fece6": {
+    "scenario_id": "MWB-043",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2339,
+    "raw_origin_bytes": 2339,
+    "est_tokens": 585
+  },
+  "PKT-022b2ef66f": {
+    "scenario_id": "MWB-044",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56643,
+    "est_tokens": 8192
+  },
+  "PKT-52c8082fba": {
+    "scenario_id": "MWB-044",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 20906,
+    "raw_origin_bytes": 20906,
+    "est_tokens": 5226
+  },
+  "PKT-1bc11bfbdf": {
+    "scenario_id": "MWB-044",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 9221,
+    "raw_origin_bytes": 9221,
+    "est_tokens": 2305
+  },
+  "PKT-40b5d9b860": {
+    "scenario_id": "MWB-044",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2301,
+    "raw_origin_bytes": 2301,
+    "est_tokens": 575
+  },
+  "PKT-2bb90ef632": {
+    "scenario_id": "MWB-045",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56483,
+    "est_tokens": 8192
+  },
+  "PKT-260bd25fcf": {
+    "scenario_id": "MWB-045",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 20748,
+    "raw_origin_bytes": 20748,
+    "est_tokens": 5187
+  },
+  "PKT-e0451d6a41": {
+    "scenario_id": "MWB-045",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 8965,
+    "raw_origin_bytes": 8965,
+    "est_tokens": 2241
+  },
+  "PKT-7b5ae7b76c": {
+    "scenario_id": "MWB-045",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2279,
+    "raw_origin_bytes": 2279,
+    "est_tokens": 570
+  },
+  "PKT-2bf8ff36d7": {
+    "scenario_id": "MWB-046",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56306,
+    "est_tokens": 8192
+  },
+  "PKT-fde71bcbdf": {
+    "scenario_id": "MWB-046",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 20571,
+    "raw_origin_bytes": 20571,
+    "est_tokens": 5143
+  },
+  "PKT-dd02a76729": {
+    "scenario_id": "MWB-046",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 9035,
+    "raw_origin_bytes": 9035,
+    "est_tokens": 2259
+  },
+  "PKT-dc64e5aa26": {
+    "scenario_id": "MWB-046",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2227,
+    "raw_origin_bytes": 2227,
+    "est_tokens": 557
+  },
+  "PKT-f1c1dd6a9c": {
+    "scenario_id": "MWB-047",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56870,
+    "est_tokens": 8192
+  },
+  "PKT-1fe4161ee5": {
+    "scenario_id": "MWB-047",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 21133,
+    "raw_origin_bytes": 21133,
+    "est_tokens": 5283
+  },
+  "PKT-7730628f4e": {
+    "scenario_id": "MWB-047",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 9481,
+    "raw_origin_bytes": 9481,
+    "est_tokens": 2370
+  },
+  "PKT-fa7ae9c99c": {
+    "scenario_id": "MWB-047",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2341,
+    "raw_origin_bytes": 2341,
+    "est_tokens": 585
+  },
+  "PKT-fd76f952bf": {
+    "scenario_id": "MWB-048",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56645,
+    "est_tokens": 8192
+  },
+  "PKT-3dc463066e": {
+    "scenario_id": "MWB-048",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 20907,
+    "raw_origin_bytes": 20907,
+    "est_tokens": 5227
+  },
+  "PKT-58e5421434": {
+    "scenario_id": "MWB-048",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 9221,
+    "raw_origin_bytes": 9221,
+    "est_tokens": 2305
+  },
+  "PKT-012c85ba95": {
+    "scenario_id": "MWB-048",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2303,
+    "raw_origin_bytes": 2303,
+    "est_tokens": 576
+  },
+  "PKT-7aa672149b": {
+    "scenario_id": "MWB-049",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56553,
+    "est_tokens": 8192
+  },
+  "PKT-006cc71f4e": {
+    "scenario_id": "MWB-049",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 20819,
+    "raw_origin_bytes": 20819,
+    "est_tokens": 5205
+  },
+  "PKT-a0dc185bb8": {
+    "scenario_id": "MWB-049",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 8965,
+    "raw_origin_bytes": 8965,
+    "est_tokens": 2241
+  },
+  "PKT-90c58fec66": {
+    "scenario_id": "MWB-049",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2279,
+    "raw_origin_bytes": 2279,
+    "est_tokens": 570
+  },
+  "PKT-66ce34bed0": {
+    "scenario_id": "MWB-050",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 56372,
+    "est_tokens": 8192
+  },
+  "PKT-b1a44cb6af": {
+    "scenario_id": "MWB-050",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 20638,
+    "raw_origin_bytes": 20638,
+    "est_tokens": 5160
+  },
+  "PKT-a0e5c9e48a": {
+    "scenario_id": "MWB-050",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 9035,
+    "raw_origin_bytes": 9035,
+    "est_tokens": 2259
+  },
+  "PKT-f131da41bc": {
+    "scenario_id": "MWB-050",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C5_PROOF_SCOPE",
+    "ingested_bytes": 2225,
+    "raw_origin_bytes": 2225,
+    "est_tokens": 556
+  },
+  "PKT-4b790df709": {
+    "scenario_id": "MWB-051",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33840,
+    "est_tokens": 8192
+  },
+  "PKT-7af4f04472": {
+    "scenario_id": "MWB-051",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 21146,
+    "raw_origin_bytes": 21146,
+    "est_tokens": 5286
+  },
+  "PKT-99a2e886be": {
+    "scenario_id": "MWB-051",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9582,
+    "raw_origin_bytes": 9582,
+    "est_tokens": 2396
+  },
+  "PKT-90bc7ed459": {
+    "scenario_id": "MWB-051",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2137,
+    "raw_origin_bytes": 2137,
+    "est_tokens": 534
+  },
+  "PKT-858c0a4698": {
+    "scenario_id": "MWB-052",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33615,
+    "est_tokens": 8192
+  },
+  "PKT-bf9cd481fd": {
+    "scenario_id": "MWB-052",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 20921,
+    "raw_origin_bytes": 20921,
+    "est_tokens": 5230
+  },
+  "PKT-03be1107f6": {
+    "scenario_id": "MWB-052",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9323,
+    "raw_origin_bytes": 9323,
+    "est_tokens": 2331
+  },
+  "PKT-b79da3b4bf": {
+    "scenario_id": "MWB-052",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2105,
+    "raw_origin_bytes": 2105,
+    "est_tokens": 526
+  },
+  "PKT-5f09d622de": {
+    "scenario_id": "MWB-053",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33454,
+    "est_tokens": 8192
+  },
+  "PKT-838488ce5d": {
+    "scenario_id": "MWB-053",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 20760,
+    "raw_origin_bytes": 20760,
+    "est_tokens": 5190
+  },
+  "PKT-f091e05c02": {
+    "scenario_id": "MWB-053",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9064,
+    "raw_origin_bytes": 9064,
+    "est_tokens": 2266
+  },
+  "PKT-fddb4a39fa": {
+    "scenario_id": "MWB-053",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2079,
+    "raw_origin_bytes": 2079,
+    "est_tokens": 520
+  },
+  "PKT-cf5774b61e": {
+    "scenario_id": "MWB-054",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33276,
+    "est_tokens": 8192
+  },
+  "PKT-896dd1ad44": {
+    "scenario_id": "MWB-054",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 20582,
+    "raw_origin_bytes": 20582,
+    "est_tokens": 5146
+  },
+  "PKT-58e51579b9": {
+    "scenario_id": "MWB-054",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9134,
+    "raw_origin_bytes": 9134,
+    "est_tokens": 2284
+  },
+  "PKT-53d47680e1": {
+    "scenario_id": "MWB-054",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2031,
+    "raw_origin_bytes": 2031,
+    "est_tokens": 508
+  },
+  "PKT-a91c5ce291": {
+    "scenario_id": "MWB-055",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33839,
+    "est_tokens": 8192
+  },
+  "PKT-686cd4b5a0": {
+    "scenario_id": "MWB-055",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 21145,
+    "raw_origin_bytes": 21145,
+    "est_tokens": 5286
+  },
+  "PKT-83fcde5415": {
+    "scenario_id": "MWB-055",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9581,
+    "raw_origin_bytes": 9581,
+    "est_tokens": 2395
+  },
+  "PKT-a64d1fc691": {
+    "scenario_id": "MWB-055",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2135,
+    "raw_origin_bytes": 2135,
+    "est_tokens": 534
+  },
+  "PKT-747c7d9983": {
+    "scenario_id": "MWB-056",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33615,
+    "est_tokens": 8192
+  },
+  "PKT-2968650eb6": {
+    "scenario_id": "MWB-056",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 20921,
+    "raw_origin_bytes": 20921,
+    "est_tokens": 5230
+  },
+  "PKT-09773be42d": {
+    "scenario_id": "MWB-056",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9323,
+    "raw_origin_bytes": 9323,
+    "est_tokens": 2331
+  },
+  "PKT-8baa9faeb9": {
+    "scenario_id": "MWB-056",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2105,
+    "raw_origin_bytes": 2105,
+    "est_tokens": 526
+  },
+  "PKT-85406098eb": {
+    "scenario_id": "MWB-057",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33454,
+    "est_tokens": 8192
+  },
+  "PKT-7e6206fa69": {
+    "scenario_id": "MWB-057",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "EdTech",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 20760,
+    "raw_origin_bytes": 20760,
+    "est_tokens": 5190
+  },
+  "PKT-c22ec8f509": {
+    "scenario_id": "MWB-057",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "EdTech",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9064,
+    "raw_origin_bytes": 9064,
+    "est_tokens": 2266
+  },
+  "PKT-633e60b9d5": {
+    "scenario_id": "MWB-057",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "EdTech",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2079,
+    "raw_origin_bytes": 2079,
+    "est_tokens": 520
+  },
+  "PKT-e9f18d1944": {
+    "scenario_id": "MWB-058",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33276,
+    "est_tokens": 8192
+  },
+  "PKT-ef1ab7f4e0": {
+    "scenario_id": "MWB-058",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 20582,
+    "raw_origin_bytes": 20582,
+    "est_tokens": 5146
+  },
+  "PKT-6007dd8238": {
+    "scenario_id": "MWB-058",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9134,
+    "raw_origin_bytes": 9134,
+    "est_tokens": 2284
+  },
+  "PKT-601659cc29": {
+    "scenario_id": "MWB-058",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "B2B_SaaS",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2031,
+    "raw_origin_bytes": 2031,
+    "est_tokens": 508
+  },
+  "PKT-cbabbd1e1f": {
+    "scenario_id": "MWB-059",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33840,
+    "est_tokens": 8192
+  },
+  "PKT-501febbac9": {
+    "scenario_id": "MWB-059",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 21146,
+    "raw_origin_bytes": 21146,
+    "est_tokens": 5286
+  },
+  "PKT-589a734fc0": {
+    "scenario_id": "MWB-059",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9582,
+    "raw_origin_bytes": 9582,
+    "est_tokens": 2396
+  },
+  "PKT-319f327691": {
+    "scenario_id": "MWB-059",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "ECommerce_Retail",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2137,
+    "raw_origin_bytes": 2137,
+    "est_tokens": 534
+  },
+  "PKT-7392f4e776": {
+    "scenario_id": "MWB-060",
+    "condition": "W0_Commercial_Bloated_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 32768,
+    "raw_origin_bytes": 33615,
+    "est_tokens": 8192
+  },
+  "PKT-6b0df36070": {
+    "scenario_id": "MWB-060",
+    "condition": "W1_Clean_SSR_HTML",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 20921,
+    "raw_origin_bytes": 20921,
+    "est_tokens": 5230
+  },
+  "PKT-bec8d51d86": {
+    "scenario_id": "MWB-060",
+    "condition": "W2_LLMsTxt_Only",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 9323,
+    "raw_origin_bytes": 9323,
+    "est_tokens": 2331
+  },
+  "PKT-2acb8cbe98": {
+    "scenario_id": "MWB-060",
+    "condition": "W3_MRM_v2_Dual_Surface",
+    "vertical": "FinTech_Regulated",
+    "challenge_class": "C6_CLEAN_CONTROL",
+    "ingested_bytes": 2105,
+    "raw_origin_bytes": 2105,
+    "est_tokens": 526
+  }
+}

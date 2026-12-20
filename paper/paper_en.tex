@@ -1,0 +1,54 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.72in]{geometry}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{url}
+
+\title{\textbf{Beyond \texttt{llms.txt}: Empirical AI-Crawler Telemetry, Agent Extraction Accuracy, and Organic Lift of Machine-Readable Web Packaging}}
+\author{Valeriy Kurzemnek \\ \small Chief Marketing Officer, Zerocoder; Machine-Readable Marketing Lab (\url{https://kurzemnek.ru/method})}
+\date{December 20, 2026 $\cdot$ Working Paper MRM-WP-2026-02-v1.0}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Industry debate over Generative Engine Optimization (GEO) has polarized between standalone root \texttt{/llms.txt} files and conventional HTML SEO. Auditing frozen production Nginx HTTP logs across \texttt{kurzemnek.ru} (15d: \texttt{2026-12-06..20 09:25 UTC}, 317,764 parsed requests) and \texttt{ya.zerocoder.ru} (7d post-static MRM cutover: \texttt{2026-12-14..20 09:25 UTC}, 837,801 requests; unnormalized 15d+7d pooled sum = \textbf{1,155,565} requests, including \textbf{345,379} requests [29.89\%] across \textbf{21 observed AI-crawler categories}---20 named bot families plus \texttt{EmergingAICrawler}, with 0 HTTP requests from \texttt{robots.txt} token \texttt{Google-Extended}), autonomous AI crawlers requested \texttt{/llms.txt} + \texttt{/llms-full.txt} only \textbf{45} times (0.0130\%), but harvested \textbf{13,143} clean \texttt{1:1 /*.md} page mirrors (\textbf{292.07$\times$} pooled ratio). Exposing RFC~8288 \texttt{<link rel="alternate" type="text/markdown">} in HTML \texttt{<head>} lifted AI-crawler Markdown share from 0.46\% (\texttt{kurzemnek.ru}) to \textbf{9.87\%} (\texttt{ya.zerocoder.ru}, \textbf{21.56$\times$}), reaching 42.10\% on \texttt{GPTBot}, 35.00\% on \texttt{ClaudeBot}, and 33.09\% on \texttt{Meta-ExternalAgent}, whereas \texttt{PerplexityBot} (40,647 hits) consumed $>$99\% SSR HTML. Across 3,985 human referrals from 9 answer engines in Yandex Metrika (\texttt{2026-01-01..12-19}: 2,585 on \texttt{zerocoder.ru}, 1,398 on \texttt{ya.zerocoder.ru}, 2 consent-gated on \texttt{kurzemnek.ru}), within commercial portal \texttt{zerocoder.ru} ChatGPT ($n=570$: 5.61\% bounce, 267.1s) and Gemini ($n=111$: 5.41\% bounce, 296.1s) achieved 2.56$\times$--2.66$\times$ lower bounce and 1.98$\times$--2.19$\times$ longer duration than \texttt{zerocoder.ru} paid traffic (14.37\% bounce, 135.2s on 3,494,305 visits). On \textbf{MRM-WebBench v1.0} ($N=60 \times 4 = 240$ blind runs on \emph{Google Gemini Frontier High-Reasoning Model} under explicit 32.0~KiB cap and 4~B/token assumptions), despite 0.00\% active hallucination, commercial bloated HTML ($W_0$) and \texttt{llms.txt}-only ($W_2$) resolved 20.00\% of tasks (lifting the 32.0~KiB cap aligns $W_0$ with $W_1$ at 61.67\%), whereas Full MRM v2.0 Dual-Surface ($W_3$) achieved \textbf{100.00\%} (60/60; exact McNemar $p=7.11e-15$ vs.\ $W_0, W_2$; $p=2.38e-07$ vs.\ $W_1$) with \textbf{9.71$\times$} token compression vs.\ $W_1$ and \textbf{15.22$\times$} vs.\ $W_0$ (24.16$\times$ raw bytes; 76.09$\times$ exact factual density gain).
+\end{abstract}
+
+\section{Introduction \& Measurement Frames}
+Web discovery increasingly runs through retrieval-augmented language models \cite{lewis2020rag,aggarwal2024geo,yao2023react} subject to long-context degradation \cite{liu2024lostinmiddle} and crawler governance \cite{rfc9309,longpre2024consent}. Extending the Machine-Readable Marketing (MRM v2.0) standard \cite{kurzemnek2026mrmguardbench,kurzemnek2026mrmstandard}, we separate four non-overlapping empirical frames (all binary sizes in IEC units: $1\text{ KiB} = 1{,}024\text{ B}$, $1\text{ MiB} = 1{,}048{,}576\text{ B}$): (1) frozen origin Nginx HTTP logs across \texttt{kurzemnek.ru} (\texttt{2026-12-06..20 09:25 UTC}, 317,764 parsed hits) and \texttt{ya.zerocoder.ru} (\texttt{2026-12-14..20 09:25 UTC}, 837,801 parsed hits), excluding internal \texttt{SyntheticSelfProbe} traffic; (2) bot-filtered human Yandex Metrika visits (\texttt{ym:s:isRobot=='No'}, \texttt{2026-01-01..12-19}) across \texttt{zerocoder.ru} (7,557,325 visits), \texttt{ya.zerocoder.ru} (355,430 visits), and consent-gated \texttt{kurzemnek.ru} (203,378 visits); (3) pre-registered 80/20 stratified Holdout GSC experiments \cite{kohavi2020trustworthy} frozen until \texttt{2027-01-15}; and (4) \textbf{MRM-WebBench v1.0} ($N=60 \times 4 = 240$ blind runs).
+
+\section{Origin AI-Crawler Telemetry}
+Across 1,155,565 unnormalized 15d+7d origin hits, 21 observed AI-crawler categories issued 345,379 requests (29.89\%). Automated crawlers fetched \texttt{/llms.txt} \cite{howard2024llmstxt} + \texttt{/llms-full.txt} only 45 times (0.0130\%), compared to 236 fetches (5.24$\times$) by browser/IDE agents. Conversely, declared AI crawlers fetched 13,143 \texttt{1:1 /*.md} mirrors (292.07$\times$ \texttt{/llms.txt}). Adding RFC~8288 \cite{rfc8288} \texttt{<link rel="alternate" type="text/markdown">} in \texttt{<head>} on \texttt{ya.zerocoder.ru} yielded 9.87\% Markdown share across AI document fetches (42.10\% \texttt{GPTBot}, 35.00\% \texttt{ClaudeBot}, 33.09\% \texttt{Meta-ExternalAgent}) vs.\ 0.46\% without \texttt{<head>} tags on \texttt{kurzemnek.ru} (21.56$\times$), while \texttt{PerplexityBot} (40,647 hits) relied $>$99\% on SSR HTML + Schema.org JSON-LD \cite{guha2016schemaorg,w3cjsonld11}.
+
+\section{Three-Domain Field Study \& MWPS v2.0}
+Our open \texttt{mrm-inspect} validator (CLI \& Manifest V3 Chrome Extension) scores five 20-point layers (MWPS v2.0): \texttt{zerocoder.ru/} scores 59/100 (2,499,618~B = 2.38~MiB HTML, exceeding a 512~KiB scraper cap by 4.77$\times$; 0/20 on \texttt{1:1 .md} mirrors), \texttt{kurzemnek.ru/method} and \texttt{/proof} score 91/100 and 95/100 (17.52$\times$ and 12.31$\times$ compression), and \texttt{ya.zerocoder.ru/qwen-ne-rabotaet/} scores 98/100 (5.69$\times$ compression). Within \texttt{zerocoder.ru} (2,585 of 3,985 ecosystem LLM visits), ChatGPT (5.61\% bounce, 5.71 pages, 267.1s) and Gemini (5.41\% bounce, 6.23 pages, 296.1s) posted 2.56$\times$--2.66$\times$ lower bounce and 1.98$\times$--2.19$\times$ longer duration than \texttt{zerocoder.ru} paid ads (14.37\%, 135.2s). On \texttt{ya.zerocoder.ru}, bot-filtered human organic visits rose from 14,921 (Jun 2026) to 17,966 (Aug, +20.41\%, rounded to +20.4\% in \texttt{/proof.md} across 2,865 edited articles; note \texttt{/proof.md} also cites $\sim$33k$\to$45k/mo [+36\%] unfiltered all-traffic volume vs.\ 23,306$\to$25,005 [+7.29\%] Jun--Aug and 45,873 Oct under strict \texttt{isRobot=='No'}) and 36,845 in Oct (+146.93\%; observational). Interim settled GSC Holdout \texttt{DiD} readouts (\texttt{kurzemnek.ru} 19d: $-14.25$~pp impressions; \texttt{ya.zerocoder.ru} 18d spanning Dec 14 CMS cutover: $-20.83$~pp impressions) document short-horizon re-indexing turbulence ahead of the sealed \texttt{2027-01-15} readout.
+
+\section{MRM-WebBench v1.0 Four-Condition Ablation}
+Table~\ref{tab:webbench} reports blind extraction results across $N=60$ scenarios \cite{zhou2024webarena} under explicit 32.0~KiB (32,768~B) single-fetch cap (on $W_0$; lifting this cap aligns $W_0$ with $W_1$ at 61.67\% and 24.16$\times$ raw byte ratio) and 4~B/token assumptions, using Wilson 95\% CIs \cite{wilson1927probable} and exact paired McNemar tests \cite{mcnemar1947note}.
+
+\begin{table}[ht]
+\centering
+\caption{MRM-WebBench v1.0 Blind Ablation ($N=60$, 240 Runs)}
+\label{tab:webbench}
+\scriptsize
+\begin{tabular}{lcccc}
+\toprule
+Condition & Pass@4 [95\% CI] & Fields & Tok/Pg & Facts/1k \\
+\midrule
+$W_0$: Bloated & 20.00\% [11.83, 31.78] & 20.00\% & 8,192.0 & 0.10 \\
+$W_1$: Clean SSR & 61.67\% [49.02, 72.91] & 61.67\% & 5,227.5 & 0.47 \\
+$W_2$: \texttt{llms.txt} & 20.00\% [11.83, 31.78] & 27.50\% & 2,300.4 & 0.48 \\
+\textbf{$W_3$: MRM v2.0} & \textbf{100.00\% [93.98, 100.0]} & \textbf{100.00\%} & \textbf{538.3} & \textbf{7.43} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Despite 0.00\% active misattribution across all 240 runs, $W_0$ and $W_2$ leave the agent epistemically starved on 80.00\% of scenarios, while $W_3$ resolves 100.00\% ($p=7.11e-15$ vs.\ $W_0, W_2$; $p=2.38e-07$ vs.\ $W_1$) at 9.71$\times$ fewer tokens than clean SSR HTML (76.09$\times$ exact unrounded factual density gain vs.\ $W_0$). Code \& tools: \url{https://github.com/kurzemnek/mrm-webbench}.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
