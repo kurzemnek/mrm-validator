@@ -393,7 +393,7 @@ def build_en_html(fig1: str, fig2: str, fig3: str, fig4: str) -> str:
 </head>
 <body>
 <div class="preprint-banner">
-  <span>MRM Working Paper Series · MRM-WP-2026-02-v1.0 (Companion to DOI: 10.5281/zenodo.25429504)</span>
+  <span>MRM Working Paper Series · MRM-WP-2026-02-v1.0 · CERN Zenodo DOI: 10.5281/zenodo.25447820 (Concept: 10.5281/zenodo.25442911)</span>
   <span>December 20, 2026 · Open Benchmark, CLI &amp; Chrome Inspector (MIT)</span>
 </div>
 
@@ -624,7 +624,7 @@ def build_ru_html(fig1: str, fig2: str, fig3: str, fig4: str) -> str:
 </head>
 <body>
 <div class="preprint-banner">
-  <span>Серия рабочих препринтов MRM · MRM-WP-2026-02-v1.0 (продолжение DOI: 10.5281/zenodo.25429504)</span>
+  <span>Серия препринтов MRM · MRM-WP-2026-02-v1.0 · CERN Zenodo DOI: 10.5281/zenodo.25447820 (Concept: 10.5281/zenodo.25442911)</span>
   <span>20 декабря 2026 · Открытый бенчмарк, CLI и Chrome-инспектор (MIT)</span>
 </div>
 
@@ -820,7 +820,7 @@ def build_latex_en() -> str:
 
 \title{{\textbf{{Beyond \texttt{{llms.txt}}: Empirical AI-Crawler Telemetry, Agent Extraction Accuracy, and Organic Lift of Machine-Readable Web Packaging}}}}
 \author{{Valeriy Kurzemnek \\ \small Chief Marketing Officer, Zerocoder; Machine-Readable Marketing Lab (\url{{https://kurzemnek.ru/method}})}}
-\date{{December 20, 2026 $\cdot$ Working Paper MRM-WP-2026-02-v1.0}}
+\date{{December 20, 2026 $\cdot$ Working Paper MRM-WP-2026-02-v1.0 $\cdot$ CERN Zenodo DOI: \href{{https://doi.org/10.5281/zenodo.25447820}}{{10.5281/zenodo.25447820}} (Concept: \href{{https://doi.org/10.5281/zenodo.25442911}}{{10.5281/zenodo.25442911}})}}
 
 \begin{{document}}
 \maketitle
@@ -872,9 +872,9 @@ def build_readme_and_llms() -> tuple[str, str, str]:
 
     readme = f"""# MRM-WebBench v1.0 & `mrm-inspect` (CLI + Chrome Web Store Inspector)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![MRM Standard](https://img.shields.io/badge/Standard-MRM%20v2.0-0284c7)](https://kurzemnek.ru/method)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25442911.svg)](https://doi.org/10.5281/zenodo.25442911) [![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25447820.svg)](https://doi.org/10.5281/zenodo.25447820) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![MRM Standard](https://img.shields.io/badge/Standard-MRM%20v2.0-0284c7)](https://kurzemnek.ru/method)
 
-> **Paper II in the Machine-Readable Marketing (MRM v2.0) Working Paper Series** *(Companion to Paper I `MRM-GuardBench v1.2`, CERN Zenodo Concept DOI: [`10.5281/zenodo.25429504`](https://doi.org/10.5281/zenodo.25429504))*  
+> **Paper II in the Machine-Readable Marketing (MRM v2.0) Working Paper Series** — CERN Zenodo Preprint DOI: [`10.5281/zenodo.25447820`](https://doi.org/10.5281/zenodo.25447820) (Permanent Concept DOI: [`10.5281/zenodo.25442911`](https://doi.org/10.5281/zenodo.25442911); Companion to Paper I `MRM-GuardBench v1.2`, DOI: [`10.5281/zenodo.25429504`](https://doi.org/10.5281/zenodo.25429504))  
 > **Canonical Specification & Proof Hub:** [https://kurzemnek.ru/method](https://kurzemnek.ru/method) · [https://kurzemnek.ru/method.en.md](https://kurzemnek.ru/method.en.md) · [https://kurzemnek.ru/proof](https://kurzemnek.ru/proof)  
 > **Preprints (PDF):** [`paper/MRM_WebBench_Preprint_EN_v1.pdf`](paper/MRM_WebBench_Preprint_EN_v1.pdf) (English) · [`paper/MRM_WebBench_Paper_RU_v1.pdf`](paper/MRM_WebBench_Paper_RU_v1.pdf) (Russian) · [`llms-full.txt`](llms-full.txt)  
 > **Author:** Valeriy Kurzemnek · **License:** MIT
@@ -917,12 +917,30 @@ python3 benchmark/evaluate_benchmark.py
 python3 benchmark/verify_independent_sqlite.py
 python3 -m unittest discover -s tests -v
 ```
+
+---
+
+## Citation (BibTeX)
+
+```bibtex
+@techreport{{kurzemnek2026mrmwebbench,
+  author      = {{Kurzemnek, Valeriy}},
+  title       = {{Beyond llms.txt: Empirical AI-Crawler Telemetry, Agent Extraction Accuracy, and Organic Lift of Machine-Readable Web Packaging (MRM-WebBench v1.0)}},
+  institution = {{Machine-Readable Marketing Lab; Zerocoder}},
+  number      = {{MRM-WP-2026-02-v1.0}},
+  year        = {{2026}},
+  month       = {{dec}},
+  doi         = {{10.5281/zenodo.25447820}},
+  note        = {{CERN Zenodo Preprint (Permanent Concept DOI: 10.5281/zenodo.25442911)}},
+  url         = {{https://doi.org/10.5281/zenodo.25442911}}
+}}
+```
 """
 
     llms_digest = f"""# MRM-WebBench v1.0 — Machine-Readable Research Digest (/llms-full.txt)
 > Title: Beyond llms.txt: Empirical AI-Crawler Telemetry, Agent Extraction Accuracy, and Organic Lift of Machine-Readable Web Packaging
 > Author: Valeriy Kurzemnek (https://kurzemnek.ru/method)
-> Series: Machine-Readable Marketing (MRM v2.0) Working Paper MRM-WP-2026-02-v1.0 (Companion to DOI 10.5281/zenodo.25429504)
+> Series: Machine-Readable Marketing (MRM v2.0) Working Paper MRM-WP-2026-02-v1.0 · CERN Zenodo DOI: 10.5281/zenodo.25447820 (Permanent Concept DOI: 10.5281/zenodo.25442911; Companion to Paper I DOI 10.5281/zenodo.25429504)
 > Repository: https://github.com/kurzemnek/mrm-webbench
 > License: MIT
 
@@ -949,7 +967,7 @@ python3 -m unittest discover -s tests -v
 
     manifesto = f"""# За пределами `llms.txt`: что реально читает 21 категория ИИ-ботов на `1 155 565` запросах двух серверов и почему без упаковки MRM v2.0 агенты вычёркивают сайт из закупки
 
-> Практическая выжимка второго исследования серии **Машиночитаемый маркетинг (MRM v2.0)** — **MRM-WebBench v1.0** ([kurzemnek.ru/method](https://kurzemnek.ru/method) · [github.com/kurzemnek/mrm-webbench](https://github.com/kurzemnek/mrm-webbench), продолжение `MRM-GuardBench v1.2`, DOI: [`10.5281/zenodo.25429504`](https://doi.org/10.5281/zenodo.25429504)).
+> Практическая выжимка второго исследования серии **Машиночитаемый маркетинг (MRM v2.0)** — **MRM-WebBench v1.0** (CERN Zenodo Preprint DOI: [`10.5281/zenodo.25447820`](https://doi.org/10.5281/zenodo.25447820), постоянный Concept DOI: [`10.5281/zenodo.25442911`](https://doi.org/10.5281/zenodo.25442911); [kurzemnek.ru/method](https://kurzemnek.ru/method) · [github.com/kurzemnek/mrm-webbench](https://github.com/kurzemnek/mrm-webbench), продолжение `MRM-GuardBench v1.2`, DOI: [`10.5281/zenodo.25429504`](https://doi.org/10.5281/zenodo.25429504)).
 
 1. **Один `/llms.txt` не спасает (`0,0130%` запросов ИИ-ботов), а связанные через `<head>` страничные `1:1 /*.md`-зеркала читают в `292,07×` активнее (логи Nginx `kurzemnek.ru` за 15 сут `06.12–20.12.2026 09:25 UTC` [`317 764` зап.] + `ya.zerocoder.ru` за 7 сут статики `14.12–20.12.2026 09:25 UTC` [`837 801` зап.] = ненормированный пул `1 155 565` HTTP-запросов):** на `345 379` боевых хитов (`29,89%` трафика) от **21 зафиксированной категории ИИ-краулеров** (20 именованных семейств + корзина `EmergingAICrawler`; токен `Google-Extended` дал `0` HTTP-запросов) корневой `/llms.txt` + `/llms-full.txt` автономные боты запросили всего `45` раз (все 45 на `kurzemnek.ru`, тогда как кодинговые/браузерные сессии — `236` раз, в `5,24×` чаще), зато выгрузили `13 143` чистых `.md`-зеркал (`756` на `kurzemnek.ru` + `12 387` на `ya.zerocoder.ru`). На `ya.zerocoder.ru`, где в `<head>` встроен `<link rel="alternate" type="text/markdown">` + `X-Robots-Tag: noindex`, доля `.md` в документных обходах составила **`9,87%`** против **`0,46%`** на `kurzemnek.ru` без тега в `<head>` (междоменный контраст **`21,56×`**): **`42,10%` у `GPTBot`**, **`35,00%` у `ClaudeBot`** и **`33,09%` у `Meta-ExternalAgent`**. При этом `PerplexityBot` (`40 647` хитов) на `>99%` читает SSR HTML + `@graph` JSON-LD.
 2. **Вовлечение переходов из ChatGPT и Gemini на коммерческой витрине `zerocoder.ru` (Яндекс Метрика `ym:s:isRobot=='No'`, `01.01–19.12.2026`):** из `3 985` живых переходов из 9 ИИ-систем по трём доменам (`2 585` на `zerocoder.ru`, `1 398` на `ya.zerocoder.ru`, `2` с cookie-согласием на `kurzemnek.ru`), строго на витрине `zerocoder.ru` визиты из `gemini.google.com` (`n=111`) дают **`5,41%` отказов и `6,23` стр. глубины (`296,1 с`)**, а из `chatgpt.com` (`n=570`) — **`5,61%` отказов и `5,71` стр. (`267,1 с`)**, что означает в **`2,56–2,66×` меньший процент отказов** и в **`1,98–2,19×` более долгую сессию**, чем у платной рекламы на `zerocoder.ru` (`14,37%` отказов, `3,21` стр., `135,2 с` на `3 494 305` визитах).

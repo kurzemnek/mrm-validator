@@ -1,7 +1,7 @@
 # MRM-WebBench v1.0 — Machine-Readable Research Digest (/llms-full.txt)
 > Title: Beyond llms.txt: Empirical AI-Crawler Telemetry, Agent Extraction Accuracy, and Organic Lift of Machine-Readable Web Packaging
 > Author: Valeriy Kurzemnek (https://kurzemnek.ru/method)
-> Series: Machine-Readable Marketing (MRM v2.0) Working Paper MRM-WP-2026-02-v1.0 (Companion to DOI 10.5281/zenodo.25429504)
+> Series: Machine-Readable Marketing (MRM v2.0) Working Paper MRM-WP-2026-02-v1.0 · CERN Zenodo DOI: 10.5281/zenodo.25447820 (Permanent Concept DOI: 10.5281/zenodo.25442911; Companion to Paper I DOI 10.5281/zenodo.25429504)
 > Repository: https://github.com/kurzemnek/mrm-webbench
 > License: MIT
 

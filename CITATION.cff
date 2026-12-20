@@ -7,6 +7,14 @@ authors:
     affiliation: "Zerocoder; Machine-Readable Marketing Lab"
     website: "https://kurzemnek.ru"
 version: "1.0.0"
+doi: "10.5281/zenodo.25442911"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25442911"
+    description: "CERN Zenodo Permanent Concept DOI (resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.25447820"
+    description: "CERN Zenodo Preprint v1.0.0 Version DOI"
 date-released: "2026-12-20"
 license: "MIT"
 url: "https://kurzemnek.ru/method"
