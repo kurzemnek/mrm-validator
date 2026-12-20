@@ -166,22 +166,24 @@ async function main() {
     opts = parseCliArgs(process.argv.slice(2));
   } catch (err) {
     process.stderr.write(`Error: ${err instanceof Error ? err.message : String(err)}\n`);
-    process.exit(2);
+    process.exitCode = 2;
+    return;
   }
 
   if (opts.help) {
     printHelp();
-    process.exit(0);
+    return;
   }
 
   if (opts.version) {
     process.stdout.write(`${PKG_VERSION}\n`);
-    process.exit(0);
+    return;
   }
 
   if (!opts.url) {
     printHelp();
-    process.exit(2);
+    process.exitCode = 2;
+    return;
   }
 
   let report;
@@ -189,7 +191,8 @@ async function main() {
     report = await auditSite(opts.url, { timeout: opts.timeout });
   } catch (err) {
     process.stderr.write(`Error: ${err instanceof Error ? err.message : String(err)}\n`);
-    process.exit(2);
+    process.exitCode = 2;
+    return;
   }
 
   if (opts.json) {
@@ -203,7 +206,7 @@ async function main() {
   }
 
   if (opts.minScore !== null && report.score < opts.minScore) {
-    process.exit(1);
+    process.exitCode = 1;
   }
 }
 
